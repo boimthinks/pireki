@@ -92,30 +92,33 @@ File ini adalah **sumber kebenaran tunggal** untuk semua informasi faktual tenta
 - Posisi: produk unggulan/flagship, peredaman suara terbaik.
 - Sistem: geser (sliding) per-panel.
 - Peredaman suara: hingga **60 dB**.
+- Harga referensi: ± **Rp 2.875.000 /m²**.
 - Frame hollow besi 5x5 · Rockwool **80 kg/m³** (konsisten dengan `src/content/tipe/sorepa-pro.md` & `src/content/proyek/ayola-signature-ocarina-batam.md`) · Jack mekanik atas-bawah (penguat/pencengkeram) · Multiplek/MDF 12mm · Sheet foam 3mm · Aluminium profil (anodize natural) · Rubber seal · Rel & roda hanya di atas (tanpa rel bawah → rapi & elegan) · Cotton sheet finishing.
 - Cocok untuk: ballroom hotel, ruang meeting korporat, studio, konferensi, aula besar, tempat ibadah.
 
 #### SOREPA PRIMA / ST-100 — PREMIUM PERSECTION
 - Sistem: geser per-section per daun pintu; peredaman hingga 60 dB.
+- Harga referensi: ± **Rp 2.650.000 /m²**.
 - Frame hollow 5x5 · panel 12mm · sistem sliding persection (geser individual) · heavy 8cm · box penyimpanan samping.
 - Cocok untuk: ballroom hotel (paling direkomendasikan), ruang kampus, restoran, gedung serbaguna.
 
 #### SAMOWA PERSECTION — MID-RANGE
 - Nama lengkap: Standard Movable Wall — Persection. Sistem geser per-section.
+- Harga referensi: ± **Rp 2.150.000 /m²**.
 - Frame hollow 5x5 · panel 9mm · heavy 8cm · glasswool 30kg/m³ · jack mekanik (panel terakhir) · multiplek/MDF · aluminium profil · rubber seal · rel & roda · grendel.
 - Tidak memiliki penguncian atas-bawah penuh.
 - Cocok untuk: kantor, hotel, sekolah, ballroom, area profesional.
 
 #### SAMOWA LIPAT — MID-RANGE
 - Sistem lipat (folding) dengan engsel kupu-kupu. Paling populer.
-- Harga referensi: ± **Rp 1.758.000 /m²**.
+- Harga referensi: ± **Rp 2.000.000 /m²**.
 - Frame hollow 4x4 · glasswool 30kg/m³ · kayu meranti · multiplek/MDF 9mm · aluminium lis · rel & roda · grendel tanam · engsel kupu-kupu · cotton sheet · heavy 6cm.
 - Semi-redam (tanpa jack mekanik).
 - Cocok untuk: kantor, rumah, gedung resepsi, ruang kelas, tempat ibadah, studio foto.
 
 #### NICE PARTITION — EKONOMIS
 - Sistem lipat. Paling terjangkau.
-- Harga referensi: ± **Rp 1.378.000 /m²**.
+- Harga referensi: ± **Rp 1.650.000 /m²**.
 - Frame hollow 4x4 · kayu meranti · multiplek/MDF 9mm · aluminium lis · rel & roda (atas & bawah) · heavy 6cm.
 - TIDAK ada glasswool/rockwool & jack mekanik.
 - Cocok untuk: toko, kafe, aula serbaguna, hunian, open space, sekolah, tempat ibadah.
@@ -316,21 +319,30 @@ kesimpulan: "satu paragraf kesimpulan + CTA ringan"
 | `2026-10-29-partisi-geser-rumah-sakit-klinik-medis.md` | Partisi Geser Rumah Sakit dan Klinik Medis Kedap Suara | Standar partisi medis: sistem top hung tanpa rel lantai (lalu lintas brankar bebas benturan), jack seal mekanik kedap suara hingga 60 dB, finishing HPL higienis tahan disinfektan, metode instalasi malam hari; studi kasus RS Telogorejo Semarang, RSJ Grhasia Yogyakarta, Ameno Aesthetic Clinic Kendari (#47) |
 | `2026-11-01-partisi-geser-vip-room-restoran-kedap-suara.md` | Partisi Geser VIP Room Restoran Kedap Suara Top Hung | Sekat VIP room restoran F&B, sistem top-hung bebas rel bawah ramah troli saji & higienitas lantai, insulasi rockwool 80 kg/m3 60 dB, mekanisme jack seal, finishing HPL anti noda makanan, mitigasi plenum; studi kasus Ocean Dynasty Resto Kuta Bali (#45) |
 | `2026-11-05-pass-door-partisi-geser-kedap-suara.md` | Pass Door Partisi Geser Kedap Suara Tanpa Rel Lantai | Integrasi pintu ayun pass door pada panel movable wall, pencegahan flanking noise, insulasi rockwool 80 kg/m3 hingga 60 dB, automatic bottom drop seal bebas rel lantai, hardware flush lock & concealed hinge ramah stacking, kepatuhan SNI 03-1746-2000, studi kasus Petrokimia Gresik, Pertamina Hulu Rokan, The Alana Hotel Surabaya (#15) |
+| `2026-11-09-portofolio-proyek-partisi-hotel.md` | Portofolio Proyek Pemasangan Partisi Geser Hotel Pireki | Portofolio komparatif 8 proyek hotel di 8 kota: Hotel Alana Surabaya, FUGO Samarinda (7,6m), The Rich Jogja, Furaya Pekanbaru, YELLO Jambi, OPA Palembang, Ayola Batam, Front One Jayapura. Dilengkapi foto proyek, tautan halaman proyek, tabel komparasi teknis, dan panduan data pemesanan. |
+| `src/content/blog/pekanbaru.md` | Partisi Pekanbaru Solusi Sekat Geser Kantor dan Ballroom | Perbaikan halaman kota/lokal Pekanbaru (Riau): kebutuhan penyekat ruang sektor energi, hotel MICE & diklat; mekanisme top-hung tanpa rel lantai + contact seal jack; perbandingan Sorepa Pro vs Sorepa Prima vs Samowa Lipat vs Nice Partition; koordinasi struktur WF/unistrut & flanking plenum; studi kasus PHR Rumbai Pekanbaru, Hotel Furaya Pekanbaru, RAPP Pangkalan Kerinci |
+| `src/content/blog/backdrop-ruang-rapat.md` | Desain Backdrop Ruang Rapat Elegan Partisi Geser Akustik | Perbaikan artikel blog lama: backdrop ruang rapat sebagai dinding akustik (reduksi flutter echo), integrasi partisi geser top-hung sebagai backdrop multifungsi + stacking pocket, pemilihan finishing (fabric Ateja, HPL, aluminium anodized), tabel komparasi Sorepa Pro vs Sorepa Prima vs Samowa Persection, koordinasi struktur gantung WF/unistrut & plenum; studi kasus The Alana Hotel Surabaya, Pertamina Hulu Rokan Pekanbaru, Bank EKA Bandar Lampung |
+| `2026-11-10-partisi-akustik-redam-gema-aula-diklat.md` | Partisi Akustik Redam Gema Aula Diklat dan Pelatihan | Akustik aula diklat instansi: Reverberation Time (RT60) & flutter echo, perbedaan transmisi suara vs gema internal, finishing kain fabric Ateja vs HPL, spesifikasi Sorepa Pro rockwool 80 kg/m3, rel gantung atas + jack seal, penyekatan plenum, tabel komparasi Sorepa Pro/Sorepa Prima/Samowa, legalitas NIB & TKDN; studi kasus Puslatbang KDOD LAN Samarinda (#48) |
 | `2026-11-07-batas-defleksi-struktur-gantung-partisi-geser-ballroom.md` | Batas Defleksi Struktur Gantung Partisi Geser Ballroom | Standar defleksi struktur gantung ballroom: batas lendutan L/360 hingga L/500, beban terpusat stacking pocket 4-5 ton, perbandingan balok WF vs Unistrut, pencegahan gesekan roda & flanking noise, studi kasus FUGO Hotel Samarinda tinggi 7,6 m, The Rich Jogja, Ayola Batam (#11) |
+| `2026-11-11-partisi-co-working-space-modular.md` | Partisi Co-Working Space Modern untuk Privasi Meeting | Partisi modular co-working space: pergantian fungsi zona sepanjang jam sewa, tiga sumber kebisingan (percakapan meja kerja, transmisi antar-sekat, flanking plenum drop ceiling), tabel perbandingan tipe per zona (Sorepa Pro/Prima/Samowa Persection/Samowa Lipat/Nice), anatomi hollow 5x5 + rockwool 80 kg/m3 + jack seal, rel gantung tanpa rel lantai & penutupan plenum, simulasi volume bidang + harga referensi tipe lipat, panduan operasional staf & perawatan; studi kasus Menara Syariah Jakarta Utara, Mandiri Tunas Finance Jakarta, Yayasan Perkantas Jawa Timur (#49) |
+| `2026-11-13-penyekat-aula-sekolah-kelas-tambahan.md` | Penyekat Aula Sekolah untuk Kelas Tambahan Kedap Suara | Pembagian aula sekolah jadi kelas tambahan tanpa gedung baru: struktur gantung rel di plafon tinggi (WF/unistrut), empat jalur kebisingan (transmisi panel, plenum, gema RT60, suara luar), tabel tipe per zona (Sorepa Pro/Prima/Samowa Persection/Samowa Lipat/Nice), keamanan siswa & egress SNI 03-1746-2000, simulasi biaya 96 m2, operasional petugas; studi kasus MTsN 1 Mentawai, Royal Islamic School Palembang, Sekolah Ciputra Surabaya, NZ School Jakarta, Al Irsyad Banyuwangi, SMP IT ALAMY Subang, Unair 2015 (#43) |
+| `2026-11-14-suara-bass-tembus-partisi-geser.md` | Suara Bass Tembus Partisi Geser Meski Sudah Kedap Suara | Akustik frekuensi rendah: sebab STC/OITC tidak mewakili bass di bawah 125 Hz, hukum massa dan efek koinsidensi, empat jalur kebocoran (celah keliling panel, plafon/plenum, lantai-struktur, pass door), diagnosis sebelum belanja panel, tabel tipe per fungsi ruang, batas realistis movable wall, perawatan seal-jack-rel, checklist serah terima; studi kasus FUGO Samarinda 7,6 m, The Rich Jogja, The Alana Surabaya, Ayola Batam, Furaya Pekanbaru (#19) |
+| `2026-11-17-partisi-universitas-proyek-kampus.md` | 7 Proyek Partisi Universitas dari Medan hingga Makassar | Portofolio 7 proyek partisi kampus (foto + tautan halaman proyek): UPN Veteran Jatim rel atas, UINSU Medan, UIN Syekh Wasil Kediri, FK UMI Makassar, ITS PKU Surakarta, IT Del Toba, Unair 2015 Samowa Lipat. Dilengkapi tipologi ruang kampus, penggantungan rel di plafon tinggi, akustik & flanking plenum, simulasi 96 m2, checklist vendor |
+| `2026-11-20-jebakan-spesifikasi-murah-partisi-geser.md` | Jebakan Spesifikasi Murah Partisi Geser Tanpa Garansi Mekanik | Jebakan spesifikasi murah (#52): komponen yang dikorbankan demi harga (roda bearing, jack mekanik, densitas insulasi, rel), cara membaca penawaran kritis, pertanyaan penyaring vendor, studi kasus Bank Eka Lampung proyek berulang 2017-2024, kapan harga murah wajar |
 
 ### 60 Sudut Pandang Topik (yang sudah dicoret `~~...~~` = sudah ditulis)
 
 **Kategori 1 — Ruang Rapat & Kantor:** ~~1. Analisis Kebocoran Suara Plafond~~ · ~~2. Uji Kebisingan Desibel~~ · ~~3. Desain Kompartemen Tersembunyi~~ · ~~4. Masalah Estetika Wallpaper~~ · 5. Dilema Ruangan Kaca · 6. Otopsi Karet Peredam · 7. Kenyamanan Operasional Karyawan Wanita · ~~8. Aspek Keamanan Kebakaran~~ · ~~9. Konektivitas Kabel~~ · 10. Aroma Ruangan Baru (Low VOC)
 
-**Kategori 2 — Ballroom & Hotel:** ~~11. Masalah Lenturan Struktur (Defleksi)~~ · 12. Simulasi Kecepatan Crew Quick-Lock · 13. Audit Keausan Roda Nylon Heavy Duty · ~~14. Tantangan Lantai Karpet Tebal~~ · ~~15. Manajemen Pintu Darurat Pass Door~~ · ~~16. Perawatan Rutin Komersial~~ · 17. Skema Warna Interior (Kain vs HPL) · 18. Pertemuan Sudut T-Section · 19. Kasus Suara Bass Tembus · ~~20. Investasi Jangka Panjang Hotel (ROI)~~
+**Kategori 2 — Ballroom & Hotel:** ~~11. Masalah Lenturan Struktur (Defleksi)~~ · 12. Simulasi Kecepatan Crew Quick-Lock · 13. Audit Keausan Roda Nylon Heavy Duty · ~~14. Tantangan Lantai Karpet Tebal~~ · ~~15. Manajemen Pintu Darurat Pass Door~~ · ~~16. Perawatan Rutin Komersial~~ · 17. Skema Warna Interior (Kain vs HPL) · 18. Pertemuan Sudut T-Section · ~~19. Kasus Suara Bass Tembus~~ · ~~20. Investasi Jangka Panjang Hotel (ROI)~~
 
 **Kategori 3 — Kerusakan & Otopsi:** 21. Tragedi Rel Bengkok · ~~22. Penyebab Partisi Miring (Sinking)~~ · 23. Sindrom Karet Getas · 24. Kasus Mekanik Macet (Jack Device) · 25. Kesalahan Konstruksi Sipil (Lantai Miring) · 26. Bahaya Jamur Dinding · ~~27. Karat di Area Pesisir~~ · 28. Roda Keluar Jalur (Anjlok) · 29. Goncangan Gempa · 30. Review Komponen KW
 
 **Kategori 4 — Fabrikasi & Material:** 31. Rahasia Lab Akustik (Rockwool 60 vs 100) · 32. Ketebalan Rangka Aluminium Anodized · ~~33. Uji Kekuatan Tekan (Las Penuh)~~ · 34. Dilema Berat vs Fungsi (Sorepa 10cm) · 35. Proses Curing Lem 48 Jam · 36. Transparansi Komponen Internal · 37. Standar Pengiriman Luar Pulau (IKN) · ~~38. Sertifikasi Material~~ · 39. Pilihan Ketebalan Multiplek vs MDF · 40. Custom Finishing (Menyesuaikan Motif HPL)
 
-**Kategori 5 — Kasus Desain Unik:** ~~41. Penyekat Ruang Kelas Kampus~~ · 42. Partisi Geser Masjid/Tempat Ibadah · 43. Penyekat Aula Sekolah · 44. Partisi Kaca Studio Siaran/Podcast · ~~45. Restoran & Ruang VIP~~ · 46. Rumah Tinggal Minimalis · ~~47. Klinik & Rumah Sakit (Vinyl Anti-Bakteri)~~ · 48. Gedung Pemerintahan/Aula Diklat (Reverb) · 49. Co-Working Space · 50. Showroom Otomotif/Galeri Seni (Frameless Glass)
+**Kategori 5 — Kasus Desain Unik:** ~~41. Penyekat Ruang Kelas Kampus~~ · 42. Partisi Geser Masjid/Tempat Ibadah · ~~43. Penyekat Aula Sekolah~~ · 44. Partisi Kaca Studio Siaran/Podcast · ~~45. Restoran & Ruang VIP~~ · 46. Rumah Tinggal Minimalis · ~~47. Klinik & Rumah Sakit (Vinyl Anti-Bakteri)~~ · ~~48. Gedung Pemerintahan/Aula Diklat (Reverb)~~ · ~~49. Co-Working Space~~ · 50. Showroom Otomotif/Galeri Seni (Frameless Glass)
 
-**Kategori 6 — Panduan Pembelian:** ~~51. Anatomi Harga Per Meter~~ · 52. Jebakan Spesifikasi Murah (Tanpa Garansi Mekanik) · 53. Cara Mengukur Opening Pintu · ~~54. Evaluasi Vendor Partisi~~ · ~~55. Metode Pemasangan Struktur Atas (Unistrut)~~ · ~~56. Waktu Produksi Proyek B2B (14-21 Hari)~~ · 57. Solusi Over-Budget (Value Engineering) · 58. Instalasi di Gedung Operasional (Malam Hari) · ~~59. Kebijakan Garansi Pireki~~ · ~~60. Pelajaran dari 15+ Tahun Pengalaman~~
+**Kategori 6 — Panduan Pembelian:** ~~51. Anatomi Harga Per Meter~~ · ~~52. Jebakan Spesifikasi Murah (Tanpa Garansi Mekanik)~~ · 53. Cara Mengukur Opening Pintu · ~~54. Evaluasi Vendor Partisi~~ · ~~55. Metode Pemasangan Struktur Atas (Unistrut)~~ · ~~56. Waktu Produksi Proyek B2B (14-21 Hari)~~ · 57. Solusi Over-Budget (Value Engineering) · 58. Instalasi di Gedung Operasional (Malam Hari) · ~~59. Kebijakan Garansi Pireki~~ · ~~60. Pelajaran dari 15+ Tahun Pengalaman~~
 
 ---
 

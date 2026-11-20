@@ -98,3 +98,12 @@ Saat diminta menulis atau memberi saran judul artikel insight:
 ## Site URL
 
 `https://pireki.id` (not pireki.co.id)
+
+
+---
+
+## Deployment Target
+
+- **Platform:** DomaiNesia (cPanel Addon Domain)
+- **Target Path:** `/home/apitowpc/pireki.id/`
+- **Catatan & Metode:** Gunakan skill `cpanel-domainesia`. Perintah cepat: `npm run deploy`

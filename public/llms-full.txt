@@ -1,0 +1,279 @@
+# pireki.id — CV Pireki Asia (Dokumentasi Penuh)
+
+> Dokumen komprehensif untuk Large Language Models (LLM), AI Search Engine, dan sistem retrieval mengenai seluruh ekosistem bisnis, produk, spesifikasi teknis akustik, portofolio proyek terpasang, direktori layanan, dan arsip pengetahuan CV Pireki Asia. Versi ringkas tersedia di [https://pireki.id/llms.txt](https://pireki.id/llms.txt).
+
+---
+
+## 1. Identitas Bisnis dan Profil Resmi
+
+CV Pireki Asia adalah produsen manufaktur langsung (bukan perantara atau reseller) sistem dinding partisi geser peredam suara (operable wall), partisi lipat (folding partition), dan aplikator rel gantung presisi sejak 2008. Produksi mandiri in-house dimulai sejak 2011 di Jawa Timur dengan jangkauan pengiriman dan pemasangan proyek di seluruh Indonesia.
+
+- **Nama Resmi Badan Usaha:** CV Pireki Asia
+- **Brand Merek Dagang:** PIREKI (Terdaftar di DJKI Kemenkumham RI No. IDM000746833)
+- **Nomor Induk Berusaha (NIB):** 0220009462709 (KBLI 16621 Industri Barang Dari Kayu)
+- **Nomor Pokok Wajib Pajak (NPWP):** 71.293.989.1-604.000
+- **Akta Pendirian:** Notaris Herman Soesilo No. 218 tanggal 18 Agustus 2020
+- **Sertifikasi TKDN:** Terdaftar resmi atas nama CV Pireki Asia
+- **Kantor Pusat:** Jl. Bangkingan Gadung No. 168 RT 001 RW 002, Kel. Bangkingan, Kec. Lakarsantri, Surabaya, Jawa Timur 60214
+- **Workshop Produksi 1:** Jl. Alpukat, Dusun Mojokopek, Desa Mulung RT 001 RW 001, Kec. Driyorejo, Kab. Gresik, Jawa Timur
+- **Workshop Produksi 2:** Jl. Lidah Kulon Sepat No. 221 RT 02 RW 003, Kec. Lakarsantri, Surabaya, Jawa Timur
+- **Kontak Resmi:** WhatsApp 0823-7673-7701 | Email antoni.pireki@gmail.com / sales@pireki.id
+- **Website Utama:** [https://pireki.id](https://pireki.id)
+- **Garansi Resmi:** 2 tahun untuk sistem mekanis peredam, roda bearing, dan struktur rel gantung
+
+### Kantor Perwakilan Layanan Daerah
+- **Semarang:** Jl. Ratu Ratih IV No. 30 Tlogosari, Semarang
+- **Bandung:** Jl. Dr. Djunjunan No. 34 Pasteur, Bandung
+- **Jakarta:** Jl. Raya Lenteng Agung No. 38, Jakarta Selatan
+- **Yogyakarta:** Jl. Mangga No. 34 Sambilegi Kidul RT 02/RW 56 Maguwoharjo, Depok, Sleman, DIY
+
+---
+
+## 2. Katalog Produk dan Spesifikasi Teknis Akustik
+
+Pireki memproduksi dua sistem mekanisme utama: sistem geser per-panel mandiri (top-hung sliding operable wall) dan sistem lipat engsel terhubung (folding door). Seluruh sistem peredam premium beroperasi menggunakan rel gantung atas tanpa memerlukan rel pada lantai.
+
+### Sistem Partisi Geser (Sliding Operable Wall)
+
+#### 1. Sorepa Pro (Tipe Tertinggi / Flagship)
+- **Karakteristik:** Peredaman suara maksimal hingga 60 dB untuk isolasi suara tingkat tinggi pada ballroom hotel, studio rekaman, ruang rapat direksi, dan aula rumah sakit.
+- **Rangka Utama:** Hollow besi galvanis 50 x 50 mm dengan teknik pengelasan penuh (bukan las titik) untuk mencegah distorsi rangka saat penekanan mekanik.
+- **Material Insulasi Suara:** Rockwool padat densitas 80 kg/m³ dipadukan dengan lembaran sheet foam 3 mm.
+- **Lapisan Daun Pintu:** Multiplek atau MDF tebal 12 mm pada kedua sisi panel.
+- **Sistem Pengunci & Redam:** Jack contact seal mekanik atas dan bawah yang digerakkan poros engsel putar, dilengkapi karet neoprene ganda di setiap celah sambungan.
+- **Sistem Gantung:** Rel gantung aluminium anodized tebal dengan roda bearing baja nilon berdaya tahan tinggi, bebas rel lantai.
+- **Tebal Panel:** 80 mm.
+- **Harga Referensi:** Sekitar Rp 2.875.000 per m².
+- **URL Halaman Tipe:** [https://pireki.id/tipe/sorepa-pro/](https://pireki.id/tipe/sorepa-pro/)
+
+#### 2. Sorepa Prima / ST-100 (Premium Persection)
+- **Karakteristik:** Kedap suara hingga 60 dB dengan mekanisme geser individual per section. Sangat direkomendasikan untuk ballroom hotel bentang tinggi dan gedung serbaguna.
+- **Rangka Utama:** Hollow besi 50 x 50 mm las penuh, profil frame aluminium 78 mm.
+- **Material Insulasi Suara:** Rockwool densitas 60 kg/m³ dan sheet foam 3 mm.
+- **Lapisan Daun Pintu:** Multiplek atau MDF tebal 12 mm.
+- **Sistem Mekanik:** Jack pengunci atas-bawah penuh dengan karet peredam ganda.
+- **Tebal Panel:** 80 mm.
+- **Harga Referensi:** Sekitar Rp 2.650.000 per m².
+- **URL Halaman Tipe:** [https://pireki.id/tipe/sorepa-prima/](https://pireki.id/tipe/sorepa-prima/)
+
+#### 3. Sorepa Standard
+- **Karakteristik:** Dinding geser kedap suara untuk ruang pertemuan perkantoran, klinik kesehatan, dan kampus.
+- **Rangka:** Hollow besi 50 x 50 mm, frame aluminium 70 mm.
+- **Material Insulasi:** Rockwool densitas 60 kg/m³.
+- **Lapisan Daun Pintu:** Multiplek/MDF 9 mm hingga 12 mm.
+- **Sistem Mekanik:** Jack mekanik atas-bawah dan rubber seal.
+- **Harga Referensi:** Sekitar Rp 2.650.000 per m².
+- **URL Halaman Tipe:** [https://pireki.id/tipe/sorepa/](https://pireki.id/tipe/sorepa/)
+
+#### 4. Samowa Persection (Mid-High Segment)
+- **Karakteristik:** Sistem geser per panel mandiri semi peredam suara untuk efisiensi ruang kantor, sekolah, dan area komersial.
+- **Rangka:** Hollow 50 x 50 mm, profil aluminium lis.
+- **Material Insulasi:** Glasswool densitas 30 kg/m³.
+- **Lapisan Daun Pintu:** Multiplek 8-9 mm dengan lapisan cotton sheet.
+- **Sistem Pengunci:** Jack mekanik pada panel penutup terakhir dan grendel tanam.
+- **Harga Referensi:** Sekitar Rp 2.150.000 per m².
+- **URL Halaman Tipe:** [https://pireki.id/tipe/samowa-persection/](https://pireki.id/tipe/samowa-persection/)
+
+---
+
+### Sistem Partisi Lipat (Folding Partition)
+
+#### 5. Samowa Lipat (Standard Movable Wall — Paling Populer)
+- **Karakteristik:** Daun pintu terhubung menggunakan engsel kupu-kupu dengan rel atas dan bawah, bergerak fleksibel dengan membuka dan menutup secara lipat.
+- **Kemampuan Akustik:** Semi redam suara (mereduksi kebisingan percakapan normal).
+- **Rangka:** Hollow 40 x 40 mm diperkuat kayu meranti pilihan.
+- **Material Insulasi:** Glasswool densitas 30 kg/m³.
+- **Lapisan Daun Pintu:** Multiplek 8-9 mm.
+- **Tebal Daun Panel:** 60 mm.
+- **Harga Referensi:** ± Rp 2.000.000 per m².
+- **URL Halaman Tipe:** [https://pireki.id/tipe/samowa-lipat/](https://pireki.id/tipe/samowa-lipat/)
+
+#### 6. Nice Partition (Tipe Ekonomis)
+- **Karakteristik:** Pembatas visual ruangan fleksibel berbiaya hemat untuk toko, aula balai desa, ruang makan restoran, sekolah, dan kantor cabang.
+- **Rangka:** Hollow 40 x 40 mm dan kayu meranti.
+- **Material Insulasi:** Tanpa rockwool/glasswool (rongga internal).
+- **Lapisan Daun Pintu:** Multiplek atau MDF 9 mm.
+- **Sistem Gerak:** Lipat dengan rel atas dan rel bawah.
+- **Tebal Panel:** 60 mm.
+- **Harga Referensi:** Sekitar Rp 1.650.000 per m².
+- **URL Halaman Tipe:** [https://pireki.id/tipe/nice-partition/](https://pireki.id/tipe/nice-partition/)
+
+---
+
+### Pilihan Bahan Finishing Permukaan (Cover Panel)
+1. **Kain Fabric / Ateja Berbusa (Akustik):** Menyerap gema ruangan (flutter echo), tekstur hangat, sangat cocok untuk ruang rapat, auditorium, dan studio.
+2. **High Pressure Laminate (HPL):** Motif serat kayu alami (woodgrain), batu marmer, concrete, atau warna solid. Tahan goresan, higienis, dan mudah dibersihkan.
+3. **Wallpaper Tekstur:** Tampilan mewah bernuansa dekoratif sesuai interior ruangan.
+4. **Custom Finishing:** Kombinasi kaca sandblast/frosted, lis logam kuningan/stainless, serta panel pintu tembus (pass door).
+
+---
+
+## 3. Aplikasi Ruangan dan Solusi Sektoral
+
+- **Ballroom Hotel:** Pemisahan modular aula besar agar dapat dipakai resepsi pernikahan dan seminar bisnis bersamaan tanpa kebocoran suara bas. Menggunakan Sorepa Pro / ST-100 bentang tinggi hingga 7,6 meter.
+  URL: [https://pireki.id/ruangan/ballroom/](https://pireki.id/ruangan/ballroom/)
+- **Ruang Rapat Kantor (Boardroom):** Perlindungan kerahasiaan diskusi manajerial dengan jack mekanik kedap suara hingga 60 dB.
+  URL: [https://pireki.id/ruangan/rapat/](https://pireki.id/ruangan/rapat/)
+- **Perkantoran Modern (Office Space):** Konsep adaptif yang menghubungkan workstation terbuka dengan area kolaboratif dalam hitungan menit.
+  URL: [https://pireki.id/ruangan/kantor/](https://pireki.id/ruangan/kantor/)
+- **Aula dan Auditorium:** Penyekatan bentang lebar pada instansi pemerintah, BUMN, dan universitas untuk agenda serbaguna.
+  URL: [https://pireki.id/ruangan/aula/](https://pireki.id/ruangan/aula/)
+- **Ruang Kelas dan Kampus:** Penataan ruang kuliah fleksibel untuk seminar kelompok tanpa gangguan akustik antar-kelas.
+  URL: [https://pireki.id/ruangan/kelas/](https://pireki.id/ruangan/kelas/)
+- **Ruang Pelatihan (Training Center):** Ruang diklat perusahaan yang dapat diperluas atau disekat sesuai jumlah peserta.
+  URL: [https://pireki.id/ruangan/pelatihan/](https://pireki.id/ruangan/pelatihan/)
+- **Rumah Sakit dan Klinik Medis:** Partisi sistem rel atas tanpa rel lantai yang higienis, mudah dilalui ranjang pasien/brankar, difinishing bahan vinyl/HPL antibakteri yang tahan disinfektan.
+  URL: [https://pireki.id/ruangan/rumah-sakit/](https://pireki.id/ruangan/rumah-sakit/)
+- **Tempat Ibadah (Masjid & Gereja):** Pembatas shaf jamaah pria dan wanita pada masjid atau penyekat ruang serbaguna gereja.
+  URL: [https://pireki.id/ruangan/tempat-ibadah/](https://pireki.id/ruangan/tempat-ibadah/)
+- **Pusat Konferensi & MICE:** Fleksibilitas zonasi ruangan komersial untuk pameran dan konferensi internasional.
+  URL: [https://pireki.id/ruangan/konferensi/](https://pireki.id/ruangan/konferensi/)
+
+---
+
+## 4. Portofolio Proyek Terpasang Nyata (48 Rekam Jejak Lapangan)
+
+Data proyek di bawah ini bersumber dari verifikasi instalasi riil tim CV Pireki Asia di seluruh Indonesia:
+
+### Sektor Perhotelan (Hotel & Resort)
+1. **FUGO Hotel Samarinda (Kalimantan Timur):** Pemasangan partisi Sorepa Stacking 2 Roda dengan tinggi ekstrem 7,6 meter di area ballroom serbaguna untuk konferensi hingga resepsi akbar.
+2. **The Rich Jogja Hotel (Sleman, Yogyakarta):** Partisi geser Sorepa 2 Roda Stacking untuk fleksibilitas pembagian ballroom komersial.
+3. **Hotel Alana Surabaya (Jawa Timur):** Partisi ruang meeting MICE dengan sistem top-hung rel atas dan insulasi Rockwool 80 kg/m³.
+4. **Hotel Furaya Pekanbaru (Riau):** Partisi ballroom modular rangka aluminium dan peredam Rockwool untuk efisiensi sewa ruang simultan.
+5. **YELLO Hotel Jambi (Jambi):** Partisi geser Sorepa Pro di area multifungsi hotel urban-kreatif.
+6. **OPA Hotel Palembang (Sumatera Selatan):** Penyekat ruang rapat kedap suara di hotel lifestyle premium.
+7. **Ayola Signature Ocarina Batam (Kepulauan Riau):** Partisi Sorepa Pro untuk ruang meeting dan ballroom dinamis di kawasan bisnis perbatasan.
+8. **Front One Hotel Jayapura (Papua):** Ruang rapat multifungsi modular dengan serah terima proyek tanggal 21 April 2025.
+
+### Sektor Korporat, Energi, dan BUMN
+9. **PT Pertamina Hulu Rokan Rumbai (Pekanbaru, Riau):** Instalasi Sorepa rel aluminium dan roda Thorpas di ruang rapat kantor utama korporasi energi (April 2025).
+10. **PT Pertamina Hulu Rokan Pekanbaru (Riau):** Ruang rapat dan area kolaborasi adaptif dari pertemuan direksi hingga pelatihan berskala besar.
+11. **Petrokimia Gresik (Jawa Timur):** Dinding geser Sorepa premium di kantor BUMN sektor pupuk nasional.
+12. **PT Antam UBPN Sulawesi Tenggara (Kolaka, Sulawesi Tenggara):** Penyekat ruangan fasilitas pertambangan BUMN.
+13. **Hunian POLRI dan BIN IKN (Ibu Kota Nusantara, Kalimantan Timur):** Partisi geser fasilitas pemerintahan di kawasan ibu kota baru Indonesia.
+14. **Menara Syariah Jakarta Utara (DKI Jakarta):** Fasilitas ruang kantor finansial syariah terintegrasi.
+15. **Dinas Perumahan Rakyat dan Kawasan Permukiman Surabaya (Jawa Timur):** Aula pertemuan multifungsi dinas pemerintahan kota.
+16. **Partisi LAN Samarinda (Kalimantan Timur):** Aula dan ruang diklat Lembaga Administrasi Negara.
+17. **Perusahaan Rokok Sukun Kudus (Jawa Tengah):** Ruang kerja fungsional pabrik rokok nasional.
+18. **PT Gema Teknik Perkasa (Bekasi, Jawa Barat):** Ruang meeting teknis industri refractory.
+19. **PT Fertilizer Inti Technology (Gresik, Jawa Timur):** Ruang kerja pabrikasi kimia pupuk.
+20. **Yayasan Perkantas Jawa Timur (Surabaya):** Ruang pertemuan organisasi.
+21. **Ocean Dynasty Resto (Kuta, Bali):** Partisi geser VIP room restoran peredam suara tanpa rel lantai.
+22. **Balai Desa Masangan Wetan (Sidoarjo, Jawa Timur):** Tipe Nice Partition ekonomis untuk ruang pertemuan warga.
+
+### Sektor Perbankan dan Keuangan
+23. **Bank EKA Bandar Lampung (Lampung):** Partisi geser Sorepa dual-tone finishing kain warna korporat kuning-merah pada aula training dan ruang rapat.
+24. **Bank Eka Lampung (Lampung):** Proyek berulang dengan instalasi awal 2017 dan perluasan kembali pada tahun 2024.
+25. **Mandiri Tunas Finance (Jakarta Selatan):** Ruang kantor adaptif pembiayaan korporat.
+26. **Bank BNI Makassar (Sulawesi Selatan):** Kantor cabang regional perbankan BUMN.
+
+### Sektor Pendidikan (Universitas dan Sekolah)
+27. **Universitas Airlangga (UNAIR) Surabaya (Jawa Timur):** Proyek partisi lipat Samowa sejak tahun 2015 di ruang perkuliahan.
+28. **UPN Veteran Jawa Timur (Surabaya):** Partisi geser rel atas di Fakultas Pertanian untuk ruang kuliah dan seminar.
+29. **UIN Sumatera Utara (UINSU) Medan (Sumatera Utara):** Partisi Sorepa aula dan ruang akademis.
+30. **UIN Syekh Wasil Kediri (Jawa Timur):** Ruang perkuliahan terpadu.
+31. **Fakultas Kedokteran Universitas Muslim Indonesia (UMI) Makassar (Sulawesi Selatan):** Fasilitas ruang kuliah kedokteran.
+32. **ITS PKU Surakarta (Jawa Tengah):** Penyekatan ruang kampus kesehatan.
+33. **Institut Teknologi Del (Laguboti, Toba, Sumatera Utara):** Fasilitas kampus teknologi.
+34. **New Zealand School Jakarta (Jakarta Selatan):** Ruang belajar sekolah internasional.
+35. **Sekolah Ciputra Surabaya (Jawa Timur):** Optimalisasi area pembelajaran interaktif.
+36. **MTsN 1 Kepulauan Mentawai (Sumatera Barat):** Transformasi ruang kelas di wilayah kepulauan terluar.
+37. **SD SMP Al Irsyad Banyuwangi (Jawa Timur):** Partisi Samowa Persection ruang kelas serbaguna.
+38. **SMP IT ALAMY Subang (Jawa Barat):** Penyekat ruang kelas pesantren modern.
+39. **Royal Islamic School Palembang (Sumatera Selatan):** Fasilitas 5 unit partisi Sorepa (Juli 2020).
+
+### Sektor Kesehatan dan Fasilitas Khusus
+40. **RS Telogorejo Semarang (Jawa Tengah):** Partisi geser ruang fasilitas medis kedap suara.
+41. **RSJ Grhasia Yogyakarta (DIY):** Ruang pertemuan rumah sakit.
+42. **Ameno Aesthetic Clinic Kendari (Sulawesi Tenggara):** Penyekat klinik estetika modern.
+43. **PT Riau Andalan Pulp and Paper / RAPP (Pangkalan Kerinci, Riau):** Aula diklat industri kertas.
+44. **Blue Sky Lounge Bandara Sultan Hasanuddin (Makassar, Sulawesi Selatan):** Penyekatan area ruang tunggu VIP bandara.
+
+---
+
+## 5. Direktori Pengetahuan Mendalam (Insights & Technical Guides)
+
+Arsip artikel edukatif dan teknis yang diterbitkan di [https://pireki.id/insights/](https://pireki.id/insights/):
+
+- **Portofolio Proyek Partisi Hotel:** [https://pireki.id/insights/portofolio-proyek-partisi-geser-hotel/](https://pireki.id/insights/portofolio-proyek-partisi-geser-hotel/)
+- **Batas Defleksi Struktur Gantung Ballroom:** [https://pireki.id/insights/batas-defleksi-struktur-gantung-partisi-geser-ballroom/](https://pireki.id/insights/batas-defleksi-struktur-gantung-partisi-geser-ballroom/)
+- **Pass Door Partisi Geser Kedap Suara:** [https://pireki.id/insights/pass-door-partisi-geser-kedap-suara/](https://pireki.id/insights/pass-door-partisi-geser-kedap-suara/)
+- **Partisi Geser VIP Room Restoran:** [https://pireki.id/insights/partisi-geser-vip-room-restoran-kedap-suara/](https://pireki.id/insights/partisi-geser-vip-room-restoran-kedap-suara/)
+- **Partisi Geser Rumah Sakit dan Klinik Medis:** [https://pireki.id/insights/partisi-geser-rumah-sakit-klinik-medis/](https://pireki.id/insights/partisi-geser-rumah-sakit-klinik-medis/)
+- **Partisi Geser Ruang Rapat Berkarpet Tebal:** [https://pireki.id/insights/partisi-geser-ruang-rapat-karpet-tebal/](https://pireki.id/insights/partisi-geser-ruang-rapat-karpet-tebal/)
+- **Harga Sekat Ruangan Buka Tutup PVC:** [https://pireki.id/insights/harga-sekat-ruangan-buka-tutup-pvc/](https://pireki.id/insights/harga-sekat-ruangan-buka-tutup-pvc/)
+- **Penyekat Ruangan Lipat Samowa vs Nice:** [https://pireki.id/insights/penyekat-ruangan-lipat/](https://pireki.id/insights/penyekat-ruangan-lipat/)
+- **Sekat Ruangan Geser Kantor:** [https://pireki.id/insights/sekat-ruangan-geser-kantor/](https://pireki.id/insights/sekat-ruangan-geser-kantor/)
+- **Partisi Sorepa vs Nice Partition:** [https://pireki.id/insights/partisi-sorepa-vs-nice-sistem-geser-mandiri/](https://pireki.id/insights/partisi-sorepa-vs-nice-sistem-geser-mandiri/)
+- **Partisi Geser Top-Hung Wilayah Pesisir:** [https://pireki.id/insights/panduan-partisi-geser-top-hung-pesisir/](https://pireki.id/insights/panduan-partisi-geser-top-hung-pesisir/)
+- **Penyekat Ruangan Movable Wall Spesifikasi:** [https://pireki.id/insights/penyekat-ruangan-movable-wall/](https://pireki.id/insights/penyekat-ruangan-movable-wall/)
+- **Metode Pasang Struktur Unistrut & H-Beam:** [https://pireki.id/insights/panduan-pasang-struktur-unistrut-h-beam-partisi-geser/](https://pireki.id/insights/panduan-pasang-struktur-unistrut-h-beam-partisi-geser/)
+- **Pemasangan Partisi Rel Atas UPN Veteran:** [https://pireki.id/insights/pemasangan-partisi-rel-atas-universitas-surabaya/](https://pireki.id/insights/pemasangan-partisi-rel-atas-universitas-surabaya/)
+- **Perbedaan Kontraktor Konstruksi dan Developer:** [https://pireki.id/insights/perbedaan-kontraktor-konstruksi-developer/](https://pireki.id/insights/perbedaan-kontraktor-konstruksi-developer/)
+- **Estimasi Biaya Renovasi Kantor per m²:** [https://pireki.id/insights/estimasi-biaya-renovasi-kantor-per-m2/](https://pireki.id/insights/estimasi-biaya-renovasi-kantor-per-m2/)
+- **Fungsi Glasswool dan Kesehatan:** [https://pireki.id/insights/fungsi-dan-bahaya-glasswool-partisi/](https://pireki.id/insights/fungsi-dan-bahaya-glasswool-partisi/)
+- **Layout U-Shape vs Hollow Square:** [https://pireki.id/insights/layout-u-shape-vs-hollow-square/](https://pireki.id/insights/layout-u-shape-vs-hollow-square/)
+- **Waktu Produksi Partisi Geser B2B:** [https://pireki.id/insights/waktu-produksi-partisi-geser/](https://pireki.id/insights/waktu-produksi-partisi-geser/)
+- **Partisi Miring (Sinking): Penyebab & Pencegahan:** [https://pireki.id/insights/penyebab-partisi-miring-sinking/](https://pireki.id/insights/penyebab-partisi-miring-sinking/)
+- **Panduan Movable Wall Partition:** [https://pireki.id/insights/movable-wall-partition/](https://pireki.id/insights/movable-wall-partition/)
+- **Mengapa Rangka Hollow Wajib Las Penuh:** [https://pireki.id/insights/las-penuh-rangka-besi-hollow/](https://pireki.id/insights/las-penuh-rangka-besi-hollow/)
+- **Jalur Kabel dan Stopkontak Panel Partisi:** [https://pireki.id/insights/konektivitas-kabel-partisi-geser/](https://pireki.id/insights/konektivitas-kabel-partisi-geser/)
+- **Ketahanan Api Rockwool dan Multiplek:** [https://pireki.id/insights/ketahanan-api-partisi-ruang-kantor/](https://pireki.id/insights/ketahanan-api-partisi-ruang-kantor/)
+- **Evolusi Desain Partisi Pireki Sejak 2008:** [https://pireki.id/insights/evolusi-desain-partisi-pireki/](https://pireki.id/insights/evolusi-desain-partisi-pireki/)
+- **Garansi Partisi Geser 2 Tahun:** [https://pireki.id/insights/garansi-partisi-geser-pireki-2-tahun/](https://pireki.id/insights/garansi-partisi-geser-pireki-2-tahun/)
+- **Anatomi Harga Partisi Geser per Meter:** [https://pireki.id/insights/anatomi-harga-partisi-per-meter/](https://pireki.id/insights/anatomi-harga-partisi-per-meter/)
+- **ROI Partisi Geser Ballroom Hotel:** [https://pireki.id/insights/roi-partisi-geser-ballroom-hotel/](https://pireki.id/insights/roi-partisi-geser-ballroom-hotel/)
+- **Solusi Kebisingan Kelas Kampus:** [https://pireki.id/insights/partisi-kelas-kampus-atasi-kebisingan/](https://pireki.id/insights/partisi-kelas-kampus-atasi-kebisingan/)
+- **Kompartemen Tersembunyi Stacking Panel:** [https://pireki.id/insights/kompartemen-tersembunyi-partisi-geser/](https://pireki.id/insights/kompartemen-tersembunyi-partisi-geser/)
+- **Tata Ruang Rapat Kelompok Kecil:** [https://pireki.id/insights/tata-ruang-rapat-kelompok-kecil/](https://pireki.id/insights/tata-ruang-rapat-kelompok-kecil/)
+- **Sertifikasi Material Partisi BUMN:** [https://pireki.id/insights/sertifikasi-material-partisi-bumn/](https://pireki.id/insights/sertifikasi-material-partisi-bumn/)
+- **5 Pertanyaan Sebelum Membeli Partisi:** [https://pireki.id/insights/5-pertanyaan-sebelum-beli-partisi/](https://pireki.id/insights/5-pertanyaan-sebelum-beli-partisi/)
+- **Biaya Maintenance Tahunan Partisi Ballroom:** [https://pireki.id/insights/biaya-maintenance-partisi-ballroom/](https://pireki.id/insights/biaya-maintenance-partisi-ballroom/)
+- **Panduan Operable Wall Ruang Fleksibel:** [https://pireki.id/insights/partisi-operable-wall/](https://pireki.id/insights/partisi-operable-wall/)
+- **20 Kata Promosi Jasa Bangunan & Interior:** [https://pireki.id/insights/20-kata-promosi-jasa-bangunan/](https://pireki.id/insights/20-kata-promosi-jasa-bangunan/)
+- **Uji Kebisingan Desibel Partisi vs Gypsum:** [https://pireki.id/insights/uji-kebisingan-desibel-partisi-geser-vs-gypsum/](https://pireki.id/insights/uji-kebisingan-desibel-partisi-geser-vs-gypsum/)
+- **Kebocoran Suara Plafon & Partisi Sorepa:** [https://pireki.id/insights/kebocoran-suara-plafond-partisi-sorepa/](https://pireki.id/insights/kebocoran-suara-plafond-partisi-sorepa/)
+- **Keunggulan Fabric Meredam Gema Ruang Rapat:** [https://pireki.id/insights/kain-vs-hpl-partisi-kantor-fabric-akustik/](https://pireki.id/insights/kain-vs-hpl-partisi-kantor-fabric-akustik/)
+- **Panduan RAB Konstruksi dengan AI:** [https://pireki.id/insights/buat-rab-dengan-ai/](https://pireki.id/insights/buat-rab-dengan-ai/)
+- **Ergonomi Ruang Rapat Partisi Geser:** [https://pireki.id/insights/ergonomi-ruang-rapat-partisi-geser/](https://pireki.id/insights/ergonomi-ruang-rapat-partisi-geser/)
+- **Partisi Gypsum vs Partisi Geser:** [https://pireki.id/insights/partisi-gypsum-vs-partisi-geser/](https://pireki.id/insights/partisi-gypsum-vs-partisi-geser/)
+- **Kelebihan dan Kekurangan Tata Ruang U-Shape:** [https://pireki.id/insights/layout-u-shape-vs-hollow-square/](https://pireki.id/insights/layout-u-shape-vs-hollow-square/)
+
+---
+
+## 6. Standar Teknis Pemasangan untuk Arsitek dan Kontraktor Sipil
+
+1. **Perhitungan Beban Rel Gantung Atas:**
+   - Panel peredam suara berbobot antara 35 kg hingga 75 kg per meter persegi. Untuk bentang tinggi (seperti ballroom 6-8 meter), beban total saat seluruh panel terparkir di area stacking pocket bisa mencapai 3 hingga 5 ton terpusat.
+   - Pemasangan rel wajib bertumpu pada balok baja WF, balok H-Beam, atau kombinasi kanal unistrut berkekuatan tinggi yang diikat dengan dynabolt kimia ke pelat dak beton atas. Dilarang menggantung rel pada rangka plafon gipsum.
+   - Batas lendutan struktur penggantung maksimal adalah L/360 hingga L/500 bentang untuk mencegah panel menyeret lantai atau roda macet.
+
+2. **Mitigasi Suara Melompati Plafon (Flanking Transmission / Plenum Sound):**
+   - Panel partisi yang kedap suara 60 dB akan menjadi sia-sia jika rongga plenum plafon di atasnya dibiarkan terbuka.
+   - Kontraktor wajib memasang sekat peredam vertikal (baffle wall) dari puncak profil rel partisi hingga menyentuh pelat beton lantai atas menggunakan gipsum ganda berisi Rockwool.
+
+3. **Toleransi Kerataan Lantai:**
+   - Karena partisi Sorepa menggunakan contact seal karet mekanik di bagian bawah, toleransi elevasi kelengkungan lantai sepanjang bentang bukaan maksimal 3 sampai 5 milimeter.
+   - Ketiadaan rel bawah menjaga kerapian karpet, kemudahan manuver kursi roda, serta keselamatan lalu lintas jamuan hidangan.
+
+---
+
+## 7. Layanan dan Prosedur Kerjasama
+
+1. **Konsultasi Gambar & Analisis Kebutuhan (Gratis):** Tim teknik Pireki mempelajari gambar denah arsitektur (AutoCAD/PDF) serta mengkaji fungsi ruang, kebutuhan peredaman suara desibel, dan alokasi anggaran proyek.
+2. **Survei Lokasi & Pengukuran Elevasi Opening:** Tim teknisi melakukan verifikasi ukuran bentang bersih (opening), kerataan lantai, elevasi plafon, dan kekuatan struktur gantung atas.
+3. **Penyusunan Rencana Anggaran Biaya (RAB):** Penawaran harga transparan mencakup panel partisi custom, hardware rel dan roda, aksesori mekanik, ongkos kirim ekspedisi, serta jasa pemasangan oleh tim pabrikan.
+4. **Fabrikasi Presisi di Pabrik (14–21 Hari Kerja):** Pemotongan rangka hollow, pengelasan penuh, pemasangan insulasi Rockwool 80 kg/m³, perakitan mekanik jack seal, dan pelapisan finishing surface.
+5. **Instalasi di Seluruh Indonesia:** Pemasangan oleh tim teknisi spesialis Pireki untuk menjamin kepresisian gerak roda, keselarasan antar-daun pintu, dan kerapatan mechanical contact seal.
+6. **Layanan Purna Jual & Garansi:** Garansi resmi pabrik selama 2 tahun dengan dukungan ketersediaan suku cadang asli dan pemeliharaan berkala.
+
+---
+
+## 8. Kontak Resmi dan Saluran Informasi
+
+- **WhatsApp Konsultasi Cepat:** [https://wa.me/6282376737701](https://wa.me/6282376737701) (0823-7673-7701)
+- **Email Penawaran Proyek:** antoni.pireki@gmail.com / sales@pireki.id
+- **Website Utama:** [https://pireki.id](https://pireki.id)
+- **YouTube Resmi:** [https://www.youtube.com/@pireki](https://www.youtube.com/@pireki)
+- **Instagram Resmi:** [https://www.instagram.com/partisipireki/](https://www.instagram.com/partisipireki/)
+- **Facebook Resmi:** [https://web.facebook.com/partisipireki](https://web.facebook.com/partisipireki)

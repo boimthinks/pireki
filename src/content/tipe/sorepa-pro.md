@@ -2,7 +2,7 @@
 title: "Sorepa Pro"
 slug: "sorepa-pro"
 featured_image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnD4ZJUCc6ImCDtFC5bS2kuhf-KUtcSgkOUp3ib95pZO2tuD2YRYDwWZf1rlqfvTH55FPA7rzP0QPKtYdXaB7pXOYfgwkeY_60zzr5qa11_H4ohLWb4fAM99IYE2ZkMRf5lsorwPYzIIRqu9iKW46LvhiMfOE3y-Ikr6J5HHGYm-ToekX0e24JnVE04MCH/s600/dinding_partisi_pireki_tipe_sorepa_stacking_st_100.jpg"
-price: "2700000"
+price: "2875000"
 description: "Sorepa Pro jadi juara dalam peredaman suara tingkat tinggi, sempurna untuk ruang besar yang butuh isolasi maksimal. Kualitas premiumnya bikin diskusi atau presentasi jadi fokus, tanpa gangguan kebisingan."
 specifications:
   - "Hollow Frame 5x5"

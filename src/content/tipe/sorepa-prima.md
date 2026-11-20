@@ -2,7 +2,7 @@
 title: "Sorepa Prima"
 slug: "sorepa-prima"
 featured_image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijKbS-4pKLAvouqGkvsFkmS15lL808ccLGsEs8bkB5RS8hQmBVGh1yyyA5dnCPbt-0UacjCdrUNnyd1ae9Ajvf5i6nJMWVKU6TeIsqwMatPSmjRNICR28id_gICEHbqyXcC-9f-AHXvAO2zKg0USkirSf8VBaSrEHdvlZHch8EeQwIEkXKVP48CskfHlPX/s600/Pintu-Partisi-Redam-scaled.jpg"
-price: "2450000"
+price: "2650000"
 description: "Sorepa Prima unggul dengan peredaman suara yang lebih mantap, dirancang untuk profil lama yang tetap ingin suasana hening. Cocok buat ruang rapat atau pelatihan, menjamin kenyamanan tanpa gangguan bising dari luar."
 specifications:
   - "Hollow Frame 5x5"

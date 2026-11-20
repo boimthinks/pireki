@@ -37,12 +37,12 @@ CV. Pireki Asia menghadirkan berbagai macam tipe partisi lipat geser kelas premi
 ### 1. SOREPA STUCKING (Sound Reduce Partition)
 Pilihan utama yang menghadirkan harmoni sempurna antara estetika tinggi dan kinerja akustik yang luar biasa. Desainnya yang mewah memberikan sentuhan elegan pada interior, menjadikannya solusi ideal untuk ruang rapat eksekutif, *ballroom* hotel, atau area yang mengutamakan privasi tingkat tinggi.
 *   **Karakteristik Utama:** Kedap suara superior, desain premium, dan sistem parkir panel (*stucking*) yang rapi.
-*   **Estimasi Harga:** **Rp 2.300.000 per meter persegi**.
+*   **Estimasi Harga:** **Rp 2.650.000 per meter persegi**.
 
 ### 2. SAMOWA PERSECTION (Semi Modern Wall)
 Menawarkan solusi penyekat ruangan yang sangat fleksibel untuk berbagai macam aktivitas arsitektural. Tipe ini menjadi opsi cerdas untuk ruang rapat formal, aula serbaguna, hingga ruang kelas yang membutuhkan adaptabilitas tinggi dengan performa peredaman suara standar yang baik.
 *   **Karakteristik Utama:** Penyeimbang terbaik antara kualitas fungsional dan nilai ekonomis.
-*   **Estimasi Harga:** **Rp 1.689.000 per meter persegi**.
+*   **Estimasi Harga:** **Rp 2.150.000 per meter persegi**.
 
 ### 3. SAMOWA LIPAT
 Membawa konsep partisi geser ke tingkat praktis yang lebih sederhana. Desain lipatnya yang ringkas memungkinkan pengguna untuk mengubah konfigurasi ruangan dengan sangat cepat tanpa kesulitan mekanis yang berarti. Sangat cocok untuk ruangan yang kerap berubah fungsi, seperti ruang seminar yang dialihfungsikan menjadi ruang kreatif atau galeri pameran.
@@ -51,7 +51,7 @@ Membawa konsep partisi geser ke tingkat praktis yang lebih sederhana. Desain lip
 ### 4. SOREPA 1 RODA
 Solusi insulasi suara unik yang dilengkapi dengan sistem satu roda terintegrasi pada setiap panelnya. Sistem ini memberikan mobilitas tanpa batas, memudahkan pengguna untuk menggeser, memindahkan, dan menata partisi sesuai konfigurasi layout yang sering berganti.
 *   **Karakteristik Utama:** Mobilitas tinggi, pergeseran halus, dan kokoh.
-*   **Estimasi Harga:** **Rp 2.150.000 per meter persegi**.
+*   **Estimasi Harga:** **Rp 2.650.000 per meter persegi**.
 
 ### Video Demonstrasi Produk:
 Untuk melihat langsung bagaimana mekanisme kerja, kelancaran pergeseran, serta proses pelipatan panel partisi di lapangan, Anda dapat menyaksikan video dokumentasi proyek kami melalui tautan berikut: [Demo Partisi Geser Pireki di YouTube](https://www.youtube.com/watch?v=8QiXH8ve0Q8).

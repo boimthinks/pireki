@@ -32,7 +32,7 @@ Gerak lipat disokong rel dan roda di bagian atas untuk Samowa Lipat, sementara N
 | Peredam | Glasswool 30 kg/m3 (semi) | Tidak ada | Tidak ada |
 | Rel dan roda | Atas | Atas dan bawah | Atas dan bawah |
 | Jack mekanik | Tidak | Tidak | Tidak |
-| Harga referensi | Rp 1.758.000/m2 | Rp 1.378.000/m2 | Budget (estimasi via WA) |
+| Harga referensi | Rp 2.000.000/m2 | Rp 1.650.000/m2 | Budget (estimasi via WA) |
 | Cocok untuk | Kantor, kelas, ibadah, studio | Toko, kafe, aula, hunian | Hunian, partisi ringan |
 
 Samowa Lipat dipilih bila Anda butuh redam suara ringan dan tampilan lebih rapi untuk ruang kelas atau tempat ibadah. Nice Partition pas untuk ruko dan kafe yang buka tutup partisi hampir tiap jam namun punya batas anggaran ketat. PVC Folding Door menyasar hunian yang hanya butuh pembatas visual tanpa tuntutan peredaman.
@@ -45,8 +45,8 @@ Ambil contoh ruangan dengan bukaan lebar 6 meter dan tinggi 3 meter, total luas 
 
 | Item | Volume | Harga referensi/m2 | Estimasi |
 |---|---|---|---|
-| Samowa Lipat | 18 m2 | Rp 1.758.000 | Rp 31.644.000 |
-| Nice Partition | 18 m2 | Rp 1.378.000 | Rp 24.804.000 |
+| Samowa Lipat | 18 m2 | Rp 2.000.000 | Rp 36.000.000 |
+| Nice Partition | 18 m2 | Rp 1.650.000 | Rp 29.700.000 |
 | Pengiriman luar kota | 1 paket | Survei tim | Konsultasi |
 | Jasa pemasangan | 1 titik | Tergantung akses | Konsultasi |
 

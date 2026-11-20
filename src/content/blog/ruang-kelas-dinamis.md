@@ -68,7 +68,7 @@ Untuk kebutuhan ruang kelas di lingkungan pendidikan, CV. Pireki Asia menawarkan
 
 
 
-### Samowa Lipat – *Rp 1.850.000 /m²*
+### Samowa Lipat – *Rp 2.000.000 /m²*
 
 Samowa Lipat menjadi pilihan populer untuk ruang kelas yang membutuhkan pembagian area secara cepat dan praktis. Dengan sistem lipat dan desain yang ringan, partisi ini mudah digunakan oleh staf tanpa perlu peralatan khusus.
 
@@ -90,7 +90,7 @@ Cocok untuk sekolah dasar hingga menengah yang membutuhkan fleksibilitas ruang t
 
 
 
-### Sorepa – *Rp 2.450.000 /m²*
+### Sorepa – *Rp 2.650.000 /m²*
 
 Jika sekolah atau kampus menginginkan partisi dengan peredaman suara yang lebih tinggi, Sorepa adalah opsi ideal.
 
@@ -112,7 +112,7 @@ Sorepa sangat direkomendasikan untuk ruang kelas di kampus atau lembaga pelatiha
 
 
 
-### Nice Partition – *Rp 1.550.000 /m²*
+### Nice Partition – *Rp 1.650.000 /m²*
 
 Untuk sekolah yang mencari solusi ekonomis namun tetap berfungsi baik sebagai pemisah ruang, Nice Partition menjadi jawaban yang efisien.
 

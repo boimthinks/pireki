@@ -11,7 +11,7 @@ kesimpulan: "Memilih sekat ruangan buka tutup membutuhkan kecermatan antara alok
 
 Kebutuhan membagi ruangan secara praktis tanpa membangun tembok permanen membuat sistem sekat buka-tutup kian diminati. Pemilik rumah, pengelola kantor, hingga kontraktor renovasi sering kali mencari alternatif penyekat fleksibel yang bisa dilipat saat butuh ruangan luas dan ditutup kembali saat butuh privasi.
 
-Salah satu pertanyaan paling awal yang selalu muncul di lapangan adalah perihal biaya per meter persegi. Mengapa harga pintu lipat PVC di pasaran berkisar antara Rp 1,5 juta hingga Rp 1,9 juta per meter, sementara partisi lipat panel kayu pabrikan bisa berada di kisaran Rp 1,3 juta hingga Rp 1,7 jutaan?
+Salah satu pertanyaan paling awal yang selalu muncul di lapangan adalah perihal biaya per meter persegi. Mengapa harga pintu lipat PVC di pasaran berkisar antara Rp 1,5 juta hingga Rp 1,9 juta per meter, sementara partisi lipat panel kayu pabrikan bisa berada di kisaran Rp 1,65 juta hingga Rp 2 juta?
 
 Artikel ini membedah faktor pembentuk harga sekat ruangan buka-tutup, anatomi material PVC, serta perbandingannya dengan sistem partisi lipat komersial agar Anda tidak salah mengalokasikan anggaran.
 
@@ -22,8 +22,8 @@ Harga sekat ruangan sangat dipengaruhi oleh bahan panel, jenis rel gantung, sert
 | Jenis Sekat Ruangan | Sistem Operasional | Material Inti Panel | Estimasi Harga per m² | Kemampuan Redam Suara |
 |---|---|---|---|---|
 | **Pintu Lipat PVC Standar** | Folding gantung | Daun PVC hollow 1 cm | Rp 1.500.000 – Rp 1.900.000 | Sangat rendah (pembatas visual saja) |
-| **Nice Partition Pireki** | Folding atas-bawah | Rangka hollow 4x4, multiplek 9 mm | ± Rp 1.378.000 | Cukup (sekat fisik tanpa peredam) |
-| **Samowa Lipat Pireki** | Folding engsel | Hollow 4x4, glasswool 30 kg/m³ | ± Rp 1.758.000 | Sedang (semi redam gema) |
+| **Nice Partition Pireki** | Folding atas-bawah | Rangka hollow 4x4, multiplek 9 mm | ± Rp 1.650.000 | Cukup (sekat fisik tanpa peredam) |
+| **Samowa Lipat Pireki** | Folding engsel | Hollow 4x4, glasswool 30 kg/m³ | ± Rp 2.000.000 | Sedang (semi redam gema) |
 | **Sorepa Geser Pireki** | Sliding mandiri | Hollow 5x5, rockwool 80 kg/m³ | Kelas Premium | Sangat tinggi (kedap hingga 60 dB) |
 
 Taksiran harga di atas umumnya dihitung berdasarkan luas bukaan (*opening*) kusen, yaitu perkalian tinggi ruangan dengan lebar bentang dinding yang akan disekat.
@@ -64,7 +64,7 @@ Untuk kebutuhan gedung komersial, aula instansi, kampus, dan ruang rapat kantor,
 ### Nice Partition untuk Anggaran Efisien
 Nice Partition dibangun menggunakan rangka hollow 4x4 berlapis kayu meranti dan multiplek 9 mm dengan ketebalan panel 6 cm. Sistem ini dilengkapi rel dan roda atas serta penuntun bawah.
 
-Tipe ini pernah diaplikasikan di proyek Balai Desa Masangan Wetan untuk membagi aula pertemuan warga secara fleksibel. Dengan estimasi biaya sekitar Rp 1.378.000 per meter persegi, pengelola proyek mendapatkan dinding penyekat yang kokoh, rapi, dan tahan benturan.
+Tipe ini pernah diaplikasikan di proyek Balai Desa Masangan Wetan untuk membagi aula pertemuan warga secara fleksibel. Dengan estimasi biaya sekitar Rp 1.650.000 per meter persegi, pengelola proyek mendapatkan dinding penyekat yang kokoh, rapi, dan tahan benturan.
 
 ### Samowa Lipat untuk Ruang Kelas dan Ruang Rapat
 Jika ruangan Anda membutuhkan peredaman gema suara, tipe Samowa Lipat adalah pilihan ideal. Di dalam panel setebal 6 cm disematkan lapisan insulasi glasswool berdensitas 30 kg/m³ yang mampu menyerap pantulan gema ruangan.

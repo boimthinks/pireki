@@ -80,7 +80,7 @@ Agar ruang konferensi Anda benar-benar multifungsi dan efisien, memilih jenis pa
 
 
 
-### Sorepa Pro – Rp 2.700.000/m²
+### Sorepa Pro – Rp 2.875.000/m²
 
 Cocok untuk: Ruang konferensi premium yang membutuhkan peredaman suara maksimal.
 
@@ -95,7 +95,7 @@ Cocok untuk: Ruang konferensi premium yang membutuhkan peredaman suara maksimal.
 
 
 
-### Sorepa Prima – Rp 2.450.000/m²
+### Sorepa Prima – Rp 2.650.000/m²
 
 Cocok untuk: Ruang konferensi menengah hingga besar.
 
@@ -125,7 +125,7 @@ Cocok untuk: Ruang konferensi yang mengutamakan kepraktisan dan tampilan elegan.
 
 
 
-### Samowa Lipat – Rp 1.850.000/m²
+### Samowa Lipat – Rp 2.000.000/m²
 
 Cocok untuk: Ruang konferensi dengan kebutuhan mobilitas tinggi.
 

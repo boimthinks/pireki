@@ -2,7 +2,7 @@
 title: "Sorepa"
 slug: "sorepa"
 featured_image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvn0o0jfnR8vYfzdN6B8q6LzqjrYOPmabB0u1x30R1H5l7rjpWUHh9_GkTbPrjW9W20LkWF7Z-5g_mXdcKlqHDPKuydrus9VCks7HSKwPPhVSYu6O7hOVbMfV4frT8COp45WaLcC0xfuA8V8k4R3ejz8XEwJV9DNZU2TSf1mRaA05qQvwYQyynFJ-S-R5v/s600/dinding_partisi_pireki_tipe_sorepa.jpg"
-price: "2450000"
+price: "2650000"
 description: "Sorepa menawarkan peredaman suara yang handal untuk ruang multifungsi, ideal buat kantor atau resto yang butuh privasi tanpa ribet. cocok untuk berbagai kebutuhan dengan harga yang kompetitif."
 specifications:
   - "Hollow Frame 5x5"
@@ -22,7 +22,7 @@ Partisi Pireki Tipe Sorepa menawarkan peredaman suara yang handal berkat rockwoo
 
 Desainnya yang simpel namun elegan memberikan nilai tambah estetika tanpa mengorbankan kepraktisan. Frame aluminium 70 mm menciptakan tampilan modern yang ringkas, sementara opsi finishing yang variatif memungkinkan partisi ini menyatu dengan berbagai gaya interior. Sorepa adalah bukti bahwa fungsi dan keindahan bisa berjalan beriringan.
 
-Harga kompetitif menjadi salah satu keunggulan utama Sorepa. Dengan Rp. 2.450.000 per meter persegi, partisi ini memberikan solusi berkualitas tinggi yang terjangkau, menjadikannya pilihan bijak untuk proyek dengan anggaran terbatas namun tetap mengutamakan performa dan estetika.
+Harga kompetitif menjadi salah satu keunggulan utama Sorepa. Dengan Rp. 2.650.000 per meter persegi, partisi ini memberikan solusi berkualitas tinggi yang terjangkau, menjadikannya pilihan bijak untuk proyek dengan anggaran terbatas namun tetap mengutamakan performa dan estetika.
 
 ## Spesifikasi Berkualitas Tinggi
 

@@ -66,7 +66,7 @@ Keberhasilan implementasi partisi geser kelas Pireki tersebar di berbagai jenjan
 ## Pertanyaan Umum Seputar Partisi Ruang Kelas
 
 Berapa biaya pemasangan partisi ruang kelas per meter persegi?
-Biaya partisi ruang kelas bervariasi bergantung tipe yang dipilih. Untuk tipe semi-redam suara populer seperti Samowa Lipat berada di kisaran estimasi Rp 1.758.000 per meter persegi, sedangkan tipe ekonomis Nice Partition berada di kisaran Rp 1.378.000 per meter persegi. Tipe Sorepa kelas kedap suara tinggi dihitung berdasarkan dimensi opening dan spesifikasi rockwool.
+Biaya partisi ruang kelas bervariasi bergantung tipe yang dipilih. Untuk tipe semi-redam suara populer seperti Samowa Lipat berada di kisaran estimasi Rp 2.000.000 per meter persegi, sedangkan tipe ekonomis Nice Partition berada di kisaran Rp 1.650.000 per meter persegi. Tipe Sorepa kelas kedap suara tinggi dihitung berdasarkan dimensi opening dan spesifikasi rockwool.
 
 Apakah partisi geser ruang kelas aman untuk murid sekolah dasar?
 Sangat aman. Partisi ruang kelas Pireki menggunakan sistem rel gantung atas murni tanpa rel tanam di lantai. Ketiadaan tonjolan atau parit di lantai menghilangkan risiko siswa tersandung saat berlari dan memudahkan pembersihan ruang kelas setiap hari.

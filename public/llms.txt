@@ -1,6 +1,6 @@
 # pireki.id — CV. Pireki Asia
 
-> [pireki.id](https://pireki.id) — Produsen partisi geser, partisi lipat, movable wall, dan penyekat ruangan di Indonesia sejak 2008. Berbasis di Surabaya, melayani 34 kota di seluruh Indonesia dengan lebih dari 1.200 proyek terpasang.
+> [pireki.id](https://pireki.id) — Produsen partisi geser, partisi lipat, movable wall, dan penyekat ruangan di Indonesia sejak 2008. Berbasis di Surabaya, melayani 34 kota di seluruh Indonesia dengan lebih dari 1.200 proyek terpasang. Dokumentasi teknis lengkap tersedia di [https://pireki.id/llms-full.txt](https://pireki.id/llms-full.txt).
 
 ## Tentang Perusahaan
 
@@ -20,17 +20,17 @@
 
 | Produk | Harga/m2 | Fitur Utama |
 |---|---|---|
-| Sorepa Pro | Rp 2.700.000 | Peredaman suara premium, Rockwool 80 Kg/m3, Frame Aluminium 105 mm |
-| Sorepa Prima | Rp 2.450.000 | Peredaman suara unggul, Rockwool 60 Kg/m3, Frame Aluminium 78 mm |
-| Sorepa | Rp 2.450.000 | Peredaman suara handal, Rockwool 60 Kg/m3, Frame Aluminium 70 mm |
+| Sorepa Pro | Rp 2.875.000 | Peredaman suara premium, Rockwool 80 Kg/m3, Frame Aluminium 105 mm |
+| Sorepa Prima | Rp 2.650.000 | Peredaman suara unggul, Rockwool 60 Kg/m3, Frame Aluminium 78 mm |
+| Sorepa | Rp 2.650.000 | Peredaman suara handal, Rockwool 60 Kg/m3, Frame Aluminium 70 mm |
 
 ### Partisi Lipat (Folding Partitions)
 
 | Produk | Harga/m2 | Fitur Utama |
 |---|---|---|
 | Samowa Persection | Rp 2.150.000 | Panel folding dengan Rockwool 30 kg/m3, system geser |
-| Samowa Lipat | Rp 1.850.000 | Folding door, Glasswool 30 Kg/m3, finishing kain/HPL |
-| Nice Partition | Rp 1.550.000 | Paling ekonomis, frame Hollow 4x4, finishing MDF/Multiplek |
+| Samowa Lipat | Rp 2.000.000 | Folding door, Glasswool 30 Kg/m3, finishing kain/HPL |
+| Nice Partition | Rp 1.650.000 | Paling ekonomis, frame Hollow 4x4, finishing MDF/Multiplek |
 
 ## Aplikasi Ruangan
 
@@ -77,6 +77,8 @@
 
 ## Topik Insights Terkini
 
+- [Portofolio Proyek Partisi Hotel](https://pireki.id/insights/portofolio-proyek-partisi-geser-hotel)
+- [Batas Defleksi Struktur Gantung Partisi Ballroom](https://pireki.id/insights/batas-defleksi-struktur-gantung-partisi-geser-ballroom)
 - [Partisi Gypsum vs Partisi Geser](https://pireki.id/insights/partisi-gypsum-vs-partisi-geser)
 - [Panduan RAB Konstruksi dengan AI](https://pireki.id/insights/buat-rab-dengan-ai)
 - [Uji Kebisingan Partisi Geser vs Dinding Gypsum](https://pireki.id/insights/uji-kebisingan-desibel-partisi-geser-vs-gypsum)
@@ -97,6 +99,6 @@ Partisi geser, partisi lipat, movable wall, operable wall, penyekat ruangan, pem
 ## Struktur Data
 
 - **Organization:** CV. Pireki Asia, penyekat ruangan profesional di Indonesia
-- **Product:** Enam produk partisi (Nice Partition, Samowa Lipat, Samowa Persection, Sorepa, Sorepa Prima, Sorepa Pro) dengan rentang harga Rp 1.550.000 — Rp 2.700.000 per m2
+- **Product:** Enam produk partisi (Nice Partition, Samowa Lipat, Samowa Persection, Sorepa, Sorepa Prima, Sorepa Pro) dengan rentang harga Rp 1.650.000 — Rp 2.875.000 per m2
 - **Service:** Konsultasi gratis, pemasangan baru, maintenance service
 - **Area:** 34 kota di Indonesia termasuk Jabodetabek, Surabaya, Bandung, Medan, Makassar, Denpasar

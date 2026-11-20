@@ -90,7 +90,7 @@ Di **kelas sekolah** atau **aula universitas**, **partisi lipat** hemat biaya ub
  	**Ruang Publik**
 **Tempat ibadah** dan **restoran** manfaatkan **movable partition** untuk sesuaikan kapasitas. Di masjid Medan, **partisi geser PVC** pisahkan area pria dan wanita saat ramai—biaya Rp 8 juta untuk 40 m², jauh di bawah dinding permanen. Restoran di Jakarta gunakan **aluminium + kaca** untuk beri kesan modern sekaligus bagi ruang makan privat.
  	**Ruang Pribadi**
-Untuk **kantor rumah** atau **studio kecil**, **partisi ringan** seperti **Nice Partition** dari Pireki (Rp 1.550.000/m²) jadi solusi hemat. Pengusaha di Bandung ubah garasi 20 m² jadi studio podcast dengan **partisi fleksibel**—fleksibel dan estetis tanpa renovasi besar.
+Untuk **kantor rumah** atau **studio kecil**, **partisi ringan** seperti **Nice Partition** dari Pireki (Rp 1.650.000/m²) jadi solusi hemat. Pengusaha di Bandung ubah garasi 20 m² jadi studio podcast dengan **partisi fleksibel**—fleksibel dan estetis tanpa renovasi besar.
 
 
 Dari **event hall** hingga **ruang konferensi**, partisi geser dan lipat buktikan diri sebagai alat desain interior yang adaptif—produsen seperti Pireki Asia jawab kebutuhan ini dengan produk **custom** yang sesuai fungsi dan anggaran Anda.

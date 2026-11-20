@@ -20,9 +20,9 @@ Partisi geser (sliding partition) digeser ke samping dan bisa menumpuk rapi di s
 
 | Produk | Harga per m² | Keunggulan |
 |---|---|---|
-| Sorepa Pro | Rp 2.700.000 | Peredaman suara premium, rockwool 80 kg/m³, frame aluminium 105 mm |
-| Sorepa Prima | Rp 2.450.000 | Peredaman suara unggul, rockwool 60 kg/m³, frame aluminium 78 mm |
-| Sorepa | Rp 2.450.000 | Peredaman suara handal, rockwool 60 kg/m³, frame aluminium 70 mm |
+| Sorepa Pro | Rp 2.875.000 | Peredaman suara premium, rockwool 80 kg/m³, frame aluminium 105 mm |
+| Sorepa Prima | Rp 2.650.000 | Peredaman suara unggul, rockwool 60 kg/m³, frame aluminium 78 mm |
+| Sorepa | Rp 2.650.000 | Peredaman suara handal, rockwool 60 kg/m³, frame aluminium 70 mm |
 
 Ulasan lengkap untuk setiap tipe tersedia di halaman [Partisi Geser](https://pireki.id/geser) dan [katalog semua tipe partisi](https://pireki.id/tipe).
 
@@ -33,8 +33,8 @@ Partisi lipat (folding partition) dilipat menyerupai harmonika sehingga hemat te
 | Produk | Harga per m² | Keunggulan |
 |---|---|---|
 | Samowa Persection | Rp 2.150.000 | Panel folding dengan rockwool 30 kg/m³ dan sistem geser |
-| Samowa Lipat | Rp 1.850.000 | Folding door, glasswool 30 kg/m³, finishing kain atau HPL |
-| Nice Partition | Rp 1.550.000 | Pilihan ekonomis, frame hollow 4x4, finishing MDF atau multiplek |
+| Samowa Lipat | Rp 2.000.000 | Folding door, glasswool 30 kg/m³, finishing kain atau HPL |
+| Nice Partition | Rp 1.650.000 | Pilihan ekonomis, frame hollow 4x4, finishing MDF atau multiplek |
 
 Daftar produk lipat selengkapnya ada di halaman [Partisi Lipat](https://pireki.id/lipat).
 

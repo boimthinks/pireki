@@ -21,7 +21,7 @@ Gedung pertemuan butuh yang pertama. SNI 03-6386-2000 menetapkan batas kebisinga
 
 ## Titik lemah partisi lipat biasa (Nice)
 
-Nice Partition adalah sistem lipat paling terjangkau dari Pireki. Rangkanya memakai hollow besi 4x4, panel multiplek/MDF 9 mm, lis aluminium, serta rel roda atas dan bawah. Harga referensinya berada di kisaran Rp 1.378.000 per meter persegi.
+Nice Partition adalah sistem lipat paling terjangkau dari Pireki. Rangkanya memakai hollow besi 4x4, panel multiplek/MDF 9 mm, lis aluminium, serta rel roda atas dan bawah. Harga referensinya berada di kisaran Rp 1.650.000 per meter persegi.
 
 Kelemahan akustiknya bersifat struktural, bukan sekadar kualitas material. Sistem lipat mengandalkan engsel kupu-kupu yang menyambungkan tiap daun pintu. Di setiap sambungan engsel itu selalu ada celah mikro, baik dari pin engsel maupun dari toleransi lipatan antar daun. Suara, terutama frekuensi menengah, leluasa merambat lewat celah-celah itu.
 
@@ -72,7 +72,7 @@ Pilihan tipe bergantung pada seberapa ketat tuntutan privasi suara ruangan terse
 | Kebutuhan rel lantai | Tidak ada (top-hung) | Rel atas dan bawah | Rel atas dan bawah |
 | Inti peredam | Rockwool 80 kg/m3 | Glasswool 30 kg/m3 | Tidak ada |
 | Fleksibilitas ruang | Tinggi, bisa dibuka penuh | Sedang | Sedang |
-| Estimasi harga per m2 | Premium (hubungi untuk penawaran) | Rp 1.758.000 (referensi) | Rp 1.378.000 (referensi) |
+| Estimasi harga per m2 | Premium (hubungi untuk penawaran) | Rp 2.000.000 (referensi) | Rp 1.650.000 (referensi) |
 
 Sebagai ilustrasi, aula gedung pertemuan berdimensi lebar 12 meter dan tinggi 4 meter (total 48 m2) membutuhkan sekitar 48 m2 panel. Untuk sistem Sorepa, biaya pengadaan panel ditambah pekerjaan struktur gantungan balok WF di atas plafon serta penyekat akustik plenum. Angka pastinya bergantung pada pemilihan finishing (HPL standar atau kain fabric akustik) dan kondisi elevasi dak beton ke plafon eksisting. Tim Pireki akan menghitungnya setelah survei lokasi.
 

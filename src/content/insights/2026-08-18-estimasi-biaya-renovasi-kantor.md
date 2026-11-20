@@ -41,9 +41,9 @@ Dari pengalaman kami menangani proyek Dinas Perumahan Surabaya hingga PT Gema Te
 
 ## Kisaran Biaya Partisi per m2
 
-Dari daftar harga referensi kami, partisi lipat Nice Partition berada di kisaran Rp1,3 juta per m2. Untuk partisi lipat Samowa yang lebih tebal dan semi peredam, angkanya naik ke sekitar Rp1,7 juta per m2.
+Dari daftar harga referensi kami, partisi lipat Nice Partition berada di kisaran Rp1,65 juta per m2. Untuk partisi lipat Samowa yang lebih tebal dan semi peredam, angkanya naik ke sekitar Rp2 juta per m2.
 
-Jika kebutuhan Anda adalah peredaman suara serius, partisi geser Sorepa Pro masuk segmen premium dengan harga referensi Rp2,7 juta per m2. Selisih harga ini sebanding dengan perbedaan fungsi: makin tinggi kepadatan peredam dan makin baik mekanisme gesernya, makin mahal biayanya.
+Jika kebutuhan Anda adalah peredaman suara serius, partisi geser Sorepa Pro masuk segmen premium dengan harga referensi Rp2,875 juta per m2. Selisih harga ini sebanding dengan perbedaan fungsi: makin tinggi kepadatan peredam dan makin baik mekanisme gesernya, makin mahal biayanya.
 
 Harga referensi tersebut adalah estimasi, bukan angka final. Biaya akhir dihitung dari luas bukaan, jumlah panel, aksesori, sistem rel, dan kondisi struktur gedung. Karena itu kami selalu melakukan survey lokasi sebelum memberikan penawaran.
 

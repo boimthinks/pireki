@@ -18,26 +18,26 @@ Memilih jenis partisi geser yang tepat sangat memengaruhi total biaya pemasangan
 Berikut ini adalah jenis-jenis partisi geser dari Pireki beserta kisaran harga per meter perseginya:
 
  	Sorepa Pro
-Harga: Rp 2.700.000/m²
+Harga: Rp 2.875.000/m²
 Merupakan tipe partisi premium dari Pireki dengan spesifikasi unggulan seperti frame aluminium 105 mm, multiplek/MDF 9–12 mm, dan rockwool 80 kg/m³. Dilengkapi rubber seal dan sheet foam 3 mm untuk kualitas akustik optimal. Cocok untuk gedung kantor, ballroom, dan fasilitas eksklusif yang membutuhkan peredaman suara maksimal.
  	Sorepa Prima
-Harga: Rp 2.450.000/m²
+Harga: Rp 2.650.000/m²
 Memiliki spesifikasi hampir setara dengan Sorepa Pro namun menggunakan frame aluminium 78 mm dan rockwool 60 kg/m³. Direkomendasikan untuk ruang pertemuan perusahaan atau ruang kelas yang memerlukan tingkat privasi cukup tinggi.
  	Sorepa
-Harga: Rp 2.450.000/m²
+Harga: Rp 2.650.000/m²
 Menggunakan frame aluminium 70 mm dengan material peredam yang cukup mumpuni. Tipe ini memberikan keseimbangan antara fungsi akustik dan efisiensi biaya, sangat ideal untuk sekolah atau ruang serbaguna instansi pemerintahan.
  	Samowa Persection
 Harga: Rp 2.150.000/m²
 Menggunakan finishing kain fabrik, wallpaper, atau HPL dengan sistem geser dan grendel setara Dekson. Materialnya lebih ringan dengan rockwool 30 kg/m³. Cocok untuk ruang ibadah atau aula komunitas yang membutuhkan estetika dan fleksibilitas ruang.
  	Samowa Lipat
-Harga: Rp 1.850.000/m²
+Harga: Rp 2.000.000/m²
 Tipe ini menggunakan sistem lipat, bukan sliding satu panel, dengan desain yang ringkas dan praktis. Material yang digunakan cukup ringan dan ekonomis, menjadikannya pilihan tepat untuk ruang kelas atau tempat pelatihan yang membutuhkan pengaturan ruang cepat dan efisien.
  	Nice Partition
-Harga: Rp 1.550.000/m²
+Harga: Rp 1.650.000/m²
 Pilihan paling ekonomis dengan struktur rangka hollow 4x4 dan MDF/multiplek standar. Sangat cocok untuk ruang kelas tambahan, sekat ruang kantor sederhana, atau keperluan penyekatan fungsional dengan anggaran terbatas.
 
 
-Dari daftar di atas, dapat disimpulkan bahwa harga partisi ruangan Pireki berkisar antara Rp 1,55 juta hingga Rp 2,7 juta per meter persegi, tergantung pada spesifikasi teknis dan sistem mekanis yang digunakan. Perbedaan harga ini harus disesuaikan dengan fungsi ruang, frekuensi penggunaan, serta kebutuhan desain dan akustik.
+Dari daftar di atas, dapat disimpulkan bahwa harga partisi ruangan Pireki berkisar antara Rp 1,65 juta hingga Rp 2,875 juta per meter persegi, tergantung pada spesifikasi teknis dan sistem mekanis yang digunakan. Perbedaan harga ini harus disesuaikan dengan fungsi ruang, frekuensi penggunaan, serta kebutuhan desain dan akustik.
 
 Mengetahui rentang harga berdasarkan tipe sangat penting untuk merancang anggaran proyek secara akurat, sekaligus membantu memilih tipe partisi yang paling sesuai tanpa mengorbankan kualitas dan kebutuhan teknis bangunan.
 ## Faktor Penentu Biaya Pemasangan Partisi Geser
@@ -45,7 +45,7 @@ Mengetahui rentang harga berdasarkan tipe sangat penting untuk merancang anggara
 Banyak pihak tertarik menggunakan partisi geser karena fleksibilitas dan nilai tambahnya terhadap ruang. Namun, memahami faktor-faktor yang memengaruhi biaya pemasangan partisi geser sangat penting agar tidak terjadi pembengkakan anggaran atau kesalahan estimasi. Berikut adalah empat faktor utama yang menentukan total biaya:
 
  	Pemilihan Tipe Partisi
-Tipe partisi menentukan harga per meter persegi. Seperti pada katalog Pireki, harga partisi geser bervariasi mulai dari Rp 1.550.000/m² (Nice Partition) hingga Rp 2.700.000/m² (Sorepa Pro). Semakin tinggi kebutuhan akustik, ketahanan, dan sistem relnya, semakin tinggi pula harga material dan teknologinya.
+Tipe partisi menentukan harga per meter persegi. Seperti pada katalog Pireki, harga partisi geser bervariasi mulai dari Rp 1.650.000/m² (Nice Partition) hingga Rp 2.875.000/m² (Sorepa Pro). Semakin tinggi kebutuhan akustik, ketahanan, dan sistem relnya, semakin tinggi pula harga material dan teknologinya.
  	Ukuran Lebar dan Tinggi Ruangan
 Perhitungan harga didasarkan pada luas area (m²) yang akan dipasangi partisi. Misalnya, ruangan berukuran 8 meter (lebar) x 3 meter (tinggi) memiliki total luas 24 m². Semakin tinggi dan lebar ruangan, semakin banyak panel yang dibutuhkan, serta semakin kompleks sistem rel dan pemasangannya.
  	Lokasi Pemasangan
@@ -73,8 +73,8 @@ Estimasi Biaya
 
 
 **Tipe Partisi**
-Sorepa – Rp 2.450.000/m²
-Rp 2.450.000 x 24 m² = Rp 58.800.000
+Sorepa – Rp 2.650.000/m²
+Rp 2.650.000 x 24 m² = Rp 63.600.000
 
 
 **Ongkos Kirim**
@@ -94,7 +94,7 @@ Tiket PP 2 teknisi, hotel 2 malam, makan, transport
 
 **Total Estimasi Biaya**
 
-**Rp 69.800.000**
+**Rp 74.600.000**
 
 
 

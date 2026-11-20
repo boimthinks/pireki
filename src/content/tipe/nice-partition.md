@@ -2,7 +2,7 @@
 title: "Nice Partition"
 slug: "nice-partition"
 featured_image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9S7R-zXtSBc5rg6E7Ot18cZRqR9H2VjijFAzJmeVYE-i6BF7_qb7zRd8mNNB8zoByUixCe_Rbd_LOmImZ2JzhtvJ7ol-rcq2MDaV7BXFCI3vDorsDMkJ9GxAU9Ev6ikeuqbf6WXFpDBilW8R0wY2HsXQHBCLe3S0hXpu7TOruvjPrXUWU-qEFUaP7h2Gw/s600/type-nice-partition_fixed.jpg"
-price: "1550000"
+price: "1650000"
 description: "Nice partition ini merupakan produk partisi lipat yang paling ekonomis dari pireki asia, meskipun terbilang paling murah tapi tidak menghilangkan sedikitpun kesan elegan dan estetik untuk ruangan anda."
 specifications:
   - "Frame Hollow 4 x 4"
@@ -17,7 +17,7 @@ Partisi Pireki Tipe Nice Partition adalah jawaban untuk kebutuhan penyekatan rua
 
 ## Keunggulan Partisi Pireki Tipe Nice Partition
 
-Partisi Pireki Tipe Nice Partition menawarkan keunggulan utama dalam hal keterjangkauan. Dengan harga Rp. 1.550.000 per meter persegi, ini adalah opsi paling ekonomis dari Pireki, memungkinkan Anda membagi ruangan tanpa beban finansial besar. Meski terjangkau, partisi ini tetap memberikan solusi fungsional yang andal untuk berbagai kebutuhan.
+Partisi Pireki Tipe Nice Partition menawarkan keunggulan utama dalam hal keterjangkauan. Dengan harga Rp. 1.650.000 per meter persegi, ini adalah opsi paling ekonomis dari Pireki, memungkinkan Anda membagi ruangan tanpa beban finansial besar. Meski terjangkau, partisi ini tetap memberikan solusi fungsional yang andal untuk berbagai kebutuhan.
 
 Keindahan estetika tetap menjadi prioritas pada Nice Partition. Meskipun dirancang sebagai opsi hemat, aluminium lis dan finishing yang rapi memastikan partisi ini tidak kehilangan kesan elegan. Cocok untuk ruangan sederhana seperti rumah, studio kecil, atau ruang serbaguna, Nice Partition membuktikan bahwa harga murah tidak harus berarti kompromi pada tampilan.
 

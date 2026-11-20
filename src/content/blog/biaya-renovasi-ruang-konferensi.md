@@ -58,7 +58,7 @@ Setiap jenis ruang konferensi punya kebutuhan unik yang memengaruhi biaya renova
 **Auditorium** punya prioritas akustik dan visibilitas—ideal untuk presentasi atau seminar formal. Panel akustik dinding (Rp 500.000/m² x 50 m² = Rp 25 juta) dan plafon peredam suara (Rp 20 juta) jadi keharusan, ditambah sistem audio premium (Rp 20-30 juta) untuk suara jernih. Lantai bertingkat (Rp 15 juta) juga sering dibutuhkan agar semua peserta lihat panggung. Estimasi total untuk *Auditorium* 150 m² bisa Rp 80-120 juta. Sebaliknya,
 
 
-**Event Hall** dirancang fleksibel untuk berbagai acara—seminar, pameran, atau gala dinner. Partisi geser seperti Samowa Lipat Pireki (Rp 1.8 juta/m² x 20 m² = Rp 36 juta) jadi solusi hemat, ditambah lantai karpet (Rp 20 juta untuk 100 m²) dan proyektor dasar (Rp 8 juta). Totalnya? Rp 50-70 juta untuk 100 m².
+**Event Hall** dirancang fleksibel untuk berbagai acara—seminar, pameran, atau gala dinner. Partisi geser seperti Samowa Lipat Pireki (Rp 2 juta/m² x 20 m² = Rp 40 juta) jadi solusi hemat, ditambah lantai karpet (Rp 20 juta untuk 100 m²) dan proyektor dasar (Rp 8 juta). Totalnya? Rp 50-70 juta untuk 100 m².
 
 
 Tiap jenis punya keunikan: *Convention Hall* mahal di kapasitas, *Auditorium* di akustik, dan *Event Hall* di fleksibilitas. Kontraktor harus sesuaikan estimasi dengan fungsi ruang—salah pilih material atau teknologi, biaya bisa membengkak tanpa hasil maksimal.
@@ -81,7 +81,7 @@ Menghitung estimasi biaya renovasi ruang konferensi tak perlu bikin pusing—den
 **Ketiga, penghitungan material**: kalikan luas dengan harga satuan. Lantai vinyl Rp 200.000/m² x 100 m² (*Event Hall*) = Rp 20 juta. Dinding gypsum Rp 150.000/m² x 120 m² = Rp 18 juta. Panel akustik untuk *Auditorium* 50 m² x Rp 500.000 = Rp 25 juta. Tambah teknologi—proyektor Rp 8 juta, audio Rp 15 juta—dan tenaga kerja (10 hari x 5 tukang x Rp 200.000 = Rp 10 juta).
 
 
-**Keempat, biaya tambahan**: sisihkan 10-15% untuk contingency—kerusakan material atau kenaikan harga. Untuk *Convention Hall* Rp 70 juta, tambah 10% (Rp 7 juta), jadi Rp 77 juta. Contoh konkret: renovasi *Event Hall* 100 m²—lantai Rp 20 juta, partisi Rp 36 juta, teknologi Rp 10 juta, tenaga kerja Rp 8 juta, contingency Rp 7 juta—total Rp 81 juta. Langkah ini pastikan estimasi realistis, hindari kejutan di tengah proyek, dan bantu kontraktor tawarkan harga kompetitif yang tetap untung.
+**Keempat, biaya tambahan**: sisihkan 10-15% untuk contingency—kerusakan material atau kenaikan harga. Untuk *Convention Hall* Rp 70 juta, tambah 10% (Rp 7 juta), jadi Rp 77 juta. Contoh konkret: renovasi *Event Hall* 100 m²—lantai Rp 20 juta, partisi Rp 40 juta, teknologi Rp 10 juta, tenaga kerja Rp 8 juta, contingency Rp 7 juta—total Rp 85 juta. Langkah ini pastikan estimasi realistis, hindari kejutan di tengah proyek, dan bantu kontraktor tawarkan harga kompetitif yang tetap untung.
 
 
 
@@ -96,7 +96,7 @@ Untuk membantu kontraktor memahami estimasi biaya, berikut dua contoh berdasarka
 **Proyek kecil**: renovasi ruang konferensi 50 m²—cocok untuk rapat kecil atau *Event Hall* sederhana. Lantai vinyl (50 m² x Rp 200.000 = Rp 10 juta), dinding gypsum (80 m² x Rp 150.000 = Rp 12 juta), proyektor dasar (Rp 5 juta), dan tenaga kerja (5 hari x 4 tukang x Rp 200.000 = Rp 4 juta). Tambah contingency 10% (Rp 3,1 juta), totalnya Rp 34,1 juta—kisaran Rp 30-35 juta. Ini ideal untuk kantor kecil atau startup yang butuh ruang fungsional tanpa biaya besar.
 
 
-**Proyek besar**: *Convention Hall* 200 m² untuk 150-200 orang. Lantai karpet (200 m² x Rp 250.000 = Rp 50 juta), partisi geser seperti Nice Partition Pireki (40 m² x Rp 1.550.000 = Rp 62 juta), sistem audio-visual (Rp 25 juta), pencahayaan (Rp 15 juta), dan tenaga kerja (20 hari x 6 tukang x Rp 200.000 = Rp 24 juta). Contingency 10% (Rp 17,6 juta), total Rp 193,6 juta—kisaran Rp 180-200 juta. Skala ini cocok untuk hotel atau pusat konvensi. Contoh ini tunjukkan bagaimana skala dan spesifikasi pengaruhi anggaran—kontraktor bisa sesuaikan sesuai kebutuhan klien.
+**Proyek besar**: *Convention Hall* 200 m² untuk 150-200 orang. Lantai karpet (200 m² x Rp 250.000 = Rp 50 juta), partisi geser seperti Nice Partition Pireki (40 m² x Rp 1.650.000 = Rp 66 juta), sistem audio-visual (Rp 25 juta), pencahayaan (Rp 15 juta), dan tenaga kerja (20 hari x 6 tukang x Rp 200.000 = Rp 24 juta). Contingency 10% (Rp 18 juta), total Rp 198 juta—kisaran Rp 180-200 juta. Skala ini cocok untuk hotel atau pusat konvensi. Contoh ini tunjukkan bagaimana skala dan spesifikasi pengaruhi anggaran—kontraktor bisa sesuaikan sesuai kebutuhan klien.
 
 
 
@@ -111,4 +111,4 @@ Renovasi ruang konferensi tak harus bikin kantong bolong—kontraktor bisa hemat
 
  	- **Pakai material alternatif**: ganti lantai kayu solid (Rp 500.000/m²) dengan vinyl (Rp 200.000/m²) untuk *Event Hall*—tahan lama dan terlihat elegan. Dinding gypsum (Rp 150.000/m²) lebih murah ketimbang panel akustik penuh (Rp 500.000/m²) untuk *Auditorium*, tapi tetap fungsional kalau dikombinasi karpet peredam. Di proyek Semarang, kami potong 20% biaya material tanpa kurangi estetika.
 
- 	- **Ggunakan solusi fleksibel**: partisi geser seperti **Nice Partition** Pireki (Rp 1.550.000/m²) hemat dibanding dinding permanen (Rp 2 juta/m² + bongkar pasang). Cocok untuk *Convention Hall* atau *Event Hall* yang butuh ruang adaptif—di Jakarta, partisi ini pangkas Rp 10 juta dari renovasi 100 m². Teknologi portabel juga jadi trik: proyektor Rp 5 juta lebih murah ketimbang sistem built-in Rp 20 juta untuk *Auditorium*, tapi tetap dukung rapat hybrid. Dengan material cerdas dan fleksibilitas—seperti yang ditawarkan Pireki—kontraktor bisa tekan anggaran 15-30% tanpa korbankan fungsi atau kesan profesional. Hemat, tapi tetap wow!
+ 	- **Ggunakan solusi fleksibel**: partisi geser seperti **Nice Partition** Pireki (Rp 1.650.000/m²) hemat dibanding dinding permanen (Rp 2 juta/m² + bongkar pasang). Cocok untuk *Convention Hall* atau *Event Hall* yang butuh ruang adaptif—di Jakarta, partisi ini pangkas Rp 10 juta dari renovasi 100 m². Teknologi portabel juga jadi trik: proyektor Rp 5 juta lebih murah ketimbang sistem built-in Rp 20 juta untuk *Auditorium*, tapi tetap dukung rapat hybrid. Dengan material cerdas dan fleksibilitas—seperti yang ditawarkan Pireki—kontraktor bisa tekan anggaran 15-30% tanpa korbankan fungsi atau kesan profesional. Hemat, tapi tetap wow!

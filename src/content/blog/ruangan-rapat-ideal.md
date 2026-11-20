@@ -76,4 +76,4 @@ Bagi Anda yang mencari rekomendasi terbaik, **Partisi Geser Sorepa (Sound Reduce
 *   **Mekanisme Sliding & Folding Canggih:** Didukung oleh sistem rel atas dan roda atas yang kokoh, membuat pergeseran panel terasa sangat ringan, halus, dan mudah ditata tanpa merusak lantai.
 
 ### Estimasi Harga Partisi Geser Sorepa
-Partisi Geser tipe Sorepa 1 Roda ini ditawarkan dengan harga yang sangat kompetitif, yakni berkisar mulai dari **Rp 2.150.000 per meter persegi**. Penawaran ini menjadi investasi yang sangat ekonomis bagi para kontraktor untuk menghadirkan fungsionalitas penyekat ruangan kelas premium tanpa mengorbankan anggaran proyek.
+Partisi Geser tipe Sorepa 1 Roda ini ditawarkan dengan harga yang sangat kompetitif, yakni berkisar mulai dari **Rp 2.650.000 per meter persegi**. Penawaran ini menjadi investasi yang sangat ekonomis bagi para kontraktor untuk menghadirkan fungsionalitas penyekat ruangan kelas premium tanpa mengorbankan anggaran proyek.

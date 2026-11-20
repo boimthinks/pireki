@@ -96,13 +96,13 @@ Dalam mempertimbangkan faktor-faktor di atas, kontraktor proyek dapat memilih pa
 Sebagai kontraktor proyek, penting untuk mengetahui daftar harga partisi ruangan agar dapat memperkirakan budget yang diperlukan untuk proyek tersebut. Berikut adalah daftar harga partisi ruangan untuk beberapa tipe produk yang umum digunakan:
 
  	**Tipe Sorepa Stacking**
-Partisi ruangan dengan tipe ini memiliki fitur box penyimpanan yang membuat tampilan partisi menjadi lebih rapi. Harga untuk partisi tipe ini **Rp 2.300.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
+Partisi ruangan dengan tipe ini memiliki fitur box penyimpanan yang membuat tampilan partisi menjadi lebih rapi. Harga untuk partisi tipe ini **Rp 2.650.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
  	**Tipe Sorepa 1 Roda**
-Partisi ruangan dengan tipe ini memiliki kemampuan meredam suara dengan baik sehingga cocok digunakan di ruangan yang membutuhkan privasi dan ketenangan. Harga untuk partisi tipe ini **Rp 2.150.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
+Partisi ruangan dengan tipe ini memiliki kemampuan meredam suara dengan baik sehingga cocok digunakan di ruangan yang membutuhkan privasi dan ketenangan. Harga untuk partisi tipe ini **Rp 2.650.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
  	**Tipe Samowa Lipat**
-Partisi ruangan dengan tipe ini mudah dioperasikan dan dapat dilipat menjadi bentuk yang lebih kecil, sehingga lebih efisien dalam penggunaan ruangan. Harga untuk partisi tipe ini **Rp 1.689.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
+Partisi ruangan dengan tipe ini mudah dioperasikan dan dapat dilipat menjadi bentuk yang lebih kecil, sehingga lebih efisien dalam penggunaan ruangan. Harga untuk partisi tipe ini **Rp 2.000.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
  	**Tipe Samowa Persection**
-Partisi ruangan dengan tipe ini memiliki kelebihan elegan dan ekonomis, cocok digunakan di ruangan kantor atau bisnis. Harga untuk partisi tipe ini **Rp 1.689.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
+Partisi ruangan dengan tipe ini memiliki kelebihan elegan dan ekonomis, cocok digunakan di ruangan kantor atau bisnis. Harga untuk partisi tipe ini **Rp 2.150.000** per meter persegi, tergantung pada bahan dan desain yang dipilih.
 
 
 Perlu diingat bahwa harga partisi ruangan dapat bervariasi tergantung pada tipe, desain, dan faktor-faktor lainnya seperti jumlah pemesanan dan lokasi pemasangan. Oleh karena itu, sebaiknya meminta penawaran harga kepada Sales Pireki – Produsen Partisi Ruangan sebelum memutuskan untuk membeli.

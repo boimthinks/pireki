@@ -14,7 +14,7 @@ kesimpulan: |-
   Ini adalah momen kritis bagi pemilik hotel, penanggung jawab properti, kontraktor, dan arsitek untuk bergerak melampaui paradigma ruang kaku. Partisi geser Pireki adalah solusi arsitektural yang memungkinkan optimalisasi fungsional ruang secara maksimal, mengubah aset besar menjadi mesin penghasil laba yang gesit dan adaptif. Keahlian kami dalam menyajikan solusi partisi geser berkualitas premium, mulai dari survei presisi di lokasi Anda hingga instalasi oleh teknisi berpengalaman, memastikan bahwa proyek Anda akan berjalan lancar dan tepat waktu. Jangan biarkan ballroom Anda menjadi pusat biaya yang statis; saatnya bertransformasi menjadi pusat revenue yang revolusioner.
 
 
-  Wujudkan visi optimalisasi ruang Anda sekarang juga. Hubungi tim sales profesional kami untuk mendiskusikan kebutuhan spesifik proyek Anda dan mendapatkan jadwal survei lokasi gratis. Pireki siap menjadi mitra strategis Anda dalam menghadirkan solusi Partisi Ruangan Sorepa Pro (Rp. 2.700.000 /m²) atau tipe Sorepa lainnya yang paling sesuai dengan target akustik dan anggaran Anda. Mulailah proses konsultasi dan perencanaan Anda dengan menghubungi Pireki Asia di 0823-7673-7701 atau kunjungi kantor pusat kami di Jl. Bangkingan Gadung No. 168, Surabaya. Pireki melayani proyek di berbagai kota besar, termasuk Jakarta, Bandung, Surabaya, Medan, dan Makassar.
+  Wujudkan visi optimalisasi ruang Anda sekarang juga. Hubungi tim sales profesional kami untuk mendiskusikan kebutuhan spesifik proyek Anda dan mendapatkan jadwal survei lokasi gratis. Pireki siap menjadi mitra strategis Anda dalam menghadirkan solusi Partisi Ruangan Sorepa Pro (Rp. 2.875.000 /m²) atau tipe Sorepa lainnya yang paling sesuai dengan target akustik dan anggaran Anda. Mulailah proses konsultasi dan perencanaan Anda dengan menghubungi Pireki Asia di 0823-7673-7701 atau kunjungi kantor pusat kami di Jl. Bangkingan Gadung No. 168, Surabaya. Pireki melayani proyek di berbagai kota besar, termasuk Jakarta, Bandung, Surabaya, Medan, dan Makassar.
 ---
 
 ## Fleksibilitas Ruang adalah Kunci Peningkatan Revenue
@@ -69,7 +69,7 @@ Untuk ballroom utama atau ruang konferensi vital yang secara rutin menjadi tuan 
 
  	- Aplikasi Ideal: Ballroom hotel bintang lima, studio multifungsi, atau ruang rapat eksekutif.
 
- 	- Estimasi Investasi: Rp. 2.700.000 /m². Nilai ini mencerminkan investasi jangka panjang pada kualitas dan reputasi.
+ 	- Estimasi Investasi: Rp. 2.875.000 /m². Nilai ini mencerminkan investasi jangka panjang pada kualitas dan reputasi.
 
 
 
@@ -77,7 +77,7 @@ Untuk ballroom utama atau ruang konferensi vital yang secara rutin menjadi tuan 
 
 Apabila proyek menargetkan ruang pelatihan atau ruang rapat sekunder, di mana budget menjadi pertimbangan utama namun performa kedap suara tetap menjadi prioritas, seri Sorepa Prima dan Sorepa memberikan solusi yang sangat seimbang.
 
-**Sorepa Prima (Rp. 2.450.000 /m²)**
+**Sorepa Prima (Rp. 2.650.000 /m²)**
 
  	- Menawarkan Rockwool 60 Kg/m³, yang merupakan standar yang sangat andal untuk isolasi akustik dalam konteks ruang MICE standar.
 
@@ -85,7 +85,7 @@ Apabila proyek menargetkan ruang pelatihan atau ruang rapat sekunder, di mana bu
 
 
 
-**Sorepa (Rp. 2.450.000 /m²)**
+**Sorepa (Rp. 2.650.000 /m²)**
 
  	- Memiliki spesifikasi akustik yang sama dengan Sorepa Prima, yaitu Rockwool 60 Kg/m³, menjamin kualitas isolasi suara yang memadai untuk sebagian besar ruang konferensi.
 

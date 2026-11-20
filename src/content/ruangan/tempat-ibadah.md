@@ -56,7 +56,7 @@ Partisi tempat ibadah tidak hanya berfungsi sebagai tabir pemisah, melainkan jug
 | **Samowa Persection** | Geser individual per-section | Semi redam suara (glasswool 30 kg/m³) | Aula serbaguna gereja, aula pertemuan pondok pesantren |
 | **Sorepa** | Geser mandiri jack mekanik | Kedap suara tinggi (hingga 60 dB) | Ruang konseling pastoral gereja, studio rekaman ceramah |
 
-Bagi sebagian besar masjid dan mushola, tipe [Samowa Lipat](/tipe/samowa-lipat/) adalah pilihan paling favorit karena menawarkan keseimbangan sempurna antara keindahan visual, harga terjangkau (± Rp 1.758.000 /m²), dan kemudahan operasional harian.
+Bagi sebagian besar masjid dan mushola, tipe [Samowa Lipat](/tipe/samowa-lipat/) adalah pilihan paling favorit karena menawarkan keseimbangan sempurna antara keindahan visual, harga terjangkau (± Rp 2.000.000 /m²), dan kemudahan operasional harian.
 
 ## Studi Kasus Nyata di Masjid, Gereja, dan Lembaga Keagamaan
 

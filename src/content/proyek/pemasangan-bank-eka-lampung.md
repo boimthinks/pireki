@@ -42,7 +42,7 @@ Partisi geser dilengkapi dengan mekanisme geser yang lancar, memungkinkan penggu
 Dengan dilengkapi rel atas dan roda atas tunggal, partisi ini memungkinkan pengoperasian yang mudah dan lancar, serta memberikan stabilitas yang diperlukan saat digeser.
 
 
-Dengan harga yang kompetitif Rp. 2.150.000 /m², partisi geser tipe Sorepa ini memberikan nilai tambah yang signifikan dalam hal kualitas dan kinerja. Spesifikasi yang lengkap dan cermat ini menjadikan partisi geser tipe Sorepa dari Pireki sebagai solusi yang optimal untuk kebutuhan peredaman suara di Bank Eka Lampung.
+Dengan harga yang kompetitif Rp. 2.650.000 /m², partisi geser tipe Sorepa ini memberikan nilai tambah yang signifikan dalam hal kualitas dan kinerja. Spesifikasi yang lengkap dan cermat ini menjadikan partisi geser tipe Sorepa dari Pireki sebagai solusi yang optimal untuk kebutuhan peredaman suara di Bank Eka Lampung.
 ## **Keunggulan Partisi Geser Tipe Sorepa**
 
 Partisi geser tipe Sorepa dari Pireki menawarkan sejumlah keunggulan yang membuatnya menjadi pilihan terbaik untuk Bank Eka Lampung. Berikut adalah beberapa keunggulan utama yang dimiliki oleh partisi ini:
@@ -56,7 +56,7 @@ Partisi ini tersedia dalam 3 varian finishing, yaitu kain fabrik, wallpaper, dan
  	Kemudahan Pengoperasian
 Dilengkapi dengan mekanisme geser yang lancar, rel atas, dan roda atas tunggal, partisi geser tipe Sorepa mudah untuk dioperasikan dan disesuaikan sesuai kebutuhan ruangan. Kemudahan ini memungkinkan pengguna untuk dengan cepat dan efisien mengatur tata letak ruangan sesuai kebutuhan, meningkatkan fleksibilitas dan efisiensi ruang di Bank Eka Lampung.
  	Harga yang Kompetitif
-Meskipun memiliki spesifikasi yang unggul, partisi geser tipe Sorepa ditawarkan dengan harga yang kompetitif, yaitu RP. 2.150.000 per meter persegi. Hal ini membuatnya menjadi investasi yang berharga bagi Bank Eka Lampung, dengan memberikan nilai tambah yang signifikan dalam hal kualitas dan kinerja.
+Meskipun memiliki spesifikasi yang unggul, partisi geser tipe Sorepa ditawarkan dengan harga yang kompetitif, yaitu RP. 2.650.000 per meter persegi. Hal ini membuatnya menjadi investasi yang berharga bagi Bank Eka Lampung, dengan memberikan nilai tambah yang signifikan dalam hal kualitas dan kinerja.
 
 
 Dengan menyediakan kombinasi yang sempurna antara kualitas, kinerja, dan nilai, partisi geser tipe Sorepa dari Pireki memberikan solusi yang optimal untuk kebutuhan peredaman suara dan fleksibilitas ruang di Bank Eka Lampung.

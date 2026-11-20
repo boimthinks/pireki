@@ -2,7 +2,7 @@
 title: "Samowa Lipat"
 slug: "samowa-lipat"
 featured_image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSlK4hZJ4NHJ4VqNQxYk43sO2rasIEiuStYRkwfBR65oZ3MbS02NIRx54-f_LcAhzPVCCGJqwfvrZtfK6aVxF5kVtjEAtQxM6tiASuAXMnpPHrUvwC-FTNlD_XtKI8H_Fn1L5i3iuAqBlVJZ5csJx-GrwGDJDC0XiFQuv_wAeHXOv8UYpYqDRmXtqDcH_K/s600/samowa_lipat.jpg"
-price: "1850000"
+price: "2000000"
 description: "Samowa adalah pilihan yang lebih praktis sebagai pembatas ruangan. Dengan engsel tengah atau berbentuk kupu-kupu, pintu-pintu ini terhubung dan membentuk struktur yang kuat. Produk pintu lipat Samowa yang kami hasilkan adalah varian partisi ruangan yang biasanya tidak memerlukan peredam suara, sehingga menghasilkan harga yang lebih terjangkau."
 specifications:
   - "Hollow Frame 4x4"
@@ -70,7 +70,7 @@ Partisi Pireki Tipe Samowa dirancang dengan keselarasan dalam pikiran, sehingga 
 
 ## Harga Partisi Lipat Samowa
 
-Salah satu keunggulan utama dari Partisi Pireki Tipe Samowa adalah harganya yang sangat terjangkau. Dengan harga sebesar Rp. 1.689.000 per meter persegi, partisi ini menawarkan nilai yang luar biasa dibandingkan dengan opsi partisi geser sejenis di pasaran. Harga yang terjangkau ini tidak hanya membuat partisi ini dapat diakses oleh berbagai kalangan, tetapi juga memberikan pelanggan nilai yang sangat baik untuk investasi mereka.
+Salah satu keunggulan utama dari Partisi Pireki Tipe Samowa adalah harganya yang sangat terjangkau. Dengan harga sebesar Rp. 2.000.000 per meter persegi, partisi ini menawarkan nilai yang luar biasa dibandingkan dengan opsi partisi geser sejenis di pasaran. Harga yang terjangkau ini tidak hanya membuat partisi ini dapat diakses oleh berbagai kalangan, tetapi juga memberikan pelanggan nilai yang sangat baik untuk investasi mereka.
 
 Meskipun harganya terjangkau, Partisi Pireki Tipe Samowa tidak mengorbankan kualitas atau desain. Harga yang terjangkau ini justru menambah nilai bagi konsumen dengan memberikan akses ke partisi geser berkualitas tinggi yang tidak hanya tahan lama tetapi juga estetis. Ini menjadikan partisi ini pilihan yang bijak bagi mereka yang mencari solusi terjangkau tanpa mengorbankan fitur dan desain yang berkualitas.
 
