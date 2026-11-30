@@ -13,6 +13,21 @@ Astro 6 static site for CV Pireki Asia (partition wall manufacturer).
 ## Skill Penulisan
 - Gunakan skill **`penulis-ahli`** untuk menulis/mengedit artikel blog atau insight. Skill ini menangani humanisasi (hapus pola AI), SEO/GEO (Google AI 2026), dan konten non-komoditas dalam satu pass.
 
+## Placeholder Prompt Gambar (Google Flow)
+Situs ini memakai karakter dan aset Google Flow yang sama dengan
+`partisiruangrapat.web.id` (situs pendukung niche partisi ruang rapat).
+
+- Karakter: tulis `##nilamsariwati##` di prompt. Di Google Flow, ganti dengan
+  `@nilamsariwati`.
+- Latar atau interaksi partisi: tulis `##partisiruangan##`. Di Google Flow,
+  ganti dengan gambar referensi partisi ruangan. Pakai hanya bila adegan memang
+  berlatar partisi atau karakter berinteraksi dengan partisi. Jangan dipaksakan
+  pada adegan yang tidak berhubungan dengan partisi.
+- Jangan mendeskripsikan identitas karakter (wajah, pakaian, postur) dan jangan
+  merinci suasana partisi, karena aset Flow sudah menentukannya.
+- Prompt dicatat lewat `python3 _workflow/gambar.py prompt --id 13 ...`.
+  Perintah itu menolak prompt yang belum memuat `##nilamsariwati##`.
+
 ## Commands
 
 | Command | Action |
