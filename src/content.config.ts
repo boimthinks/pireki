@@ -49,6 +49,7 @@ const insights = defineCollection({
     kategori: z.string(),
     pengantar: z.string(),
     kesimpulan: z.string(),
+    draft: z.boolean().default(false),
   }),
 });
 

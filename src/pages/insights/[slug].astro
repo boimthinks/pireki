@@ -11,7 +11,7 @@ import FeaturedTipe from '../../components/FeaturedTipe.astro';
 import AboutAuthor from '../../components/AboutAuthor.astro';
 
 export async function getStaticPaths() {
-  const insightsEntries = await getCollection('insights');
+  const insightsEntries = await getCollection('insights', ({ data }) => !data.draft);
   return insightsEntries.map(entry => ({
     params: { slug: entry.data.slug },
     props: { entry, allEntries: insightsEntries },

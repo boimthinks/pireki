@@ -12,7 +12,7 @@ import Schema from '../components/Schema.astro';
 
 const tipeEntries = await getCollection('tipe');
 const ruanganEntries = await getCollection('ruangan');
-const insights = await getCollection('insights');
+const insights = await getCollection('insights', ({ data }) => !data.draft);
 const proyekEntries = await getCollection('proyek');
 
 const stats = [
