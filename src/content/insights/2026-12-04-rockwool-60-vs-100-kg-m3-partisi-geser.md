@@ -5,7 +5,7 @@ slug: "rockwool-60-vs-100-kg-m3-partisi-geser"
 image_url: "/img/rockwool-60-vs-100-kg-m3-partisi-geser_poco.webp"
 date: "2026-12-04"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Hampir setiap penawaran partisi menyebut angka densitas rockwool, dan angka itu selalu terlihat meyakinkan. Sayangnya, tidak semua angka yang tertulis di brosur bisa dibuktikan saat barang datang. Bagian ini membahas apa yang sebenarnya dilakukan densitas pada suara, mengapa angka 100 kg/m3 sering muncul di dokumen penawaran, dan cara memeriksa isi panel tanpa harus merusaknya.
 kesimpulan: |-
