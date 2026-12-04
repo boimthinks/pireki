@@ -5,7 +5,7 @@ slug: "cara-mengukur-opening-pintu-partisi-geser"
 image_url: "/img/cara-mengukur-opening-pintu-partisi-geser_poco.webp"
 date: "2026-12-05"
 kategori: "Tips"
-draft: true
+draft: false
 pengantar: |-
   Kesalahan ukur adalah penyebab paling mahal dalam pemesanan partisi geser. Panel yang kelebihan beberapa sentimeter tidak bisa dipaksa masuk, sementara panel yang kurang akan menyisakan celah yang mustahil ditutup seal. Kabar baiknya, pengukuran yang benar bisa dilakukan sendiri dengan meteran, waterpass, dan waktu setengah jam.
 kesimpulan: |-
