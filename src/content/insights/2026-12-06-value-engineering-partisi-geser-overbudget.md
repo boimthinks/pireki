@@ -5,7 +5,7 @@ slug: "value-engineering-partisi-geser-overbudget"
 image_url: "/img/value-engineering-partisi-geser-overbudget_poco.webp"
 date: "2026-12-06"
 kategori: "Panduan Pembelian"
-draft: true
+draft: false
 pengantar: |-
   Saat anggaran proyek menipis, partisi sering jadi pos pertama yang dipangkas. Sayangnya pemangkasan dilakukan dengan mengganti tipe, dan hasilnya ruangan yang tidak lagi memenuhi kebutuhan. Value engineering bekerja dengan cara berbeda: fungsi dipertahankan, cara mencapainya yang diubah.
 kesimpulan: |-
