@@ -5,7 +5,7 @@ slug: "instalasi-partisi-geser-malam-hari-gedung-operasional"
 image_url: "/img/instalasi-partisi-geser-malam-hari-gedung-operasional_poco.webp"
 date: "2026-12-07"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Beberapa gedung tidak pernah kosong. Rumah sakit, bank, kantor layanan publik, dan hotel tetap beroperasi saat pekerjaan partisi dilakukan. Pemasangan lalu dipindahkan ke malam hari, dan di situ muncul tantangan yang tidak ada di proyek biasa: suara, debu, listrik, dan waktu yang terbatas sampai pagi.
 kesimpulan: |-
