@@ -5,7 +5,7 @@ slug: "pertemuan-sudut-t-section-partisi-geser"
 image_url: "/img/pertemuan-sudut-t-section-partisi-geser_poco.webp"
 date: "2026-12-08"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Pada denah, sudut pertemuan partisi terlihat sebagai dua garis yang bertemu. Di lapangan, di situ ada tiga bidang yang harus menutup bersamaan, dan tidak semuanya bergerak. Bagian inilah yang paling sering menjadi sumber bocor suara pada partisi geser, karena seal di sudut bekerja paling berat dan paling sulit diperiksa.
 kesimpulan: |-
