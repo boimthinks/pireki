@@ -5,7 +5,7 @@ slug: "aroma-ruangan-baru-partisi-geser-low-voc"
 image_url: "/img/aroma-ruangan-baru-partisi-geser-low-voc_poco.webp"
 date: "2026-12-09"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Seminggu setelah partisi ruang rapat terpasang, pengguna mulai mengeluh kepala pusing saat rapat pagi. Bukan karena panelnya salah, tetapi karena ruangan ber-AC tertutup dengan material baru di dalamnya. Bau lem, cat, dan pelapis permukaan terkumpul di ruang yang minim sirkulasi. Ini kejadian umum pada gedung yang langsung dipakai setelah serah terima.
 kesimpulan: |-
