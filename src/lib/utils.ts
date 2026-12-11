@@ -67,28 +67,34 @@ export function applyInternalLinks(content: string, usedLinks: Set<string> = new
     // Ignore headings or existing markdown links/images
     if (line.trim().startsWith('#') || line.includes('![')) return line;
 
-    let newLine = line;
+    // Kunci dulu tautan markdown dan tag HTML yang sudah ada supaya kata kunci
+    // di dalam teks atau URL-nya tidak disisipi tautan baru.
+    const stash: string[] = [];
+    let newLine = line.replace(/\[[^\]]*\]\([^)]*\)|<[^>]*>/g, (m) => {
+      stash.push(m);
+      return `\u0001${stash.length - 1}\u0001`;
+    });
+
     keywords.forEach(kw => {
       const url = resolvedMap[kw];
-      if (!usedLinks.has(url)) {
-        // Regex: Find keyword (case-insensitive) that is not already inside a markdown link
-        const regex = new RegExp(`(?<!\\[)\\b(${kw})\\b(?![^\\[]*\\])`, 'gi');
-        
-        if (regex.test(newLine)) {
-          newLine = newLine.replace(regex, (match) => {
-            // Link relatif agar tidak memicu "about:blank#blocked", tetap canonical.
-            let finalUrl = url;
-            if (finalUrl.startsWith('https://pireki.id')) {
-              finalUrl = finalUrl.replace('https://pireki.id', '');
-              if (finalUrl === '') finalUrl = '/';
-            }
-            return `[${match}](${finalUrl})`;
-          });
-          usedLinks.add(url);
-        }
+      if (usedLinks.has(url)) return;
+      // Kata kunci di awal URL (setelah garis miring) tidak boleh ditautkan.
+      const regex = new RegExp(`(?<!\\[)(?<!\\/)\\b(${kw})\\b`, 'i');
+      const match = regex.exec(newLine);
+      if (!match) return;
+
+      // Link relatif agar tidak memicu "about:blank#blocked", tetap canonical.
+      let finalUrl = url;
+      if (finalUrl.startsWith('https://pireki.id')) {
+        finalUrl = finalUrl.replace('https://pireki.id', '');
+        if (finalUrl === '') finalUrl = '/';
       }
+      const link = `[${match[0]}](${finalUrl})`;
+      newLine = newLine.slice(0, match.index) + link + newLine.slice(match.index + match[0].length);
+      usedLinks.add(url);
     });
-    return newLine;
+
+    return newLine.replace(/\u0001(\d+)\u0001/g, (_, i) => stash[Number(i)]);
   });
 
   return processedLines.join('\n');

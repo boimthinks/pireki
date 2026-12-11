@@ -121,7 +121,7 @@ Zona kerja terbuka di tempat yang sama akan ikut terdampak suara rapat. Untuk si
 
 ### Apakah partisi tetap bisa ditambah kabel listrik dan data?
 
-Ya. Jalur kabel data dan stopkontak bisa disiapkan di dalam panel, termasuk pada partisi geser. Pembahasan teknisnya kami ulas pada [artikel khusus konektivitas kabel partisi](/insights/cara-pasang-stopkontak-jalur-kabel-partisi-geser).
+Ya. Jalur kabel data dan stopkontak bisa disiapkan di dalam panel, termasuk pada partisi geser. Pembahasan teknisnya kami ulas tersendiri pada artikel khusus konektivitas kabel partisi.
 
 ## Menyiapkan Denah Sebelum Membeli
 
