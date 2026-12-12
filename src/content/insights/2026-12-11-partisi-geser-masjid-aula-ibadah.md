@@ -3,9 +3,9 @@ title: "Partisi Geser untuk Masjid"
 judul_seo: "Partisi Geser untuk Masjid dan Aula Ibadah Serbaguna"
 slug: "partisi-geser-masjid-aula-ibadah"
 image_url: "/img/partisi-geser-masjid-aula-ibadah_poco.webp"
-date: "2026-12-11"
+date: "2026-12-12"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Aula masjid dipakai salat Jumat, kajian, kelas TPA, dan hajatan dalam satu pekan. Sekat geser membuat satu ruang melayani semuanya tanpa menambah bangunan.
 kesimpulan: |-
