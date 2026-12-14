@@ -3,9 +3,9 @@ title: "Rel Partisi Geser Bengkok"
 judul_seo: "Penyebab Rel Partisi Geser Bengkok dan Cara Menanganinya"
 slug: "rel-partisi-geser-bengkok"
 image_url: "/img/rel-partisi-geser-bengkok_poco.webp"
-date: "2026-12-12"
+date: "2026-12-14"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Panel partisi yang tiba-tiba berat di satu titik sering disalahkan pada roda. Sumbernya bisa jauh di atas, pada rel yang melengkung sedikit demi sedikit.
 kesimpulan: |-
