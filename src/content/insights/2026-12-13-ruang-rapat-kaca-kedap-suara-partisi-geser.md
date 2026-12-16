@@ -3,9 +3,9 @@ title: "Ruang Rapat Dinding Kaca yang Bocor Suara dan Solusinya"
 judul_seo: "Ruang Rapat Kaca Kedap Suara dan Solusi Partisi Geser"
 slug: "ruang-rapat-kaca-kedap-suara-partisi-geser"
 image_url: "/img/ruang-rapat-kaca-kedap-suara-partisi-geser.webp"
-date: "2026-12-13"
+date: "2026-12-16"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Ruang rapat berdinding kaca terlihat modern dan terbuka, sampai pembicaraan di dalamnya terdengar jelas dari koridor. Kacanya bukan satu-satunya penyebab, dan menambah lapisan kaca belum tentu menyelesaikannya.
 kesimpulan: |-
