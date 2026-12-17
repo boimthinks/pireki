@@ -3,9 +3,9 @@ title: "Audit Keausan Roda Nylon"
 judul_seo: "Audit Keausan Roda Nylon Heavy Duty Partisi Geser Ballroom"
 slug: "audit-keausan-roda-nylon-heavy-duty-partisi-geser"
 image_url: "/img/audit-keausan-roda-nylon-heavy-duty-partisi-geser.webp"
-date: "2026-12-14"
+date: "2026-12-17"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: |-
   Roda nylon pada partisi geser ballroom adalah komponen yang paling jarang diperiksa padahal paling sering menanggung beban. Ketika panel mulai terasa berat di satu sisi, penyebabnya sering sudah berumur berbulan-bulan.
 kesimpulan: |-
