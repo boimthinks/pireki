@@ -53,6 +53,10 @@
   .prose-gold a:hover { color: #fff; text-decoration-color: #fff; }
   .prose-gold hr { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); margin: 3.5rem 0; }
   .prose-gold blockquote { border-left: 1px solid #c9a84c; padding-left: 1.5rem; font-style: italic; color: rgba(255, 255, 255, 0.8); margin: 2rem 0; background: rgba(201, 168, 76, 0.05); padding: 1.5rem; border-radius: 0 1rem 1rem 0; }
+  /* Gambar dalam konten markdown tidak membawa atribut width/height.
+     aspect-ratio menahan ruang sebelum gambar termuat supaya tata letak
+     tidak bergeser (CLS) dan agen menemukan posisi elemen secara stabil. */
+  .prose-gold img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0.75rem; margin: 2rem 0; }
   
   .prose-gold .table-wrapper {
     width: 100%;

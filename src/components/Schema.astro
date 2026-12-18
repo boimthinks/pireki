@@ -1,7 +1,7 @@
 ---
 import { u } from '../lib/utils';
 interface Props {
-  type: 'Product' | 'Article' | 'Organization' | 'Breadcrumb' | 'WebSite' | 'ImageObject' | 'LocalBusiness' | 'FAQPage';
+  type: 'Product' | 'Article' | 'Organization' | 'Breadcrumb' | 'WebSite' | 'ImageObject' | 'LocalBusiness';
   data?: any;
 }
 
@@ -22,12 +22,6 @@ switch (type) {
         "priceCurrency": "IDR",
         "price": data.price,
         "availability": "https://schema.org/InStock"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": data.ratingValue || "4.8",
-        "reviewCount": data.reviewCount || "127",
-        "bestRating": "5"
       }
     };
     break;
@@ -41,15 +35,10 @@ switch (type) {
       "datePublished": data.date,
       "description": data.pengantar,
       "author": {
-        "@type": "Organization",
-        "name": "CV. Pireki Asia",
-        "url": "https://pireki.id",
-        "logo": "https://pireki.id/favicon.svg"
+        "@id": "https://pireki.id/#organization"
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "CV. Pireki Asia",
-        "logo": "https://pireki.id/favicon.svg"
+        "@id": "https://pireki.id/#organization"
       }
     };
     break;
@@ -91,23 +80,20 @@ switch (type) {
       "contentUrl": data.contentUrl,
       "creditText": data.creditText || "CV. Pireki Asia",
       "copyrightNotice": data.copyrightNotice || "Hak cipta CV. Pireki Asia",
-      "creator": {
-        "@type": "Organization",
-        "name": "CV. Pireki Asia"
-      },
-      "copyrightHolder": {
-        "@type": "Organization",
-        "name": "CV. Pireki Asia"
-      },
+      "creator": { "@id": "https://pireki.id/#organization" },
+      "copyrightHolder": { "@id": "https://pireki.id/#organization" },
       "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "acquireLicensePage": "https://wa.me/6282376737701"
     };
     break;
 
   case 'LocalBusiness':
-    schema = {
+    // Kota tanpa alamat resmi di SUMBER-PENGETAHUAN tidak boleh memakai
+    // LocalBusiness: alamat kosong atau pinjaman kota lain = NAP fiktif.
+    schema = data.city.address ? {
       "@context": "https://schema.org/",
       "@type": "LocalBusiness",
+      "@id": `https://pireki.id/kontak/${data.city.slug}/#localbusiness`,
       "name": `CV. Pireki Asia ${data.city.name}`,
       "image": "https://pireki.id/favicon.svg",
       "url": u(`https://pireki.id/kontak/${data.city.slug}`),
@@ -119,30 +105,24 @@ switch (type) {
         "addressCountry": "ID"
       },
       "parentOrganization": {
-        "@type": "Organization",
-        "name": "CV. Pireki Asia",
-        "url": "https://pireki.id",
-        "logo": "https://pireki.id/favicon.svg"
+        "@id": "https://pireki.id/#organization"
       },
       "areaServed": {
         "@type": "City",
         "name": data.city.name
       }
-    };
-    break;
-
-  case 'FAQPage':
-    schema = {
+    } : {
+      // Area layanan: cukup nyatakan wilayah yang dilayani, tanpa alamat palsu.
       "@context": "https://schema.org/",
-      "@type": "FAQPage",
-      "mainEntity": (data || []).map((item: any) => ({
-        "@type": "Question",
-        "name": item.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": item.answer
-        }
-      }))
+      "@type": "Service",
+      "@id": `https://pireki.id/kontak/${data.city.slug}/#service`,
+      "name": `Partisi Geser dan Pintu Lipat di ${data.city.name}`,
+      "serviceType": "Pemasangan partisi geser dan pintu lipat kedap suara",
+      "provider": { "@id": "https://pireki.id/#organization" },
+      "areaServed": {
+        "@type": "City",
+        "name": data.city.name
+      }
     };
     break;
 
@@ -151,9 +131,18 @@ switch (type) {
     schema = {
       "@context": "https://schema.org/",
       "@type": "Organization",
+      "@id": "https://pireki.id/#organization",
       "name": "CV. Pireki Asia",
       "url": "https://pireki.id",
       "logo": "https://pireki.id/favicon.svg",
+      "telephone": "0823-7673-7701",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Bangkingan Gadung No. 168 RT 001 RW 002, Lakarsantri",
+        "addressLocality": "Surabaya",
+        "addressRegion": "Jawa Timur",
+        "addressCountry": "ID"
+      },
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "0823-7673-7701",

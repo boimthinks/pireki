@@ -70,7 +70,7 @@ const metaDesc = `Pabrik resmi partisi geser, sekat ruangan, dan dinding lipat k
           <div class="space-y-6">
             <div class="flex items-start gap-3 text-white/70">
               <span class="text-[#c9a84c]">📍</span>
-              <span>{city.address}</span>
+              <span>{city.address ? city.address : `Area layanan ${city.name}. Survei lokasi dan pengawasan pemasangan oleh tim CV. Pireki Asia, kantor pusat Surabaya.`}</span>
             </div>
             <div class="flex items-center gap-3 text-white/70">
               <span class="text-[#c9a84c]">📞</span>
