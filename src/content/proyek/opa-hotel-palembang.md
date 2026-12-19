@@ -5,8 +5,7 @@ slug: "opa-hotel-palembang"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1x2w8XGeym1CAT2ROLXfRH_S48l25BmG_L-zNaWwT6TdF48eeLvAbIKCksQW8zK8WSVg8JJLkoZxu5utOSEm68ppmJZPZ3ht8GdgYrDVJ-HLepIUqEPJnAaiWMJntfiKBrdwp6zEu0JvUWdYpq7gN8W7EmDsrIVKSZMrPyiQjCWHh4w6HJ5LegIs68fXV/s800/Opa%20Hotel%20Palembang.png"
 date: "2025-05-22"
 kategori: "Hotel"
-pengantar: |-
-  Sebagai salah satu hotel lifestyle premium di Palembang, OPA Hotel terus menghadirkan kenyamanan dan fasilitas terbaik bagi para tamunya. Terletak strategis di Jl. Mayor Salim Batubara No.168, 20 Ilir D II, Kec. Kemuning, Kota Palembang, hotel ini dikenal sebagai destinasi populer untuk aktivitas hiburan malam, wellness spa, serta ruang berkumpul yang dinamis, mulai dari bar, klub, hingga ruang rapat dan lounge. Guna mendukung fleksibilitas tata ruang di area bisnis dan korporat, OPA Hotel mempercayakan pemasangan partisi Sorepa untuk salah satu ruang rapat (meeting room) mereka.
+pengantar: "Partisi Sorepa di OPA Hotel Palembang: ruang meeting fleksibel untuk event dan korporasi, keunggulan teknis partisi, dan dukungan kebutuhan tamu."
 kesimpulan: |-
   Pemasangan partisi Sorepa di ruang rapat OPA Hotel Palembang merupakan langkah cerdas dalam menciptakan tata ruang yang adaptif, modern, dan nyaman. Dengan desain yang menyatu dengan interior, performa akustik unggul, dan kemudahan konfigurasi, partisi ini tidak hanya mempercantik ruangan, tetapi juga meningkatkan nilai fungsional gedung secara keseluruhan. Untuk hotel, kantor, dan institusi lain yang menginginkan solusi serupa, Pireki hadir sebagai mitra terpercaya dalam menghadirkan sistem partisi geser berkualitas di seluruh Indonesia.
 ---

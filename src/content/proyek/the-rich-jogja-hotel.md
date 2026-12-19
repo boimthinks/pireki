@@ -1,12 +1,11 @@
 ---
 title: "The Rich Jogja Hotel"
-judul_seo: "Solusi Ruang Multifungsi The Rich Jogja. Aplikasi Partisi Sorepa 2 Roda Stucking"
+judul_seo: "Solusi Ruang Multifungsi The Rich Jogja: Partisi Sorepa"
 slug: "the-rich-jogja-hotel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS-zo-WZGYzc0eluvB-ezFZY41xa_UoF2x_1NvF20S72UiU8yMEaQOut1kjeiUscvpdSlB6vf44Q2sCPPTGv1PcW9CKBfY-R0tXjVeZG85_mU3RRT_IdtuTBiIQQggXQI3_ZPdDEy3Od5ucHau4pJUBQV6wofK1E7g9fllrLmC2qEfHf8yieIJZ7UJLHDZ/s800/The%20Rich%20Jogja%20Hotel.webp"
 date: "2025-10-13"
 kategori: "Hotel"
-pengantar: |-
-  The Rich Jogja Hotel, yang berlokasi strategis di Jl. Magelang KM.6, Sinduadi, Sleman, membutuhkan fleksibilitas maksimal untuk area ballroom dan ruang pertemuannya. Di pusat kota wisata dan bisnis ini, kemampuan mengubah satu ruang besar menjadi beberapa meeting room instan adalah kunci untuk memaksimalkan revenue. Artikel ini akan membahas peran krusial Partisi Sorepa 2 Roda (Stucking) yang baru saja diinstalasi. Kami fokus pada bagaimana partisi geser ini memberikan isolasi akustik superior dan kemudahan operasional. Partisi ini menjadikannya investasi cerdas dan esensial bagi properti komersial yang ingin menawarkan setting ruang dinamis di Yogyakarta.
+pengantar: "Partisi Sorepa 2 roda di The Rich Jogja Hotel: ballroom yang berubah menjadi tiga ruang meeting, keunggulan operasional, dan proses instalasi."
 kesimpulan: |-
   Pemasangan Partisi Sorepa 2 Roda (Stucking) di The Rich Jogja Hotel adalah contoh manifestasi sempurna dari arsitektur ruang yang adaptif dan menguntungkan. Partisi ini secara efektif mengubah keterbatasan ruang menjadi peluang revenue ganda. Dengan kualitas isolasi akustik superior yang didukung oleh Rockwool densitas tinggi dan sistem rel presisi, setiap segmen ballroom dapat berfungsi independen tanpa gangguan kebisingan. Fleksibilitas ini tidak hanya mempercepat proses setup ulang ruangan—berkat sistem 2 roda yang mulus—tetapi juga mempertahankan estetika mewah yang konsisten dengan standar hotel bintang lima. Partisi Sorepa terbukti menjadi investasi strategis dalam meningkatkan daya saing The Rich Jogja Hotel di pasar event dan meeting yang sangat kompetitif di Yogyakarta.
 

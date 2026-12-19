@@ -1,11 +1,11 @@
 ---
 title: Partisi Geser Top-Hung di Pesisir
-judul_seo: "Panduan Partisi Geser Top-Hung di Wilayah Pesisir"
+judul_seo: "Partisi Geser Top-Hung di Wilayah Pesisir: Panduan Lengkap"
 slug: panduan-partisi-geser-top-hung-pesisir
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz9pYpyjhpH6p36km0u6t-y7hY5Pme26dg2o7qZ7yeesW2jj7gyDRqcu05QJ-yzEH-AyKL230HDRje58g_VIxZgLh1ptc551Y9tzbKzAjsHJNMk_vSwB-Lx2ZKH6PrcNBhfqYGS1XYDLPIh1AgxKh5NJO86VZDG_vj10PG9eh1Vf6a4s72SIjrR9EPPiIp/s600/partisi-geser-top-hung-pesisir.webp"
 date: "2026-09-27"
 kategori: Panduan Pembelian
-pengantar: "Wilayah pesisir menguji partisi geser di tempat yang paling berat. Uap garam, kelembapan tinggi, dan bukaan yang buka-tutup hampir nonstop membuat komponen baja serta panel berbasis kayu bekerja jauh lebih cepat daripada di kebanyakan kota daratan. Artikel ini membahas tiga titik yang paling sering rontok di lokasi seperti Batam dan Kepulauan Mentawai, material yang kami pakai di sana, serta hal yang bisa Anda cek langsung sebelum serah terima."
+pengantar: "Panduan partisi geser top-hung di wilayah pesisir: tiga titik yang pertama rontok, pemilihan rel aluminium, perawatan panel kayu, dan titik sandar rel."
 kesimpulan: "Partisi geser di wilayah pesisir tidak gagal karena satu sebab besar. Ia gagal karena tiga hal kecil yang terlewat: poros roda yang mulai berkarat, braket rel yang lapisan pelindungnya sudah habis, dan panel multiplek yang mengembang lalu mengikis sisi rel. Ketiganya bisa diperiksa lebih dulu sebelum lantai dan plafon ditutup. Tim Pireki siap survei lokasi, menghitung kebutuhan struktur rel, dan menyusun spesifikasi material sesuai kondisi iklim bangunan Anda. Konsultasi gratis via WhatsApp di 0823-7673-7701 atau kunjungi pireki.id."
 ---
 

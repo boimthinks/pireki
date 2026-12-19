@@ -1,12 +1,11 @@
 ---
 title: "Hotel Furaya Pekanbaru"
-judul_seo: "Pireki Menyempurnakan Ballroom Hotel Furaya dengan Partisi Geser Modern"
+judul_seo: "Ballroom Hotel Furaya Pekanbaru: Partisi Geser Modern Pireki"
 slug: "hotel-furaya-pekanbaru"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJf2H9YH1qv_Uct0OLjWL6UzyJDdbv3Brot2At5SnazaK_8zhQqEYmJGKi8tqtXGJavMrmYwG_NJXJ8BGkoMEl-f3lghq6sM99NTQnaK2gbeMNtfSIbTqNJzgtlmqo3GJdc6JmIqG9Y_oLH4KEC3NP0ZTLstsAa61T9hNfan522PLharEy7wsamKXALGwb/s800/partisi-ballroom-Hotel-Furaya-Pekanbaru.jpg"
 date: "2025-09-02"
 kategori: "Hotel"
-pengantar: |-
-  Bukan sekadar perihal estetika visual, fleksibilitas ruang serbaguna hotel kini menjadi sebuah esensi yang tak bisa ditawar. Pada era modern seperti saat ini, industri perhotelan terus dituntut untuk berinovasi. Mereka harus mampu menyajikan kapabilitas yang adaptif, memungkinkan sebuah area tunggal bertransformasi secara cepat. Tujuannya adalah untuk mengakomodasi berbagai jenis acara yang berbeda, mulai dari konferensi korporat berskala besar hingga perayaan pernikahan yang intim. Alhasil, kebutuhan ini telah mengantarkan kita pada sebuah solusi cerdas, yaitu partisi geser sebagai elemen fungsional sekaligus artistik.
+pengantar: "Partisi Sorepa di Hotel Furaya Pekanbaru: investasi strategis, keunggulan teknis, tahapan proyek dari konsultasi hingga pemasangan presisi."
 kesimpulan: |-
   instalasi Partisi Sorepa di Hotel Furaya adalah bukti nyata dari sinergi antara desain fungsional dan rekayasa presisi. Ini menunjukkan bagaimana sebuah ballroom dapat bertransformasi menjadi ruang multifungsi yang berharga, meningkatkan pengalaman tamu sekaligus mendorong pertumbuhan bisnis. Dengan demikian, partisi movable tidak lagi hanya dilihat sebagai pemisah ruang, melainkan sebagai aset strategis yang memberikan nilai tambah signifikan bagi setiap properti.
 ---

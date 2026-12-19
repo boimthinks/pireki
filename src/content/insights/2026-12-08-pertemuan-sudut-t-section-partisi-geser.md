@@ -6,8 +6,7 @@ image_url: "/img/pertemuan-sudut-t-section-partisi-geser_poco.webp"
 date: "2026-12-08"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Pada denah, sudut pertemuan partisi terlihat sebagai dua garis yang bertemu. Di lapangan, di situ ada tiga bidang yang harus menutup bersamaan, dan tidak semuanya bergerak. Bagian inilah yang paling sering menjadi sumber bocor suara pada partisi geser, karena seal di sudut bekerja paling berat dan paling sulit diperiksa.
+pengantar: "Mengenal pertemuan sudut T-section pada partisi geser: kenapa sudut jadi titik terlemah, profil yang dipakai, dan urutan pemasangan yang menentukan."
 kesimpulan: |-
   Sudut T-section bukan detail yang bisa diselesaikan di akhir. Keputusan profil, urutan pemasangan, dan cara seal bertemu harus dibuat sebelum panel diproduksi. Sudut yang rapi juga lebih mudah dirawat, karena seal di bagian ini bisa diperiksa tanpa membongkar panel. Untuk denah dengan banyak pertemuan sudut, kirimkan gambar rencana ke WhatsApp 0823-7673-7701 agar profil dan urutan pemasangannya bisa dihitung sejak awal.
 ---

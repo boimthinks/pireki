@@ -1,12 +1,11 @@
 ---
 title: "SD SMP Al Irsyad Banyuwangi"
-judul_seo: "Pemasangan Partisi di Ruangan Kelas SD SMP Al Irsyad Banyuwangi"
+judul_seo: "Pemasangan Partisi di Kelas SD SMP Al Irsyad Banyuwangi"
 slug: "sd-smp-al-irsyad-banyuwangi"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt1eujfPJwNd6mcdPla9SKdlex8_7uqB-s2N79Deq7EHVRWqhZHROl0pY9GZgyfl8R0gwyiHeXXHzR6cOFpBarIW1WYJPgNBp_XNYMDmjO_4bpQ-UGIMH860YHBi0tSXIlEZtYmrnhKTv_YOoXee4nEfRxy0rFadCdea8dni6d6U8C1PZEjVIj3pF1Ac-2/s800/SD%20SMP%20Al%20Irsyad%20Banyuwangi.jpg"
 date: "2025-05-26"
 kategori: "Sekolah"
-pengantar: |-
-  Pengelolaan ruang belajar yang fleksibel kini menjadi kebutuhan penting dalam dunia pendidikan modern. SD SMP Al Irsyad Banyuwangi, sebagai salah satu institusi pendidikan swasta unggulan di Jawa Timur, mengambil langkah inovatif dengan menerapkan partisi geser Samowa Persection sebagai solusi efisien untuk pembagian ruang kelas. Proyek pemasangan ini dilakukan di gedung sekolah yang berlokasi di Jl. Basuki Rahmat No.79, Singotrunan, Kec. Banyuwangi, Kabupaten Banyuwangi, Jawa Timur 68414, dan ditujukan untuk meningkatkan optimalisasi ruang belajar yang multifungsi.
+pengantar: "Partisi Samowa Persection di SD SMP Al Irsyad Banyuwangi: fleksibilitas ruang belajar, proses pemasangan, dan manfaat langsung bagi guru dan siswa."
 kesimpulan: |-
   Pemasangan partisi Samowa Persection di SD SMP Al Irsyad Banyuwangi membuktikan bahwa transformasi ruang belajar tidak harus rumit atau mahal. Dengan solusi partisi geser, sekolah dapat mengoptimalkan ruang yang ada untuk mendukung beragam aktivitas pendidikan dengan cara yang efisien dan estetis.
 

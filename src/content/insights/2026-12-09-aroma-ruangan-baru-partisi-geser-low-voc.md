@@ -6,8 +6,7 @@ image_url: "/img/aroma-ruangan-baru-partisi-geser-low-voc_poco.webp"
 date: "2026-12-09"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Seminggu setelah partisi ruang rapat terpasang, pengguna mulai mengeluh kepala pusing saat rapat pagi. Bukan karena panelnya salah, tetapi karena ruangan ber-AC tertutup dengan material baru di dalamnya. Bau lem, cat, dan pelapis permukaan terkumpul di ruang yang minim sirkulasi. Ini kejadian umum pada gedung yang langsung dipakai setelah serah terima.
+pengantar: "Asal aroma ruangan baru dari panel partisi, kenapa ruangan ber-AC memperburuk, cara memilih finishing rendah VOC, dan masa curing yang perlu dijadwalkan."
 kesimpulan: |-
   Aroma ruangan baru bukan tanda partisi gagal, tetapi tanda ruangan belum cukup diangin-anginkan dan material belum melewati masa curing. Pilih finishing dengan kandungan senyawa organik rendah, beri jeda sebelum ruangan dipakai rutin, dan pastikan ventilasi bekerja. Untuk proyek yang harus langsung beroperasi, sampaikan sejak awal agar jadwal curing masuk dalam rencana. Konsultasikan kebutuhan partisi ruangan Anda dengan tim ahli kami di PIREKI melalui WhatsApp 0823-7673-7701.
 ---

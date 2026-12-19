@@ -5,8 +5,7 @@ slug: "pertamina-hulu-rokan-rumbai"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbR_exLnXAVkgG_pPLtHaJx-H5eb60xh2XZNU50ZqFc5-vwF-Ddyx3HkOoh3VUEVF3iRjPOSiQD92jOVyFXesw2oZ0BbXwxFs01ytcqMroQAOPx_U4dg6XboMKZ3iP55tTzeL9v-42aHfs8CTLyRbw26VwmFC6DlBmSBWY_xYGiOjCVlFStqGjzIXZuBX_/s1600/Screen%20Capture_select-area_20250427102554.jpg"
 date: "2025-04-27"
 kategori: "Kantor"
-pengantar: |-
-  Pada tanggal 26 April 2025, Pireki Indonesia menyelesaikan salah satu proyek penting di sektor energi nasional, yaitu pemasangan partisi Sorepa di Kantor Utama PT. Pertamina Hulu Rokan, yang berlokasi di Komplek PT. Pertamina Hulu Rokan Rumbai, Lembah Damai, Rumbai Pesisir, Pekanbaru City, Riau 28265. Proyek ini menjadi bagian dari upaya Pertamina Hulu Rokan dalam meningkatkan fleksibilitas dan efisiensi penggunaan ruang kerja di lingkungan perkantoran modern.
+pengantar: "Partisi Sorepa di Kantor Utama PT Pertamina Hulu Rokan Rumbai, selesai 26 April 2025: rel aluminium, roda Thorpas, dan ruang rapat multifungsi."
 kesimpulan: |-
   Pemasangan partisi Sorepa di Kantor Utama PT. Pertamina Hulu Rokan bukan sekadar proyek konstruksi biasa. Ini adalah langkah strategis dalam menciptakan ruang kerja fleksibel, efisien, dan produktif di salah satu perusahaan energi terbesar di Indonesia. Untuk perusahaan lain yang ingin menghadirkan konsep ruangan multifungsi dengan solusi terbaik, Pireki Indonesia siap menjadi mitra andalan.
 ---

@@ -5,7 +5,7 @@ slug: "harga-sekat-ruangan-buka-tutup-pvc"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYEQEiWMw1ZkRFrfueu14N-rC8h44s2n4cG1GIsVmeJQ1S2SZc_vjkqqm0u-b4pCxZLzLPpETo0Nl_aaZnlhaL4LsXRmvRn3FOjnRGH6VtKitIq7wHyu9BXgEfZMmcb6tkzgOKHUQ1grxoSGoqg2dKO8f_mEIBHEH1UFtleS_fmTBlp-LSc7zh3Qbc2N41/s600/harga-sekat-ruangan-buka-tutup-pvc-e_poco.webp"
 date: "2026-10-20"
 kategori: "Produk"
-pengantar: "Berapa harga sekat ruangan buka tutup dan pintu lipat PVC per meter? Cek rincian biaya, spesifikasi rel gantung, serta perbandingannya dengan partisi lipat fabrikasi."
+pengantar: "Estimasi harga sekat ruangan buka tutup PVC per meter persegi, anatomi pintu lipat PVC, kapan cocok dipilih, dan kelemahan dibanding partisi fabrikasi."
 kesimpulan: "Memilih sekat ruangan buka tutup membutuhkan kecermatan antara alokasi anggaran dan tuntutan privasi ruangan. Jika Anda hanya membutuhkan pembatas visual cepat di area basah, pintu lipat PVC adalah opsi hemat. Namun untuk ruang rapat atau aula serbaguna yang membutuhkan peredaman suara dan daya tahan belasan tahun, partisi lipat Nice Partition atau Samowa Pireki adalah investasi terbaik. Hubungi tim teknis Pireki melalui WhatsApp di 0823-7673-7701 untuk konsultasi gratis dan survei lokasi proyek Anda."
 ---
 

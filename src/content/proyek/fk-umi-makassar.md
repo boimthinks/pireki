@@ -1,12 +1,11 @@
 ---
 title: "FK UMI Makassar"
-judul_seo: "Project Pemasangan Partisi di FK UMI Makassar dengan Partisi Sorepa Pireki"
+judul_seo: "Pemasangan Partisi Sorepa Pireki di FK UMI Makassar"
 slug: "fk-umi-makassar"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVRXmhKDZioOaQ3iHcnSkNq31oB3FXz5sNr5FFoCwyOtIFFZu0xXEiZGfNxq-_spbQxyxgsNY3pQms92BFrJh-lG7av-GxSsc2GLS9ot3W7aEvcOK8JrwWGCwhT_YGBDu7dUkUnLgCt7lPEIocoR7VeZPoctBcHgZ2_OpfrS8jhj1vGT3egWObrYxyQDbM/s800/partisi-fk-umi-makassar-1.jpg"
 date: "2025-08-20"
 kategori: "Universitas"
-pengantar: |-
-  Fakultas Kedokteran Universitas Muslim Indonesia (FK UMI) Makassar, yang beralamat di Jl. Urip Sumoharjo No.km.5, Panaikang, Kec. Panakkukang, Makassar, Sulawesi Selatan 90231, telah lama dikenal sebagai salah satu institusi pendidikan kedokteran terkemuka di kawasan timur Indonesia. Dengan komitmen untuk menghasilkan dokter-dokter berkualitas dan berintegritas, FK UMI terus berupaya meningkatkan fasilitas dan infrastrukturnya guna mendukung proses belajar mengajar yang optimal. Menyadari pentingnya ruang yang adaptif dalam menghadapi dinamika pendidikan kedokteran modern, FK UMI baru-baru ini melakukan proyek strategis dengan memasang Partisi Sorepa dari Pireki di lingkungan fakultas. Partisi ini dirancang untuk mentransformasi ruang kelas konvensional menjadi area multifungsi yang dapat mengakomodasi berbagai kegiatan akademik dan non-akademik.
+pengantar: "Partisi Sorepa Pireki di FK UMI Makassar: fleksibilitas ruang kelas dan multifungsi untuk pendidikan kedokteran, implementasi, dan manfaat jangka panjang."
 kesimpulan: |-
   Dengan pemasangan Partisi Sorepa Pireki, Fakultas Kedokteran Universitas Muslim Indonesia Makassar telah mengambil langkah maju dalam menciptakan lingkungan belajar yang lebih dinamis, adaptif, dan kondusif bagi perkembangan mahasiswa kedokteran di era modern. Investasi ini bukan hanya tentang penataan ruang fisik, tetapi juga tentang komitmen FK UMI untuk terus berinovasi dalam memberikan pendidikan kedokteran yang berkualitas tinggi.
 ---

@@ -5,12 +5,7 @@ slug: "pemasangan-sekolah-ciputra-surabaya"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwPy3i1R002q-In3nWxQeqJ509o-p3MfZPyam9zhXabJz0dgBpBneCfqBctGIAHZFWvEPVnu8DkQAglu_x_hlRTuEkGPtS7koA0NLYLKydkAjItC6xxvDU46CoqZVuw_6p5WWOiREhxV2bLq4AGi2zB6JHqXIwPNghhy2i0LG-PZFNlScUV5jMHLIpcz-w/s600/Pemasangan%20Partisi%20Geser%20Tipe%20Sorepa%20Pada%20Proyek%20Sekolah%20Ciputra%20Surabaya.webp"
 date: "2023-11-24"
 kategori: "Sekolah"
-pengantar: |-
-  Partisi geser tipe Sorepa telah menjadi sebuah terobosan yang mengubah cara kita memandang dan memanfaatkan ruang. Bukan hanya sekadar penyekat, partisi ini menyajikan fungsionalitas luar biasa dengan sentuhan estetika yang tak terbantahkan.
-
-  Partisi geser tipe Sorepa tidak hanya sekedar peredam suara atau penyekat ruangan biasa. Tujuan utama dari partisi ini adalah memberikan fleksibilitas dalam mengelola ruang, memungkinkan penggunanya untuk dengan mudah mengubah tata letak ruangan sesuai kebutuhan. Dengan menggunakan teknologi dan material inovatif, partisi geser ini memberikan solusi yang cerdas untuk tantangan ruang yang selalu berubah.
-
-  Proyek di Sekolah Ciputra Surabaya menjadi contoh nyata bagaimana partisi geser tipe Sorepa dapat memenuhi kebutuhan khusus di lingkungan pendidikan. Dengan memahami fungsionalitasnya, kita dapat merasakan bagaimana partisi ini menciptakan ruang yang adaptif, mendukung pembelajaran yang efektif, dan memberikan suasana yang tenang.
+pengantar: "Partisi geser Sorepa di Sekolah Ciputra Surabaya: spesifikasi teknis, proses pemasangan, dan cara kerja sama tim Pireki untuk ruang belajar fleksibel."
 kesimpulan: |-
   Partisi geser tipe SOREPA dengan rel aluminium telah membuka pintu menuju masa depan konstruksi dan desain ruang. Dalam melihat secara holistik proyek pemasangan partisi geser di Sekolah Ciputra Surabaya, kita dapat menyimpulkan bahwa inovasi ini tidak hanya sebatas solusi teknis, tetapi juga seni dalam menciptakan ruang yang adaptif, dinamis, dan efisien.
 

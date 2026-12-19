@@ -6,8 +6,7 @@ image_url: "/img/pilihan-ketebalan-multiplek-mdf-panel-partisi.webp"
 date: "2026-12-17"
 kategori: "Edukasi"
 draft: true
-pengantar: |-
-  Di lembar penawaran, panel partisi sering hanya ditulis sebagai multiplek 12 mm atau MDF 9 mm. Bagi pembeli, angka itu terlihat seperti detail kecil. Bagi yang memasang, angka itu menentukan berat, kekakuan, dan umur panel.
+pengantar: "Pilihan ketebalan multiplek dan MDF panel partisi: perbedaan dasar, ketebalan tiap tipe, pengaruh pada kekakuan panel, dan perilaku terhadap kelembapan."
 kesimpulan: |-
   Multiplek lebih tahan terhadap kelembapan dan benturan, MDF lebih halus dan stabil untuk finishing rata. Ketebalan yang tepat bergantung pada tinggi panel, frekuensi operasional, dan tipe sistem. Memilih lebih tipis dari kebutuhan selalu berakhir pada masalah mekanik. Untuk membahas spesifikasi yang sesuai ruangan Anda, hubungi tim Pireki di WhatsApp 0823-7673-7701.
 ---

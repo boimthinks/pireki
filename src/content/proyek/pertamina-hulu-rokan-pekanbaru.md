@@ -1,12 +1,11 @@
 ---
 title: "Pertamina Hulu Rokan Pekanbaru"
-judul_seo: "Transformasi Ruang Rapat Pertamina Hulu Rokan dengan Partisi Geser Sorepa"
+judul_seo: "Transformasi Ruang Rapat Pertamina Hulu Rokan: Sorepa Pireki"
 slug: "pertamina-hulu-rokan-pekanbaru"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9Kmv951W44YP4unTMmakoaDpSqJ1ZeN5hvHpRJ-nlOCye98uo4roSvrCXI2him3tE4XnL7yfHqMjdXiwFY_6JJva2AGyEacAAeb9FdYAwE-4UvADWicSrSa8RtFAZfiLKIE6KSV8ly5sYh3sLDWQJETDvJxfczK_4RGJASi2naOt6JPHJUftto0PUkEQG/s800/Pertamina%20Hulu%20Rokan%20Pekanbaru.png"
 date: "2025-09-01"
 kategori: "Kantor"
-pengantar: |-
-  Di balik setiap operasi besar, ada sebuah workshop yang menjadi pusat pengambilan keputusan dan kolaborasi. Bagi sebuah raksasa energi seperti Pertamina Hulu Rokan, efisiensi dan adaptabilitas ruang kerja bukanlah sekadar kemewahan, melainkan sebuah keharusan operasional. Sifat bisnis yang dinamis menuntut ruang rapat dan area kolaborasi yang dapat bertransformasi secara cepat untuk berbagai kebutuhan. Sebagai contoh, adakalanya ruangan harus mengakomodasi pertemuan dewan direksi yang privat, namun di lain waktu, ruangan yang sama harus dapat menampung sesi pelatihan berskala besar yang melibatkan banyak partisipan. Keterbatasan ruang statis akan menjadi hambatan signifikan bagi kelancaran operasional dan efektivitas komunikasi.
+pengantar: "Partisi Sorepa di Pertamina Hulu Rokan Pekanbaru: ruang rapat adaptif, keunggulan teknis, alur proyek dari perencanaan hingga pemasangan."
 kesimpulan: |-
   instalasi partisi geser di Pertamina Hulu Rokan adalah bukti nyata dari komitmen Pireki untuk menyediakan solusi yang tidak hanya berkualitas tinggi, tetapi juga relevan dengan kebutuhan industri. Kami tidak hanya menjual produk; kami menawarkan kemitraan yang memastikan setiap proyek berhasil secara fungsional dan estetika. Dengan demikian, partisi bukan lagi hanya pemisah ruang, melainkan elemen yang mendukung kolaborasi dan inovasi dalam lingkungan kerja modern.
 ---

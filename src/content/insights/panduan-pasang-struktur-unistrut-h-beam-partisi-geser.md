@@ -1,11 +1,11 @@
 ---
 title: "Metode Pemasangan Struktur Unistrut dan H-Beam untuk Rel Partisi Atas"
-judul_seo: "Metode Pemasangan Struktur Unistrut dan H-Beam untuk Rel Partisi Atas"
+judul_seo: "Metode Pasang Struktur Unistrut dan H-Beam untuk Rel Partisi"
 slug: "panduan-pasang-struktur-unistrut-h-beam-partisi-geser"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1z8NGw3TzqJydyfw22afTuOeY7XBQTvzkT7_3RZUfi3Ax5QGQoT_eKHHBs-S2jdgk0tenceh2aE1DtLYc15N93G0Pz3gJ6TJYVwryuyCTWtvd_KQvXY2dWPVXD5CLvQX95fjJ9RXzUVR3SPlZG-OefWoMlHpHVyy655qJAMsrJ7-73TH8kmgHp3AbIui9/s600/pasang-struktur-unistrut-h-beam-partisi-geser.webp"
 date: "2026-08-15"
 kategori: "Panduan Pembelian"
-pengantar: "Keberhasilan operasional partisi geser tidak hanya bergantung pada kualitas panel, tetapi juga pada struktur penggantung rel di atas plafon yang sering terabaikan."
+pengantar: "Metode pemasangan struktur Unistrut dan H-beam untuk rel partisi atas: syarat penggantung di atas plafon yang menentukan kelancaran operasi partisi geser."
 kesimpulan: "Struktur penggantung yang kokoh adalah investasi jangka panjang untuk kenyamanan operasional partisi geser Anda."
 ---
 

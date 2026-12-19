@@ -1,13 +1,12 @@
 ---
 title: "Value Engineering Partisi Overbudget"
-judul_seo: "Value Engineering Partisi Geser Saat Anggaran Proyek Overbudget"
+judul_seo: "Value Engineering Partisi Geser saat Anggaran Overbudget"
 slug: "value-engineering-partisi-geser-overbudget"
 image_url: "/img/value-engineering-partisi-geser-overbudget_poco.webp"
 date: "2026-12-06"
 kategori: "Panduan Pembelian"
 draft: false
-pengantar: |-
-  Saat anggaran proyek menipis, partisi sering jadi pos pertama yang dipangkas. Sayangnya pemangkasan dilakukan dengan mengganti tipe, dan hasilnya ruangan yang tidak lagi memenuhi kebutuhan. Value engineering bekerja dengan cara berbeda: fungsi dipertahankan, cara mencapainya yang diubah.
+pengantar: "Value engineering partisi geser saat anggaran overbudget: beda dengan pemangkasan, fungsi wajib, tiga cara hemat tanpa membunuh fungsi, dan batasnya."
 kesimpulan: |-
   Value engineering yang berhasil memangkas biaya tanpa mengorbankan fungsi, biasanya lewat cakupan yang lebih kecil, pembagian tipe per zona, dan finishing yang lebih sederhana. Yang tidak boleh dipotong adalah mekanisme kunci, seal, dan struktur penggantung. Jika anggaran proyek Anda sedang ditekan, kirimkan denah dan kebutuhan ruang ke WhatsApp 0823-7673-7701, tim Pireki akan membantu menyusun beberapa skema biaya sekaligus.
 ---

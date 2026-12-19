@@ -1,13 +1,12 @@
 ---
 title: "Cara Mengukur Opening Pintu"
-judul_seo: "Cara Mengukur Opening Pintu untuk Partisi Geser Tanpa Salah Ukur"
+judul_seo: "Cara Mengukur Opening Pintu Partisi Geser Tanpa Salah Ukur"
 slug: "cara-mengukur-opening-pintu-partisi-geser"
 image_url: "/img/cara-mengukur-opening-pintu-partisi-geser_poco.webp"
 date: "2026-12-05"
 kategori: "Tips"
 draft: false
-pengantar: |-
-  Kesalahan ukur adalah penyebab paling mahal dalam pemesanan partisi geser. Panel yang kelebihan beberapa sentimeter tidak bisa dipaksa masuk, sementara panel yang kurang akan menyisakan celah yang mustahil ditutup seal. Kabar baiknya, pengukuran yang benar bisa dilakukan sendiri dengan meteran, waterpass, dan waktu setengah jam.
+pengantar: "Cara mengukur opening pintu partisi geser: tiga pengukuran lebar, tiga pengukuran tinggi, dan diagonal sebagai pemeriksa agar panel tidak salah ukur."
 kesimpulan: |-
   Mengukur opening bukan pekerjaan mengukur panjang dan lebar sekali. Ada tiga titik pada setiap sisi, diagonal, kemiringan lantai, dan benda di sekitar yang harus dicatat. Semua angka itu menentukan jumlah panel, arah tumpukan, dan metode penggantungan. Jika Anda ingin hasil ukur diperiksa sebelum produksi, kirimkan sketsa dan foto ke WhatsApp 0823-7673-7701, tim Pireki akan memverifikasinya tanpa biaya.
 ---

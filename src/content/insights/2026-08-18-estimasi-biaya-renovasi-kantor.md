@@ -1,11 +1,11 @@
 ---
 title: "Biaya Renovasi Kantor per m2"
-judul_seo: "Estimasi Biaya Renovasi Kantor per m2 untuk Partisi dan Interior"
+judul_seo: "Estimasi Biaya Renovasi Kantor per m2: Partisi dan Interior"
 slug: "estimasi-biaya-renovasi-kantor-per-m2"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvbtxh-vuniT-Ggd2JEHkrSVEIcqFcf7hwUmD4vWVbPrN62MhBOt8soUL14qyRzowuEhLL1LDh0AeghTaP-aKbfPd3RzjsC81DGBVPISr2zmgbbCaKW_dsSZ9RWphg60xEOmGABVwcAGWW99Bz8zRc3c-_ixLNBill-KkMBkea3UmeZudckx24amsNYs_-/s600/estimasi-biaya-renovasi-kantor-per-m2.webp"
 date: "2026-08-18"
 kategori: Edukasi
-pengantar: "Menghitung biaya renovasi kantor per m2 sering menjadi teka-teki karena komponennya beragam. Artikel ini memecah estimasi realistis untuk renovasi interior kantor, termasuk biaya partisi geser, dari pengalaman pabrikan partisi."
+pengantar: "Estimasi biaya renovasi kantor per m2: komponen biaya, beda biaya membangun dan memecah ruangan, serta kisaran biaya partisi geser dari pabrikan."
 kesimpulan: "Biaya renovasi kantor per m2 sangat bervariasi, tergantung luas, material, dan kelengkapan interior. Partisi geser Pireki menawarkan solusi fleksibel yang hemat biaya jangka panjang. Hubungi tim kami untuk estimasi akurat kebutuhan kantor Anda."
 ---
 

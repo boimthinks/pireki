@@ -5,8 +5,7 @@ slug: "universitas-airlangga-surabaya"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9JdiUP4SZSZEpppvQrLJxnBAixqNdRsaMjG6x6n95-M8iVBcM4gp3Kt_P7sQ0vTjCFuoW4p24pjDPcqWfDSSqXeFBUgF-JhWBXJlCradSxVO2USQfgiwPAytVRn0FjTZTq9_d-84ceg0Uc-uvECINc-nVFPO8Cqfbojisw40IQqHPErTak0fY10ODtsb_/s600/Screenshot%20From%202025-02-26%2010-07-09.png"
 date: "2015-01-26"
 kategori: "Universitas"
-pengantar: |-
-  Pada Januari 2015, Universitas Airlangga (Unair) Surabaya mengambil langkah cerdas untuk meningkatkan fleksibilitas ruang di salah satu gedungnya dengan memasang partisi lipat Samowa dari Pireki. Saya masih ingat betul momen itu—sebuah proyek yang nggak cuma jadi kebanggaan buat tim kami di Pireki, tapi juga bukti nyata bahwa solusi sederhana seperti partisi bisa bikin perubahan besar. Bayangkan sebuah aula besar yang biasanya cuma dipakai untuk acara formal, tiba-tiba bisa disulap jadi beberapa ruang kuliah, ruang training, atau bahkan aula kecil dalam hitungan menit. Itulah yang kami wujudkan di Unair, dan sampai sekarang, saya yakin partisi itu masih jadi andalan mereka.
+pengantar: "Partisi lipat Samowa di Universitas Airlangga Surabaya sejak Januari 2015: proses pemasangan cepat, finishing kain Ateja Fabrik, dan ruang multifungsi."
 kesimpulan: |-
   proyek di Unair jadi salah satu cerita favorit saya di Pireki. Bukan cuma karena skalanya—memasang partisi lipat untuk universitas besar itu prestasi sendiri—tapi juga karena dampaknya. Saya bayangin mahasiswa yang kuliah di ruangan itu, dosen yang ngadain training, atau staff yang rapat tanpa harus cari tempat lain. Semua gara-gara partisi lipat Samowa yang sederhana tapi cerdas.
 

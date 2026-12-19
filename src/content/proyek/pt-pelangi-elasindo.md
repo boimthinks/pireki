@@ -1,12 +1,11 @@
 ---
 title: "PT. Pelangi Elasindo"
-judul_seo: "Proyek Strategis di PT. Pelangi Elasindo, Pemasangan Partisi Sorepa untuk Ruang yang Fleksibel"
+judul_seo: "Partisi Sorepa di PT Pelangi Elasindo: Ruang Fleksibel"
 slug: "pt-pelangi-elasindo"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFB68qnpE-LGeM2Bzd9E23WBNJ0h5kDq2j19uJb3hfP2_3kOnffjXfBeg7qfjmhUrSorwz8ULDQxD6vZOwHKTVKZkxOCVUDQmfoTGzdKn043DyLXgVqnLAUOjjOyGq-ELfO_aXwPm00YvN03Q_uLNf12JbIFeVQKqffs_q13QOrH9W3a_RdfK1vHAGBt-s/s800/partisi%20ruang%20rapat%20PT%20Pelangi%20Elasindo.webp"
 date: "2025-09-22"
 kategori: "Kantor"
-pengantar: |-
-  Di era industri 4.0, perusahaan manufaktur tidak lagi hanya berfokus pada efisiensi lini produksi. Operasional yang cerdas kini juga menuntut ruang kerja yang dapat beradaptasi dengan cepat. PT. Pelangi Elasindo, sebagai salah satu pelaku utama di sektor ini, memahami betul dinamika tersebut. Di lingkungan industri yang serba cepat dan kompetitif, kebutuhan akan ruang untuk rapat, pelatihan, atau ruang kolaborasi dadakan menjadi sangat krusial. Ruang yang kaku dengan sekat permanen hanya akan menghambat inovasi dan efisiensi. Oleh karena itu, proyek pemasangan Partisi Sorepa hadir sebagai solusi strategis untuk mengubah ruang statis menjadi area multifungsi yang dapat disesuaikan, memastikan setiap sudut fasilitas dapat dimanfaatkan secara optimal untuk mendukung operasional dan pertumbuhan perusahaan.
+pengantar: "Partisi Sorepa di PT Pelangi Elasindo: alasan memilih Pireki, proses pengerjaan, serah terima kunci, dan manfaat ruang kerja yang adaptif."
 kesimpulan: |-
   Pemasangan Partisi Sorepa di PT. Pelangi Elasindo lebih dari sekadar proyek konstruksi. Ini adalah investasi strategis pada efisiensi operasional dan fondasi kerja yang lebih adaptif. Dengan partisi geser, ruang statis telah bertransformasi menjadi aset dinamis yang dapat menyesuaikan diri dengan setiap kebutuhan.
 

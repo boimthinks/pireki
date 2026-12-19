@@ -1,11 +1,11 @@
 ---
 title: "Layout U-Shape vs Hollow Square"
-judul_seo: "Panduan Memilih Layout U-Shape atau Hollow Square untuk Ruang Rapat"
+judul_seo: "Panduan Memilih Layout U-Shape atau Hollow Square Rapat"
 slug: "layout-u-shape-vs-hollow-square"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7I8G6rQ1DEkAb3I3TVfr7eXfEqdHLj9pUfc4b8yyHEWPkjn6h2gWyxM0vHJKRINSZ5skHIxCcKQlmPJcZjfkqN4Fp0dQlRyqvGDdyUOc_V2Gfh_B7I_v0w_hSqy-d6DlMTAcofd4NBpEoZ0nqDPvWtLqxSBUNr-MMD8wE-TGUGOoaScApOOYG8FgCRGTg/s600/layout-u-shape-vs-hollow-square.webp"
 date: "2026-08-18"
 kategori: Edukasi
-pengantar: "Banyak pengelola kantor terjebak pada satu layout ruang rapat saja, padahal efektivitas diskusi sangat bergantung pada pengaturan kursi. Antara U-Shape dan Hollow Square, mana yang benar-benar meningkatkan produktivitas rapat Anda?"
+pengantar: "Perbandingan layout ruang rapat U-Shape dan Hollow Square: definisi, perbandingan langsung, dan cara memilih yang sesuai efektivitas diskusi."
 kesimpulan: "U-Shape unggul untuk presentasi satu arah, sedangkan Hollow Square lebih baik untuk diskusi kolaboratif. Kunci memaksimalkan kedua layout ini adalah memiliki ruang fleksibel dengan partisi geser Pireki. Hubungi kami untuk konsultasi gratis desain ruang rapat Anda."
 ---
 

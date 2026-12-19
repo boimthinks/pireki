@@ -5,8 +5,7 @@ slug: "front-one-hotel-jayapura"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgY1T_HxV_uiI4IRT3y8_CeN2CUolFsnRXp6Dg4D7I8bn8C3-0oGWYj4f1LhMrhvWMe65VOlnMQwgUsuZp3W_wUexa6h43Vyk0jkFit092pcFi_zJHkQJ9RPpi6R10Afh_H-nGOIwY_bUzStVFKNK9C7ThqGTInHx9Ls1SRLKtLwHqO5D_c5OsuQSThE7u/s1600/Screen%20Capture_select-area_20250422082301.jpg"
 date: "2025-04-22"
 kategori: "Hotel"
-pengantar: |-
-  Pemasangan partisi geser Sorepa di Front One Hotel Jayapura menandai langkah strategis dalam menciptakan ruang rapat multifungsi yang elegan dan efisien. Pada tanggal 21 April 2025, tim Pireki secara resmi melakukan serah terima kunci partisi ruangan kepada pihak manajemen Front One Hotel Jayapura. Proyek ini menjadi salah satu contoh nyata bagaimana teknologi partisi modern dapat menjawab kebutuhan ruang yang fleksibel di industri perhotelan, khususnya untuk ruang pertemuan bisnis dan konferensi.
+pengantar: "Partisi geser Sorepa di Front One Hotel Jayapura: ruang rapat multifungsi yang adaptif di lokasi strategis, diserahterimakan 21 April 2025."
 kesimpulan: ""
 ---
 

@@ -1,12 +1,11 @@
 ---
 title: "Petrokimia Gresik"
-judul_seo: "Transformasi Akustik Kantor Petrokimia Gresik dengan Partisi SOREPA Pireki"
+judul_seo: "Petrokimia Gresik: Transformasi Akustik dengan Sorepa Pireki"
 slug: "petrokimia-gresik"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvufHV597N3PawR3i_ajtogYgxeGBR1VIpP0XcP1DYHhkn8OYBxxOAxjICftLbo6jprTTrKcBz4Bfh6InJdchzCCUikiqbRUHCiXVKspt4-kshiKFQ0lbpjJKwNvfg7lCljbdhyphenhyphenw9JC0EuTTSYK7_a1-FKSXKWB1iywjCvSQ1d9Wcgb3jWO3oj-PJ-2iR4/s800/Partisi%20SOREPA%20Petrokimia%20Gresik.webp"
 date: "2025-10-17"
 kategori: "Kantor"
-pengantar: |-
-  Partisi SOREPA adalah kunci untuk merevolusi ruang kerja. Kantor BUMN sekelas Petrokimia Gresik yang berlokasi strategis di Jl. Jenderal Ahmad Yani, Gresik, memerlukan infrastruktur pendukung yang tidak hanya fungsional tetapi juga mampu menjamin privasi serta konsentrasi maksimal. Kebutuhan tersebut muncul karena sifat operasional perusahaan besar yang intensif rapat dan membutuhkan kerahasiaan data. Proyek ini membuktikan bagaimana tantangan ruang konvensional diatasi melalui implementasi solusi movable wall dari Pireki. Dengan menggunakan dinding geser premium, ruang pertemuan yang tadinya tunggal berhasil diubah menjadi area multifungsi dengan isolasi suara optimal. Pemasangan partisi ini secara efektif menjembatani kebutuhan estetika modern dengan syarat efisiensi ruang kantor yang tinggi.
+pengantar: "Partisi SOREPA di kantor Petrokimia Gresik: peningkatan efisiensi ruang kerja BUMN, detail proyek, dan proses instalasi di lokasi Gresik."
 kesimpulan: |-
   Pemasangan Partisi SOREPA di Petrokimia Gresik ini merupakan kisah sukses dalam mengatasi tantangan efisiensi ruang dan privasi akustik di lingkungan BUMN yang dinamis. Proyek ini memperlihatkan komitmen Pireki dalam menyediakan solusi partisi premium yang menggabungkan inovasi teknis kedap suara (menggunakan rockwool densitas tinggi dan sistem mekanik andal) dengan estetika yang sesuai untuk citra korporat profesional. Kami bangga telah berkontribusi pada penciptaan ruang kerja yang lebih produktif dan konfidensial di salah satu perusahaan besar di Indonesia.
 

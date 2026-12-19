@@ -1,11 +1,11 @@
 ---
 title: "Fungsi dan Bahaya Glasswool"
-judul_seo: "Fungsi Glasswool dan Apakah Glasswool Berbahaya bagi Kesehatan"
+judul_seo: "Fungsi Glasswool dan Apakah Bahaya bagi Kesehatan?"
 slug: "fungsi-dan-bahaya-glasswool-partisi"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTK0UHiOoDtn0ofcMEHYxA9B26i-wqQdB93AM_s211J60hXJTStsF1OFlrYQsMqHBEv4Pct1Exc92LVpEVUVqCWuW3hIIzUJIvqDd03Km0XKn3Dd9nfIFqI6u_cvILiTQ3hv7gyjCwtOOAYWIvc1CJ2AfooJ0c8TbZxVWgXwVchqiJ6IrqYcCUVsBwcBxv/s600/fungsi-dan-bahaya-glasswool-partisi.webp"
 date: "2026-08-18"
 kategori: Edukasi
-pengantar: "Glasswool adalah bahan peredam suara yang lazim ditemukan di dinding partisi dan plafon. Tapi masih banyak yang bertanya: apakah glasswool berbahaya bagi kesehatan? Artikel ini menjawab fakta teknisnya dari sudut pandang pabrikan partisi."
+pengantar: "Fungsi glasswool sebagai peredam suara partisi dan plafon, perbedaannya dengan rockwool, serta jawaban atas kekhawatiran bahaya glasswool."
 kesimpulan: "Glasswool aman digunakan selama dipasang tertutup rapat di dalam panel partisi dan tidak terpapar kulit secara langsung. Pireki menggunakan glasswool dan rockwool dengan standar produksi yang aman. Konsultasikan kebutuhan peredam suara Anda dengan tim kami."
 ---
 

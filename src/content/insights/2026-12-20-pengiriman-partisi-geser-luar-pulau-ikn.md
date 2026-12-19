@@ -6,8 +6,7 @@ image_url: "/img/pengiriman-partisi-geser-luar-pulau-ikn.webp"
 date: "2026-12-20"
 kategori: "Edukasi"
 draft: true
-pengantar: |-
-  Memproduksi panel partisi geser presisi di workshop Surabaya atau Gresik baru separuh pekerjaan ketika proyek berlokasi di luar Pulau Jawa. Pengiriman melintasi laut menuju Kalimantan, Sumatera, Sulawesi, hingga Papua menuntut standar pengepakan khusus agar panel berintikan rockwool, profil aluminium, dan finishing HPL atau kain tetap utuh tanpa penyok atau menyerap uap lembap kontainer.
+pengantar: "Pengiriman partisi geser ke luar pulau seperti IKN: tantangan logistik laut, pengiriman rel lebih dulu, standar pengemasan panel, dan koordinasi teknisi pasang."
 kesimpulan: |-
   Pengiriman partisi ke luar pulau tetap tiba dalam kondisi siap pasang bila sistem pengemasan memisahkan modul rel aluminium panjang, membalut tiap daun panel dengan pelindung sudut serta penahan lembap, dan menyusun urutan kedatangan komponen sesuai jadwal proyek sipil. Hubungi tim Pireki di WhatsApp 0823-7673-7701 untuk koordinasi produksi dan pengiriman ke proyek Anda di seluruh Indonesia.
 ---

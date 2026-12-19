@@ -6,8 +6,7 @@ image_url: "/img/partisi-pondok-pesantren-wali-barokah-kediri.webp"
 date: "2026-02-10"
 kategori: "Sekolah"
 lokasi: "Jl. HOS. Cokroaminoto No. 195, RT.002/RW.007, Kelurahan Burengan, Kecamatan Pesantren, Kota Kediri, Jawa Timur 64131"
-pengantar: |-
-  Aula utama Pondok Pesantren Wali Barokah di Jl. HOS. Cokroaminoto No. 195, Burengan, Kota Kediri, kini bisa berubah fungsi dalam hitungan menit berkat pemasangan partisi Sorepa Pireki. Dinding geser sepanjang hampir 20 meter dengan kombinasi panel biru, abu-abu, dan serat kayu itu memisahkan aula besar menjadi beberapa ruang kegiatan tanpa menambah satu meter pun bangunan baru. Bagi pesantren yang jadwal kegiatannya padat dari ba'da Subuh sampai malam, kemampuan membuka dan menutup ruang secepat itu jauh lebih berharga daripada tembok permanen.
+pengantar: "Partisi Sorepa di Pondok Pesantren Wali Barokah Kediri: rel gantung tanpa rel lantai, konsistensi tampilan interior aula, dan perbandingan tipe."
 kesimpulan: |-
   Proyek di Pondok Pesantren Wali Barokah menunjukkan bahwa kebutuhan ruang pesantren tidak selalu harus dijawab dengan pembangunan gedung baru. Satu aula besar yang dilengkapi partisi geser bisa melayani kajian kitab, ujian, rapat pengurus, dan hajatan wali santri dalam satu hari yang sama. Rel gantung atas menjaga lantai marmer tetap rata untuk sujud, sementara panel berongga isi rockwool menahan suara kajian agar tidak saling bertabrakan.
 

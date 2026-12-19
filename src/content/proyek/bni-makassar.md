@@ -1,12 +1,11 @@
 ---
 title: "BNI Makassar"
-judul_seo: "Pemasangan Partisi Geser Sorepa Stacking di Bank BNI Makassar"
+judul_seo: "Pemasangan Partisi Sorepa Stacking di Bank BNI Makassar"
 slug: "bni-makassar"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4wx3My1FFOvrsEPGEVI5bN8z8ELApanyBy7-tM3-9ykWyEfyoZ7jBzOMQMph6HBiI05o4MHKnLaCV_Qh1mOg3c3uwT9S-0zJY1u6GdKa1qvojx1d7_HRYli2sCwdeUNm4mD0OwnhqeSm-B4TbW_-bIG126H_TGo8HgpWR1xrBrY5rVUWP8Z78lB48IqIL/s600/upscalemedia-transformed.jpeg"
 date: "2017-07-01"
 kategori: "Bank"
-pengantar: |-
-  Bank BNI Makassar mengambil langkah inovatif untuk meningkatkan fleksibilitas ruang di salah satu kantor cabangnya dengan memasang partisi geser Sorepa Stacking dari Pireki. Sebuah kolaborasi yang nggak cuma jadi kebanggaan buat kami di Pireki, tapi juga bukti bahwa partisi ruangan bisa jadi solusi cerdas buat kebutuhan perbankan modern. Bayangkan ruang besar yang biasanya cuma dipakai buat meeting formal, tiba-tiba bisa disulap jadi beberapa ruang kecil buat pelatihan karyawan atau diskusi tim dalam waktu singkat. Itulah yang kami bawa ke BNI Makassar, dan cerita ini layak dibagi buat Anda yang penasaran sama prosesnya.
+pengantar: "Partisi geser Sorepa Stacking di kantor Bank BNI Makassar: latar belakang pemilihan, proses pemasangan, spesifikasi finishing, dan fleksibilitas ruang."
 kesimpulan: |-
   Proyek di Bank BNI Makassar ini bukti bahwa partisi geser bukan cuma buat hotel atau kampus—kantor bank pun bisa manfaatin fleksibilitasnya. Dengan Sorepa Stacking, kami bantu BNI ubah ruang biasa jadi lebih efisien dan profesional dalam waktu singkat. Kalau Anda lagi cari cara buat optimalkan ruang—entah di kantor, aula, atau tempat lain—partisi geser Pireki bisa jadi pilihan yang nggak bakal nyesel. Pengalaman kami di BNI Makassar cuma salah satu dari banyak cerita yang bisa kami ulang buat Anda. Mau ngobrol lebih lanjut? Kami siap bantu!
 ---

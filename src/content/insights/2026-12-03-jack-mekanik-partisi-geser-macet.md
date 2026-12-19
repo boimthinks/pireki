@@ -1,13 +1,12 @@
 ---
 title: "Karet Macet di Jack Mekanik"
-judul_seo: "Penyebab Jack Mekanik Partisi Geser Macet dan Cara Mengatasinya"
+judul_seo: "Jack Mekanik Partisi Geser Macet: Penyebab dan Cara Atasi"
 slug: "jack-mekanik-partisi-geser-macet"
 image_url: "/img/jack-mekanik-partisi-geser-macet_poco.webp"
 date: "2026-12-02"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Jack mekanik adalah komponen yang membuat partisi geser benar-benar rapat. Ketika tuasnya berputar tanpa menggerakkan panel, pengguna ruangan biasanya terus memaksa, dan kerusakannya membesar. Sebagian besar kasus macet bukan karena jack patah, melainkan karena bagian yang bergesek di dalamnya kering, kotor, atau tidak sejajar.
+pengantar: "Penyebab jack mekanik partisi geser macet, tiga pemicu tersering, tanda sebelum benar-benar macet, dan urutan penanganan yang aman."
 kesimpulan: |-
   Jack mekanik yang macet hampir selalu memberi tanda sebelum benar-benar berhenti bergerak: putaran terasa berat, bunyi berubah, atau panel tidak naik penuh. Menghentikan pemaksaan pada tahap itu menyelamatkan komponen lain di sekitarnya. Jika jack partisi Anda sudah terasa berat, hubungi tim Pireki lewat WhatsApp 0823-7673-7701 untuk pemeriksaan mekanisme sebelum kondisi makin parah.
 ---

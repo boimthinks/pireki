@@ -1,12 +1,11 @@
 ---
 title: "Jebakan Spesifikasi Partisi Murah"
-judul_seo: "Jebakan Spesifikasi Murah Partisi Geser Tanpa Garansi Mekanik"
+judul_seo: "Jebakan Spesifikasi Murah Partisi Geser Tanpa Garansi"
 slug: "jebakan-spesifikasi-murah-partisi-geser-tanpa-garansi-mekanik"
 image_url: "/img/jebakan-spesifikasi-murah-partisi-geser-tanpa-garansi-mekanik_poco.webp"
 date: "2026-11-20"
 kategori: "Edukasi"
-pengantar: |-
-  Dua penawaran partisi geser bisa tampil sama di brosur, padahal isinya berbeda jauh. Selisih harga biasanya lahir dari komponen yang tidak tertulis: kualitas rel, roda, mekanisme jack, dan insulasi di dalam panel. Artikel ini membedah bagian mana yang sering dikorbankan agar harga bisa turun, dan cara membaca penawaran sebelum Anda tandatangani.
+pengantar: "Jebakan spesifikasi murah partisi geser: komponen yang sering dikorbankan seperti rel, roda, dan insulasi, serta cara membaca penawaran secara kritis."
 kesimpulan: |-
   Partisi geser adalah perangkat mekanik yang bekerja setiap hari, bukan sekadar dinding bergerak. Komponen yang tidak tertulis di penawaran justru yang paling menentukan umur pakainya. Jika Anda sedang membandingkan penawaran, kirimkan berkasnya ke WhatsApp 0823-7673-7701. Tim Pireki membantu membaca spesifikasi tanpa biaya, lalu memberi penawaran yang mencantumkan semuanya secara terbuka.
 ---

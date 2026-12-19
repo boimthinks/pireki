@@ -1,12 +1,11 @@
 ---
 title: "Mandiri Tunas Finance Jakarta"
-judul_seo: "Pemasangan Partisi Geser Sorepa 1 Roda di Kantor Mandiri Tunas Finance Jakarta"
+judul_seo: "Pemasangan Partisi Sorepa 1 Roda di Mandiri Tunas Finance"
 slug: "pemasangan-mandiri-tunas-finance-jakarta"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKth0iiI3mVQaQ6sAmPPuYiXCEH4rgrDiVmbYglCSpqCebACiqgt-5xbamS1cd_Av11sZtQ-nmIZap6hLwRl5UiateveFIp0qSczT3U8-e4s5ANbAEBhiUZC4jX_cnUTQFbZqsZzamdV-8bafYte5u9mbyTfRfDnqsJbK7IeCPhyPZxi710dqgxXvVIKW1/s1600/Screenshot%20From%202025-02-17%2010-03-12.png"
 date: "2017-11-17"
 kategori: "Bank"
-pengantar: |-
-  Mandiri Tunas Finance, sebagai perusahaan pembiayaan terkemuka di Indonesia, memiliki kebutuhan akan ruang kantor yang dapat disesuaikan dengan berbagai fungsi, seperti ruang rapat, area kerja individu, dan ruang kolaboratif. Untuk memenuhi kebutuhan tersebut, mereka memutuskan untuk memasang partisi geser yang dapat mengoptimalkan penggunaan ruang tanpa mengorbankan kenyamanan dan privasi karyawan.
+pengantar: "Partisi Sorepa 1 roda di Mandiri Tunas Finance Jakarta: alasan pemilihan tipe, proses pemasangan, dan manfaat ruang kantor yang fleksibel."
 kesimpulan: |-
   Pemasangan partisi geser Sorepa 1 Roda di kantor Mandiri Tunas Finance Jakarta pada November 2017 berhasil meningkatkan fleksibilitas ruang, akustik, dan estetika kantor. Solusi ini membuktikan bahwa penggunaan partisi geser yang tepat dapat mengoptimalkan penggunaan ruang kantor sesuai dengan kebutuhan perusahaan.
 

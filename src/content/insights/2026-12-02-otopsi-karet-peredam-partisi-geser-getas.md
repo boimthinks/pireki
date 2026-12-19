@@ -6,8 +6,7 @@ image_url: "/img/otopsi-karet-peredam-partisi-geser-getas_poco.webp"
 date: "2026-12-01"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Partisi geser yang dulu terasa rapat mulai terasa beda. Suara rapat bocor lebih jelas, panel tidak lagi menempel kokoh saat dikunci, dan kadang muncul bunyi berdecit saat ditutup. Penyebabnya sering bukan panel, melainkan karet seal yang sudah kehilangan elastisitasnya. Karet seperti ini tidak bisa diperbaiki dengan lem atau disemprot silikon. Ia harus diganti.
+pengantar: "Kenapa karet seal partisi geser cepat getas di gedung tropis: cara kerjanya, tanda karet sudah tidak bekerja, dan bagaimana suara mulai bocor."
 kesimpulan: |-
   Karet peredam adalah komponen habis pakai yang menentukan hasil akustik partisi geser jauh lebih besar daripada yang disadari banyak pemilik gedung. Mengenali tanda getas lebih awal membuat penggantian cukup dengan satu set seal, bukan satu set panel. Jika partisi Anda mulai terasa bocor suaranya, kirimkan foto kondisi karet di tepi dan bawah panel ke WhatsApp 0823-7673-7701. Tim Pireki bisa memperkirakan apakah cukup ganti seal atau ada komponen lain yang perlu diperiksa.
 ---

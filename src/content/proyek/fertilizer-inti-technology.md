@@ -1,12 +1,11 @@
 ---
 title: "PT. Fertilizer Inti Technology Jawa Timur"
-judul_seo: "Pemasangan Partisi Sorepa 2 Roda di PT. Fertilizer Inti Technology"
+judul_seo: "Partisi Sorepa 2 Roda di PT Fertilizer Inti Technology"
 slug: "fertilizer-inti-technology"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizQaKsfjRkBdjHxkCdKYY8yO28yAYuFZQltY9fIMO5gY4vfVI6n-sDdJxEoPctQAjjWHfcigitS2-Va2X4pPfEn-OYfIQiFcIBYuZY4rTcITm9BZySnvW-QysAF9K6SU-fkiEOchM0o8qbsTeyekNZ9MxzHMz3YlzrNNwOdPjmhMLyLcSMWgDL4v7SfgaF/s800/PT.%20Fertilizer%20Inti%20Technology.jpg"
 date: "2025-05-10"
 kategori: "Kantor"
-pengantar: |-
-  Fleksibilitas tata ruang terus menjadi kebutuhan utama dalam pengelolaan ruang kerja modern. Untuk menjawab tantangan tersebut, PT. Fertilizer Inti Technology mengambil langkah strategis dengan mengimplementasikan sistem partisi geser berkualitas tinggi. Melalui kolaborasi bersama tim teknis Pireki, proyek pemasangan partisi Sorepa Pro 2 roda berhasil dilaksanakan di kantor pusat mereka yang berlokasi di Jalan Raya Manyar KM 11 Manyarejo, Manyarsidorukun, Manyar Sido Rukun, Kec. Manyar, Kabupaten Gresik, Jawa Timur 61151. Serah terima kunci dari pihak Pireki kepada perwakilan PT. Fertilizer Inti Technology dilakukan secara resmi pada tanggal 7 Mei 2025.
+pengantar: "Partisi Sorepa Pro 2 roda di PT Fertilizer Inti Technology Jawa Timur: alasan pemilihan tipe, proses instalasi, koordinasi lapangan, dan serah terima."
 kesimpulan: |-
   Implementasi partisi Sorepa Pro 2 roda di PT. Fertilizer Inti Technology bukan hanya meningkatkan fungsi ruangan secara dinamis, tetapi juga menciptakan nilai tambah dari sisi kenyamanan dan profesionalisme. Dengan desain yang adaptif dan sistem mekanis yang andal, partisi geser dari Pireki terbukti mampu menjawab tantangan ruang kerja masa kini.
 

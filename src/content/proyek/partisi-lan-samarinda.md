@@ -1,12 +1,11 @@
 ---
 title: "LAN Samarinda"
-judul_seo: "Pemasangan Partisi Sorepa Stucking di LAN Samarinda, Kunci Ruang Pelatihan Fleksibel"
+judul_seo: "Partisi Sorepa di LAN Samarinda untuk Ruang Pelatihan"
 slug: "partisi-lan-samarinda"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiERnLQzWnc_eQ2DU5gBtkdKAHo_5q5asfSUJk3d2Dsvg0boOw1WDqpF5LsfvW95C75SAceG2Mn6Wgroh3tz9qQAKOd_gftCrg5qfDUK8z-QxC4WN9vCbsdT91AT4dVNT90wdWjpNHrkqmL3nysgE8T00tkkQKyoLxm0NH4vnh92SAkqe696QpoydfAo0L_/s800/2f582d1e-6ddf-44c0-898d-35c4a77cc6b2.jpg"
 date: "2025-11-12"
 kategori: "Kantor"
-pengantar: |-
-  Implementasi Partisi Sorepa Stucking LAN Samarinda menjadi contoh nyata kebutuhan instansi pemerintah akan ruang yang fleksibel dan adaptif. Lembaga seperti Puslatbang KDOD di Kalimantan Timur memerlukan fasilitas yang mendukung beragam format pelatihan secara simultan. Mereka membutuhkan lingkungan yang dapat diubah sesuai kebutuhan administrasi dan kolaborasi instan. Dinding permanen kini dianggap membatasi potensi produktivitas maksimal. Solusi penataan ruang harus bersifat adaptif, memungkinkan transformasi cepat dari aula besar menjadi beberapa ruang diskusi yang privat.
+pengantar: "Partisi Sorepa Stucking di Puslatbang KDOD LAN Samarinda: fleksibilitas ruang pelatihan instansi pemerintah dan keunggulan akustiknya."
 kesimpulan: |-
   Proyek Partisi Sorepa Stucking LAN Samarinda telah membuktikan diri sebagai investasi yang strategis dan mendesak. Partisi Pireki memberikan keterjaminan bahwa ruang pelatihan akan menjadi berkelanjutan dan adaptif terhadap segala kebutuhan. Solusi teknis ini memungkinkan Puslatbang KDOD memaksimalkan setiap jengkal ruang pelatihan. Keberhasilan proyek ini adalah kunci penting dalam pengembangan sumber daya manusia di Kalimantan Timur, mendukung lingkungan belajar yang kondusif.
 

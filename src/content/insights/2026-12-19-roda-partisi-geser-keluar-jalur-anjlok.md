@@ -6,8 +6,7 @@ image_url: "/img/roda-partisi-geser-keluar-jalur-anjlok.webp"
 date: "2026-12-19"
 kategori: "Tips"
 draft: true
-pengantar: |-
-  Panel partisi geser kedap suara memiliki berat puluhan hingga di atas seratus kilogram per daun dan seluruh bobotnya bertumpu pada trolley roda di rel atas. Saat roda bergeser keluar dari jalurnya atau anjlok, panel mendadak miring tersangkut di dalam rel dan berbahaya bila dipaksa ditarik oleh petugas ruangan.
+pengantar: "Roda partisi geser keluar jalur atau anjlok: beban kerja roda pada rel gantung, empat penyebab, beda gejala, dan langkah aman saat panel terlanjur miring."
 kesimpulan: |-
   Roda partisi geser tidak akan keluar jalur bila penahan ujung rel terpasang kencang, mur pengunci ketinggian roda tidak kendur, dan petugas selalu membuka jack mekanik sepenuhnya sebelum menggeser panel. Jika panel sudah terasa tersangkut atau miring di rel, hentikan penarikan dan segera hubungi tim teknisi Pireki di WhatsApp 0823-7673-7701 untuk penyetelan ulang yang aman.
 ---

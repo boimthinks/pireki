@@ -1,12 +1,11 @@
 ---
 title: "RAPP Pangkalan Kerinci"
-judul_seo: "Partisi Geser Sorepa Solusi Efisiensi Tata Ruang di Industri Pulp &amp; Paper Riau."
+judul_seo: "Partisi Geser Sorepa di RAPP Pangkalan Kerinci Riau"
 slug: "rapp-pangkalan-kerinci"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiFzvSvEBB9dSaUuS-ebRlJ1odtWi-GabB5KRrtXVkZLcixRTxIHWPZDefGysNc8q_PI3KDwSPo4hhbvn-SsVB9ZRtax1-2aebtaWQmLBgDGhz9r2ewLcfXH5LNhDQp4hZQtWrBGNlZJnWQRZ0JKLBUt_WpgC-UpLGt2-DJYB4lX897ueEeipgR7FZiBDL/s800/Partisi%20Geser%20Sorepa%20Solusi%20Efisiensi%20Tata%20Ruang%20di%20Industri%20Pulp%20&%20Paper%20Riau.webp"
 date: "2025-10-25"
 kategori: "Kantor"
-pengantar: |-
-  Partisi Geser Industri merupakan solusi krusial bagi perusahaan besar yang beroperasi di sektor padat modal dan padat karya, seperti halnya PT Riau Andalan Pulp and Paper (PT RAPP). Di fasilitas manufaktur dan industri, kebutuhan akan ruang yang dapat beradaptasi sangat mendesak. Ruang pelatihan karyawan, area rapat berskala besar, atau ruang serbaguna yang harus berganti fungsi secara cepat tidak dapat dipenuhi oleh desain ruang konvensional yang kaku. Partisi SOREPA dari Pireki hadir untuk menjawab tantangan tersebut. Artikel ini akan mengupas tuntas studi kasus proyek pemasangan partisi fleksibel di PT RAPP, Pangkalan Kerinci, Riau. Kami akan menunjukkan bagaimana Partisi Geser Sorepa memberikan kinerja akustik superior dan fleksibilitas operasional, menjadikannya investasi strategis untuk meningkatkan efisiensi tata ruang di lingkungan industri yang dinamis.
+pengantar: "Partisi geser Sorepa di PT RAPP Pangkalan Kerinci: efisiensi ruang industri pulp and paper, spesifikasi teknis untuk industri berat, dan manfaatnya."
 kesimpulan: |-
   Partisi Geser Sorepa telah membuktikan dirinya sebagai solusi optimal dan Partisi Geser Industri yang teruji dalam proyek di PT Riau Andalan Pulp and Paper (PT RAPP), Pangkalan Kerinci. Keberhasilan ini tidak hanya diukur dari tampilan ruangan yang menjadi estetis dan modern, tetapi dari peningkatan drastis dalam efisiensi fungsional. Fleksibilitas operasional yang didukung oleh sistem rel gantung yang mulus dan performa isolasi akustik yang andal adalah aset berharga. Bagi fasilitas komersial, pendidikan, dan industri, kemudahan transformasi ruang dari aula besar menjadi ruang-ruang pelatihan privat merupakan investasi penting bagi masa depan yang adaptif dan produktif.
 

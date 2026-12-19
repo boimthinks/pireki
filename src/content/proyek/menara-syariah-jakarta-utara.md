@@ -5,8 +5,7 @@ slug: "menara-syariah-jakarta-utara"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgac5YeucBm53EzIcJjZxlo8R_XylfD03Q7gMF52KfkxKHc9YLPxwRSyJeNPOesfsryQdOW_3D5rVvj-V39z9CW3TkxIRZbxO8x6wBch4ZVHwTxU429Sv3kHSQ72ZQPQjEg9hFRdN6lfs-2CtOmort68CLuJI7SZIhq0c2qGQDC_RvGUbXvldO_1gsWyaf2/s600/syariah1-5.jpg"
 date: "2025-03-12"
 kategori: "Kantor"
-pengantar: |-
-  12 Maret 2025 Pireki telah menyelesaikan pemasangan partisi geser **Sorepa** di Menara Syariah, sebuah gedung bergengsi yang berlokasi di CBD, Jl. Pantai Indah Kapuk No. 2, Kamal Muara, Kec. Penjaringan, Jakarta Utara, Daerah Khusus Ibukota Jakarta 14470. Proyek ini, menandai langkah penting dalam menyediakan solusi ruang multifungsi yang fleksibel untuk kebutuhan modern di salah satu kawasan bisnis tersibuk di Jakarta.
+pengantar: "Partisi geser Sorepa di Menara Syariah, CBD Pantai Indah Kapuk, Jakarta Utara: selesai 12 Maret 2025 untuk ruang rapat, pertemuan, dan pelatihan."
 kesimpulan: |-
   Bagi pengelola Menara Syariah, investasi ini membuka peluang baru. Ruangan yang sebelumnya statis kini jadi dinamis, mendukung kebutuhan rapat harian, pertemuan besar, atau pelatihan karyawan hanya dengan satu geseran. Ini mencerminkan visi Pireki untuk menghadirkan solusi ruang yang adaptif di era modern. Untuk kontraktor atau bisnis yang ingin meniru kesuksesan ini, Pireki Asia siap membantu. Hubungi kami di 0823-7673-7701 atau kunjungi kantor perwakilan terdekat untuk konsultasi gratis. Pemasangan di Menara Syariah membuktikan: dengan Sorepa, ruang multifungsi bukan lagi mimpi—itu kenyataan yang bisa Anda wujudkan hari ini.
 ---

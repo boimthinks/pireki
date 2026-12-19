@@ -1,11 +1,11 @@
 ---
 title: "Sekat Ruangan Geser Kantor"
-judul_seo: "Sekat Ruangan Geser Kantor Solusi Ruang Rapat Fleksibel Kedap Suara"
+judul_seo: "Sekat Ruangan Geser Kantor Solusi Ruang Rapat Kedap Suara"
 slug: "sekat-ruangan-geser-kantor"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_x70SwrbrT2D0OF9JYNiPus3lGKvf2nCXHDseX4Y2fT8B8qsOyMdNMDllB9EcjtyhpitJDAVsYJqkyFHCK2gC_n0hdmiSPejY0ChlqRMUToB-riH__Snxk1Y5UJ99tLCxgkADbitEdslCiSR6ALet0eNTFOpeNAu0XkrVPHiEuhmObLmnDJZ-ndvBAOPA/s600/sekat-ruangan-geser-kantor_poco.webp"
 date: "2026-10-06"
 kategori: "Produk"
-pengantar: "Mengubah aula pertemuan menjadi ruang rapat privat dalam hitungan menit adalah kebutuhan utama gedung perkantoran modern. Sekat ruangan geser dengan sistem rel atas menawarkan fleksibilitas tata ruang tanpa mengorbankan privasi suara rapat penting. Artikel ini membahas detail teknis, material akustik, hingga simulasi biaya pemasangan partisi geser kantor."
+pengantar: "Sekat ruangan geser kantor dengan rel gantung atas tanpa rel lantai: jack mekanik penahan suara, anatomi panel rapat direksi, dan jaringan atas plafon."
 kesimpulan: "Sekat ruangan geser kantor dengan sistem gantung atas dan jack mekanik memberikan privasi percakapan maksimal sekaligus menjaga estetika lantai ruangan. Pemilihan tipe partisi dan peredam suara harus disesuaikan dengan kebutuhan fungsi ruang serta elevasi struktur gedung. Hubungi tim teknis CV Pireki Asia melalui WhatsApp di 0823-7673-7701 untuk konsultasi tata ruang dan survei lokasi gratis."
 ---
 

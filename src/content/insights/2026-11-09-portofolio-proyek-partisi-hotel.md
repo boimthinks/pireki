@@ -5,7 +5,7 @@ slug: "portofolio-proyek-partisi-geser-hotel"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb2CmpJQUo2DveOrCELIJenYiluGku19X9dfqxQxu52RFLaDjPU9qaPLSAD2ruXxou8DVatIAM0SR5IpjWo1PodzJaC6vYC-vwlGnuvMFftNpAe-4w7Gkr9QxlUqZunMy_x3LoMq7o1tLnONLmZAZR-ZvNXEmN4OaJiZEAjlPF8eg4biAdXmsBHJVwSG0j/s800/fugo_hotel_samarinda.png"
 date: "2026-11-09"
 kategori: "Hotel"
-pengantar: "Portofolio proyek pemasangan partisi geser hotel Pireki di 8 kota, dari meeting room Kota Surabaya sampai ballroom setinggi 7,6 meter di Samarinda, lengkap dengan gambar dan tautan detail proyeknya."
+pengantar: "Portofolio partisi geser hotel Pireki di 8 kota, dari meeting room Alana Surabaya sampai ballroom setinggi 7,6 meter di FUGO Hotel Samarinda."
 kesimpulan: "Delapan proyek partisi hotel di Sumatra, Jawa, Kalimantan, dan Papua menunjukkan bahwa kebutuhan sekat ruang serbaguna hotel jarang seragam. Tinggi ruangan, frekuensi acara, dan profil tamu menentukan tipe partisi yang layak dipasang. Tim Pireki siap memetakan kebutuhan ballroom atau meeting room hotel Anda lewat konsultasi teknis di WhatsApp 0823-7673-7701."
 ---
 

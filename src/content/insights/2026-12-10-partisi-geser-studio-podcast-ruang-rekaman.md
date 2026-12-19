@@ -1,13 +1,12 @@
 ---
 title: "Partisi Geser untuk Studio Podcast"
-judul_seo: "Partisi Geser Kedap Suara untuk Studio Podcast dan Ruang Rekaman"
+judul_seo: "Partisi Geser Kedap Suara untuk Studio Podcast dan Rekaman"
 slug: "partisi-geser-studio-podcast-ruang-rekaman"
 image_url: "/img/partisi-geser-studio-podcast-ruang-rekaman_poco.webp"
 date: "2026-12-11"
 kategori: "Tips"
 draft: false
-pengantar: |-
-  Studio podcast sering dibangun di ruangan yang tidak dirancang untuk itu. Ada yang memakai bekas ruang rapat, ada yang menyekat sudut kantor, dan ada yang berbagi gedung dengan percetakan. Partisi geser masuk sebagai solusi karena ruangan bisa diubah fungsi tanpa renovasi, tetapi mikrofon menangkap kebocoran suara jauh lebih teliti daripada telinga.
+pengantar: "Partisi geser untuk studio podcast dan ruang rekaman: kebocoran kecil yang paling terdengar, pemilihan panel, gema dalam ruangan, serta lantai dan jalur rel."
 kesimpulan: |-
   Partisi geser bisa menjadi dinding studio podcast yang layak, asalkan kebocoran kecil ditutup lebih dulu, gema di dalam ruangan ditangani, dan peralatan berat tidak dibebankan ke panel. Yang paling menentukan bukan ketebalan panel semata, tetapi kerapatan sambungan dan penutupan jalur plafon. Butuh bantuan memilih tipe partisi yang tepat untuk proyek Anda? Tim Pireki siap membantu melalui WhatsApp 0823-7673-7701.
 ---

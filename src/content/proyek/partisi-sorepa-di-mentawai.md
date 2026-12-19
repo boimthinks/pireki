@@ -5,8 +5,7 @@ slug: "partisi-sorepa-di-mentawai"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2a1468VsTONoLkBSqnnH590YKl1BrZPrL46rIZVdyG3QtCDsSiLbKMVKchsN9UkIgBG9TGt3y6N81tsQNaUNJVZbz2Q4tQlf1lZVQjoClvZxBUU3-sIG3f013I9PlQHSOr5hwOxuofJQ1nIEdPn1iTuJWV49x6jQMcBaYsH_tUdEEF8vk9gciGsLEzl2b/s800/MTsN%201%20Kepulauan%20Mentawai.png"
 date: "2026-01-10"
 kategori: "Kantor"
-pengantar: |-
-  merupakan solusi mutakhir bagi institusi pendidikan yang membutuhkan fleksibilitas ruang tanpa mengorbankan ketenangan, sebagaimana yang diimplementasikan pada proyek MTsN 1 Kepulauan Mentawai. Tantangan utama sekolah di wilayah kepulauan sering kali terletak pada terbatasnya luas bangunan fungsional untuk menampung berbagai aktivitas akademis yang simultan. Melalui pemasangan sistem penyekat ruangan ini, sekolah kini memiliki kendali penuh untuk mentransformasi satu ruangan besar menjadi beberapa unit kelas mandiri dalam waktu singkat. Implementasi teknologi ini memastikan bahwa proses belajar mengajar tetap fokus, bebas dari gangguan suara bising eksternal, sekaligus memberikan nilai tambah estetika yang modern pada interior gedung sekolah
+pengantar: "Partisi Sorepa di MTsN 1 Kepulauan Mentawai: spesifikasi teknis, keunggulan untuk lingkungan sekolah, serta tantangan distribusi dan pemasangan."
 kesimpulan: |-
   Pemasangan Partisi Sorepa di MTsN 1 Kepulauan Mentawai menjadi bukti nyata bahwa keterbatasan ruang bukan lagi penghalang untuk menciptakan lingkungan belajar yang berkualitas dan profesional. Dengan sistem isolasi akustik yang mumpuni, sekolah kini mampu mengelola berbagai aktivitas akademis secara simultan tanpa risiko gangguan suara yang saling bersahutan antar kelas. Investasi pada produk penyekat ruangan yang fleksibel ini tidak hanya meningkatkan efektivitas kegiatan belajar mengajar, tetapi juga memberikan efisiensi jangka panjang terhadap penggunaan lahan bangunan sekolah yang terbatas di wilayah kepulauan.
 

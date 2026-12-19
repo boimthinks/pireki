@@ -5,8 +5,7 @@ slug: "suara-bass-tembus-partisi-geser-kedap-suara"
 image_url: "/img/suara-bass-tembus-partisi-geser-kedap-suara_poco.webp"
 date: "2026-11-14"
 kategori: "Edukasi"
-pengantar: |-
-  Panel partisi bisa menahan suara rapat hampir seluruhnya, tetapi hentakan bass dari sound system tetap lolos ke ruang sebelah. Penyebabnya bukan merek panel, melainkan frekuensi rendah dan jalur rambat yang jarang diperiksa.
+pengantar: "Kenapa suara bass tetap tembus partisi berperedam 60 desibel: hukum massa, empat jalur rambat frekuensi rendah, dan pelajaran dari bentang tinggi."
 kesimpulan: |-
   Bass yang tembus ke ruang sebelah hampir tidak pernah disebabkan satu titik saja. Massa panel, kerapatan karet, penutupan plenum, dan posisi subwoofer bekerja bersama menentukan hasil akhirnya. Jika ruangan Anda dipakai untuk acara bermusik, kirimkan ukuran ruang, tinggi plafon, dan foto titik gantung ke WhatsApp 0823-7673-7701 agar tim Pireki bisa memeriksa jalur rambat sebelum spesifikasi panel ditetapkan.
 ---

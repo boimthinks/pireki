@@ -5,11 +5,7 @@ slug: "yello-hotel-jambi"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMnWvMB8JoRHEkhSDthHtTf9yYBAxv0vbmpcBmyzOuY_vfMLkJhltkY0kYedUcE6fZoieq8nisod1LRsP2QqNj3BH0GAfIncQpLXcKzlNYNnVkKTxVS-mLhA690doMZrNtqR3Kay06FHAJNlUInDiwVj9eK9SRAMejrCOImcoPCQyazpXXmGFoES5eKcJf/s800/YELLO-Hotel-Jambi.jpg"
 date: "2025-08-02"
 kategori: "Hotel"
-pengantar: |-
-  YELLO Hotel Jambi, yang berlokasi strategis di Komplek Transmart, Jl. Jend. Sudirman, Tambak Sari, Kec. Jambi Sel., Kota Jambi, Jambi 36148, dikenal sebagai hotel yang mengusung konsep urban, kreatif, dan teknologi. Sebagai hotel yang menjadi destinasi utama bagi pebisnis dan digital nomad, YELLO Hotel Jambi secara terus-menerus berupaya meningkatkan fasilitasnya untuk memberikan pengalaman terbaik bagi para tamu. Salah satu peningkatan signifikan yang baru saja dilakukan adalah pemasangan Partisi Sorepa Pro dari Pireki di ruang multifungsi mereka. Proyek ini tidak hanya menambah estetika modern pada interior hotel, tetapi juga secara drastis meningkatkan fleksibilitas dan fungsionalitas ruang untuk berbagai acara.
-
-
-  YELLO Hotel Jambi memahami bahwa di era modern, ruang harus bisa beradaptasi. Sebuah ruang pertemuan tidak hanya digunakan untuk satu jenis acara, melainkan harus mampu mengakomodasi rapat kecil, lokakarya (workshop), hingga acara besar. Keterbatasan ruang statis dapat menghambat potensi hotel untuk menarik beragam event. Untuk mengatasi hal ini, manajemen YELLO Hotel Jambi mempercayakan proyek partisi ini kepada Pireki, produsen partisi terkemuka yang telah memiliki rekam jejak panjang dalam menyediakan solusi ruang adaptif.
+pengantar: "Partisi Sorepa Pro di YELLO Hotel Jambi: dua area pemasangan, manfaat fungsional dan estetika, penyerahan kunci, dan dampak jangka panjang."
 kesimpulan: |-
   Proyek ini menjadi contoh nyata bagaimana teknologi dan desain yang cerdas dapat berkolaborasi untuk menciptakan solusi yang tidak hanya praktis tetapi juga meningkatkan nilai keseluruhan sebuah properti. Dengan partisi geser Sorepa Pro, YELLO Hotel Jambi kini memiliki ruang yang benar-benar bisa beradaptasi, siap menyambut masa depan yang penuh dengan kolaborasi dan kreativitas.
 ---

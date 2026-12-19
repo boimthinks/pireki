@@ -1,12 +1,11 @@
 ---
 title: "UINSU Medan"
-judul_seo: "Pemasangan Partisi Sorepa Pireki di UINSU Medan untuk Ruang Akustik"
+judul_seo: "Partisi Sorepa Pireki di UINSU Medan untuk Ruang Akustik"
 slug: "partisi-sorepa-pireki-uinsu-medan"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGURyYWU5X7FZHHnafiPqiaS-8LKT1kvdSrlfWFvkL6ptqZt2LwYtT5lZYh4QDvuqrxY4Ta68R2KOSukFDgjCpR2gSlnB3wfbN3TrVR01ZiMCnWDQEUdjJAJ6ncEMUv7oTkQh_q2QmGanr2rsjMWcxc96KG8EPZar6J-CtDjSLwtMZgtteQtRCTJ-a0cTn/s800/Pemasangan%20Partisi%20Sorepa%20Pireki%20di%20UINSU%20Medan%20untuk%20Ruang%20Akustik.webp"
 date: "2026-01-30"
 kategori: "Universitas"
-pengantar: |-
-  Partisi Sorepa Pireki menjadi pilihan utama dalam proyek pengembangan ruang di Universitas Islam Negeri Sumatera Utara (UINSU) Medan karena spesifikasinya yang mumpuni. Implementasi penyekat ruangan Medan pada institusi pendidikan tinggi seperti UINSU memerlukan ketelitian ekstra, mengingat intensitas penggunaan ruangan yang sangat dinamis untuk seminar, rapat senat, hingga perkuliahan paralel. Penggunaan tipe Sorepa yang dikenal sebagai varian "Sorepa Merah" memberikan jaminan isolasi akustik tingkat tinggi, sehingga fungsi aula besar dapat dipecah menjadi beberapa ruang kecil tanpa adanya gangguan kebocoran suara yang mengganggu konsentrasi mahasiswa.
+pengantar: "Partisi Sorepa Pireki di UINSU Medan: pendekatan strategis, keunggulan akustik skala universitas, proses instalasi, dan manfaat ruang multifungsi."
 kesimpulan: |-
   Keberhasilan proyek pemasangan Partisi Sorepa Pireki di UINSU Medan membuktikan bahwa kebutuhan akan ruang multifungsi tidak harus mengorbankan privasi suara. Dengan teknologi isolasi akustik yang mutakhir, universitas kini memiliki fasilitas yang adaptif untuk berbagai skala kegiatan akademik tanpa terkendala masalah kebisingan antarruang. Penggunaan material kelas industri seperti rockwool density tinggi dan struktur frame aluminium mm yang presisi menjadikan investasi ini sebagai solusi jangka panjang bagi manajemen aset kampus. Partisi ini bukan sekadar dinding pembatas, melainkan elemen strategis dalam menciptakan ekosistem belajar yang kondusif dan efisien di Sumatera Utara.
 

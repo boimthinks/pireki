@@ -1,12 +1,11 @@
 ---
 title: "Fakultas Pertanian UPN Veteran Jatim"
-judul_seo: "Pemasangan Partisi Geser di Fakultas Pertanian UPN Veteran Jatim"
+judul_seo: "Pemasangan Partisi Geser di Fakultas Pertanian UPN Jatim"
 slug: "fakultas-pertanian-upn-veteran-jatim"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZCmJ_ce1iMbxtfcBVYXr79q-m3CKcPI62sSYp9GWqH-OJjWiU1mMl6AYmt6IKZYpNOQefIX-7J6kg0iZ8PB8dhLUBPIrefnnPqYEMwmwMsTO5Vvl9wfVw8NFBGcnqxOSVuNA4z_Fe1HC3x1PPLCMhfcy_sM9BsIq7w4RY6UGB6gzHAPIcLYqIoUHhyphenhyphenG4/s600/pemasangan-partisi-di-upn-veteran-surabaya.webp"
 date: "2026-08-19"
 kategori: "Universitas"
-pengantar: |-
-  Fakultas Pertanian Universitas Pembangunan Nasional (UPN) Veteran Jawa Timur, yang beralamat di Jl. Rungkut Madya No.1, Gunung Anyar, Surabaya, menjadi lokasi pemasangan partisi geser Pireki terbaru di sektor pendidikan tinggi. Ruang kuliah di fakultas ini dituntut fleksibel, bisa berganti fungsi antara seminar besar dan kelas diskusi dalam waktu singkat. Pireki memasang sistem partisi dengan rel atas agar lantai ruangan tetap bersih tanpa hambatan.
+pengantar: "Partisi geser rel atas Pireki di Fakultas Pertanian UPN Veteran Jatim Surabaya: ruang kuliah fleksibel untuk seminar dan diskusi tanpa hambatan lantai."
 kesimpulan: |-
   Pemasangan partisi geser di Fakultas Pertanian UPN Veteran Jawa Timur menegaskan peran Pireki dalam mendukung fleksibilitas ruang pendidikan tinggi di Surabaya. Sistem rel atas yang presisi membuat partisi ringan dioperasikan dan awet dipakai bertahun-tahun. Institusi pendidikan lain yang membutuhkan solusi serupa bisa berkonsultasi dengan tim Pireki untuk mendapatkan penawaran terbaik.
 ---

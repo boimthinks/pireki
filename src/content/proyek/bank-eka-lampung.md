@@ -1,12 +1,11 @@
 ---
 title: "Partisi Geser Bank Eka Lampung"
-judul_seo: "Partisi Geser di Bank Eka Lampung, Pilihan Profesional untuk Optimalisasi Ruang Kerja"
+judul_seo: "Partisi Geser di Bank Eka Lampung: Optimalisasi Ruang Kerja"
 slug: "bank-eka-lampung"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg-CESZCfLottbJUO-U-OW_P65xdnN-mjkBUA2kM2eiR_m1foORatgsamQxFYMM2j2HAHpeLNOB4WjvauY8otfa21HNoEiSkEcPM1vNjH7DaSm3D6R6eEg-rtx1PjmC7sQSqqYk3JBZVjNIkdLWkG4sfx9qEsF-lH-XCcWTAoBrCwL4UCy50lW_fzlqjCV/s800/bank_eka_lampung_09_2025.jpg"
 date: "2025-09-08"
 kategori: "Bank"
-pengantar: |-
-  Memperkenalkan kembali kasus sukses kami di Bank EKA Lampung, sebuah kisah yang mencerminkan kepercayaan dan kesinambungan. Pada tahun 2017, kami mendapat kepercayaan untuk mengimplementasikan solusi partisi geser untuk kali pertama. Sekarang, tujuh tahun kemudian, kolaborasi tersebut terulang, sebuah indikasi nyata akan kualitas produk dan layanan kami. Faktanya, instalasi ulang ini bukanlah sekadar proyek, melainkan sebuah konfirmasi bahwa produk kami, khususnya tipe Sorepa, telah menjadi pilihan andal yang tak tergantikan. Kami tidak hanya menyediakan produk, tetapi juga mengusung filosofi ruang yang adaptif dan dinamis, sebuah esensi yang sangat krusial dalam lingkungan kerja yang modern.
+pengantar: "Partisi geser Sorepa Pro di Bank EKA Lampung: kasus sukses sejak 2017, spesifikasi produk, proses pemasangan, dan manfaat fleksibilitas ruang."
 kesimpulan: |-
   kembalinya Bank EKA Lampung sebagai klien setia Pireki setelah tujuh tahun adalah sebuah validasi nyata. Proyek instalasi partisi geser Sorepa ini membuktikan bahwa produk kami bukan sekadar furnitur, melainkan investasi strategis yang memberikan fleksibilitas, privasi, dan profesionalisme. Kami menawarkan solusi yang dapat beradaptasi dengan kebutuhan dinamis bisnis modern, baik itu untuk mengoptimalkan ruang kerja, menjamin kerahasiaan dalam rapat, maupun meningkatkan estetika interior. Dengan kombinasi material berkualitas tinggi dan pengerjaan yang presisi, Pireki berkomitmen untuk terus menyediakan partisi ruangan yang tidak hanya memenuhi harapan, tetapi melampauinya. Jika Anda juga mencari solusi serupa, kami siap membantu mengkreasikan ruang yang lebih cerdas dan fungsional. Silahkan hubungi kami di 0823-7673-7701 untuk konsultasi lebih lanjut.
 ---

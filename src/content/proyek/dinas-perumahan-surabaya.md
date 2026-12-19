@@ -1,12 +1,11 @@
 ---
 title: "Dinas Perumahan Surabaya"
-judul_seo: "Memaksimalkan Ruang Dinas Surabaya dengan Partisi Geser Pireki"
+judul_seo: "Memaksimalkan Ruang Dinas Perumahan Surabaya: Partisi Geser"
 slug: "dinas-perumahan-surabaya"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNYpfUtNw9ESetmr51MWB5kmlnWIum_CY-g0neXN_OgtGn5_lqfttdN8y0OmRhH6ssw5oS3TYTi-3l0dndLKU4aZwC11R_1QGbCdsRhsXfuVG6Sm8dnZel5chAlfeK1fKRVmoy7pqIFtbwzHNCcf8CR30MHpxzKFGCoR39A0Wpsj_y3cAuI16IFnrC9Xmy/s800/Dinas%20Perumahan%20Karya%20Cipta.webp"
 date: "2025-12-07"
 kategori: "Kantor"
-pengantar: |-
-  Setiap kantor instansi publik, terutama seperti Dinas Perumahan Permukiman Cipta Karya dan Tata Ruang Surabaya, memerlukan efisiensi ruang maksimal. Partisi Geser Instansi menawarkan solusi transformatif, mengubah satu ruangan besar menjadi beberapa ruang fungsional (misalnya, ruang rapat, ruang pelatihan, atau area tunggu) dalam hitungan menit, sekaligus menjamin privasi dan peredaman suara yang esensial bagi fokus kerja.
+pengantar: "Partisi Sorepa Premium di Dinas Perumahan Cipta Karya Surabaya: tantangan efisiensi ruang instansi publik dan standar partisi kedap suara."
 kesimpulan: |-
   Partisi geser Pireki adalah investasi strategis bagi instansi yang ingin meningkatkan efisiensi tata ruang publik tanpa merusak struktur bangunan. Solusi ini menjawab kebutuhan akan ruang kerja yang adaptif, aman, dan sepenuhnya kedap suara. Penggunaan Rockwool densitas tinggi dan sistem silent rail yang superior menjamin privasi untuk pertemuan konfidensial. Ini adalah langkah proaktif untuk mengoptimalkan aset gedung pemerintah.
 

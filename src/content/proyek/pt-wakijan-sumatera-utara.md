@@ -1,12 +1,11 @@
 ---
 title: "PT. Wakijan Sumatera Utara"
-judul_seo: "Pemasangan Sorepa Stacking di PT. Wakijan Sumatera Utara Medan"
+judul_seo: "Pemasangan Sorepa Stacking di PT Wakijan Sumut Medan"
 slug: "pt-wakijan-sumatera-utara"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQe-YpLitKo78eY6f8YjG-A9xwxVzR2wq4rEj3DzRl8ynppNGajDbOdJFwi8OQSLfXAsCuALtNXmtaWf4IO5NykOBAdhytZsg6G9TlONCnjm6lVSxGY0yjbrm5nn1Q2AcTZ5fh2PvaefdaExDbd71bisLZzov9d8q0evxpm4MwgENSET8Hlg-zUuw1UYhF/s600/1740048214043.jpg"
 date: "2025-02-20"
 kategori: "Kantor"
-pengantar: |-
-  Pada tanggal 19 Februari 2025, PT. Wakijan yang berlokasi di Medan, Sumatera Utara, telah sukses melaksanakan pemasangan partisi Pireki tipe Sorepa Stacking. Proyek ini bertujuan untuk menciptakan ruangan multifungsi yang dapat digunakan untuk berbagai keperluan, salah satunya sebagai ruang pertemuan.
+pengantar: "Partisi Sorepa Stacking di PT Wakijan Medan, Sumatera Utara: pemasangan 19 Februari 2025 untuk ruang multifungsi, tujuan proyek, dan prosesnya."
 kesimpulan: |-
   Pemasangan partisi Pireki tipe Sorepa Stacking di PT. Wakijan, Medan, telah berhasil menciptakan ruangan multifungsi yang memenuhi berbagai kebutuhan perusahaan. Solusi ini membuktikan bahwa dengan pemilihan partisi yang tepat, fleksibilitas dan efisiensi ruang dapat dicapai tanpa mengorbankan estetika dan kenyamanan.
 ---

@@ -5,7 +5,7 @@ slug: "penyekat-ruangan-lipat"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgD92-hp38fIywW-0rb_XHd9Skg_pVktdZHsbowafJnLBh3BrGe2oIDmJLEzYvD9pdh6wj_fwzb1_F8teKWMsyr0yqCg_-8TsGTuz5Nqv2Mz1RXagLZ7iwflbOm3R7LzQkcbSngO8O4FczAxPpdyRCabXIjn_-nZzQzZfW_lTnI4awfokgeyXEeLvTdPlaj/s600/penyekat-ruangan-lipat_poco.webp"
 date: "2026-10-07"
 kategori: "Produk"
-pengantar: "Memecah satu ruangan besar menjadi beberapa ruang fungsional sering jadi kebutuhan gedung sekolah, kantor, dan ruko yang punya bukaan menengah. Penyekat ruangan lipat dengan sistem engsel kupu-kupu menawarkan jalan keluar ekonomis dan ringan dibanding partisi geser. Artikel ini membongkar anatomi Samowa Lipat dan Nice Partition, harga per meter persegi, hingga cara mengukur bukaan sebelum fabrikasi."
+pengantar: "Bedah anatomi penyekat ruangan lipat Pireki: Samowa Lipat vs Nice Partition vs PVC folding door, simulasi RAB bukaan 6 x 3 meter, dan mitigasi lapangan."
 kesimpulan: "Penyekat ruangan lipat Samowa Lipat dan Nice Partition adalah solusi ringan dan ekonomis untuk ruang fleksibel, dengan catatan akustik yang lebih rendah dari lini geser premium. Pemilihan tipe harus disesuaikan dengan kebutuhan redam, finishing, dan akses lokasi pemasangan. Tim CV Pireki Asia siap membantu survei dan memberi penawaran presisi melalui WhatsApp di 0823-7673-7701 atau di pireki.id."
 ---
 

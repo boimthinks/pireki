@@ -6,8 +6,7 @@ image_url: "/img/kesalahan-sipil-lantai-miring-partisi-geser.webp"
 date: "2026-12-18"
 kategori: "Edukasi"
 draft: true
-pengantar: |-
-  Banyak kendala partisi geser bukan berasal dari panel di pabrik, melainkan dari selisih elevasi lantai atau drop ceiling di lapangan. Ketika perbedaan ketinggian lantai dari ujung kiri ke ujung kanan bukaan melebihi batas gerak jack mekanik, sebagian panel menyeret karpet di sisi tinggi dan menyisakan celah bocor suara di sisi rendah.
+pengantar: "Kesalahan sipil lantai miring pada partisi geser: batas gerak jack mekanik, sumber kemiringan di proyek, dan langkah pengukuran sebelum produksi panel."
 kesimpulan: |-
   Toleransi kemiringan lantai dan plafon harus diperiksa memakai waterpass laser sebelum panel diproduksi di pabrik, bukan setelah rel terpasang di lokasi. Perataan screed atau penyesuaian elevasi rangka gantung di tahap sipil jauh lebih murah daripada merevisi seluruh modul panel yang sudah jadi. Konsultasikan kondisi opening ruangan Anda kepada tim Pireki di WhatsApp 0823-7673-7701 sebelum produksi dimulai.
 ---

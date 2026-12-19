@@ -1,12 +1,11 @@
 ---
 title: "Royal Islamic School Palembang"
-judul_seo: "Pemasangan Partisi Ruangan Pireki di Royal Islamic School Palembang"
+judul_seo: "Pemasangan Partisi Pireki di Royal Islamic School Palembang"
 slug: "royal-islamic-school-palembang"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2HgSCN9DWjorvU-Qg1NbdmsIxVpH8MONO_oHGxZE5JvhcOEeJ3cIQSZQSlWWzniGOB-gkGK8mpWDu-Ha7AoTidmf4LKdI3pbDGpMnokIcj04MRB726z_Coyf605h7SMXBG60ZrI87NTeODcKPYTmQ69xOY0c9MMGTQpFzhB0VTxcMA8kqhMC8rTeilXzE/s800/royal_islamic_school_palembang.jpg"
 date: "2020-07-08"
 kategori: "Sekolah"
-pengantar: |-
-  Partisi ruangan telah menjadi solusi strategis dalam pengelolaan ruang yang efisien dan fungsional, terutama di institusi pendidikan modern. Salah satu contoh nyata hadir dari Royal Islamic School Palembang, sebuah sekolah elit di jantung Kota Palembang, yang melayani jenjang Taman Kanak-kanak hingga Sekolah Dasar. Pada 8 Juli 2020, CV. Pireki Asia menyelesaikan pemasangan 5 unit partisi tipe Sorepa untuk memaksimalkan fungsi ruang belajar di sekolah tersebut.
+pengantar: "Partisi Sorepa Pireki di Royal Islamic School Palembang: ruang panjang yang berubah menjadi enam kelas multifungsi, solusi ruang pendidikan."
 kesimpulan: |-
   Royal Islamic School Palembang telah mengambil langkah maju dalam manajemen ruang kelas yang cerdas dan efisien. Kini, mereka memiliki enam ruang fungsional yang dapat disesuaikan dengan kebutuhan belajar yang terus berkembang.
 

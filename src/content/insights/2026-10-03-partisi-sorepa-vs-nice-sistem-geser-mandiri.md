@@ -1,11 +1,11 @@
 ---
 title: "Partisi Sorepa vs Nice, Mana yang Menang?"
-judul_seo: "Partisi Sorepa vs Nice: Mengapa Sistem Geser Mandiri Menang Kendali Suara"
+judul_seo: "Partisi Sorepa vs Nice: Mengapa Geser Mandiri Menang Suara"
 slug: "partisi-sorepa-vs-nice-sistem-geser-mandiri"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWYlJa648_JrPhTqlnwl5qvL2-PzkgGKMXBJCjhENvzKOJUzIb680z812-StFTee8Q1ejFlJr-tY-OYO13tZfPFoNMAHsavlx1LlhWB4rQF29nNN9Lk9NZVjEXnQsRgXFPg0pDcqDGXe8_woGzqEn78oAyT3w7H-xLr2phvYtAZyYNd3MqQDSyXZ5BJ6nw/s600/Partisi-Sorepa-vs-Nice.webp"
 date: "2026-10-03"
 kategori: "Edukasi"
-pengantar: "Memilih partisi untuk gedung pertemuan bukan soal membeli pembatas ruangan, melainkan soal menghentikan suara agar tidak bocor ke ruang sebelah. Perbedaan paling mendasar ada pada mekanisme: sistem geser mandiri Sorepa melawan sistem lipat berengsel Nice. Artikel ini membedah mengapa cara kerja mekanis menentukan seberapa kedap suara ruangan Anda."
+pengantar: "Sorepa vs Nice: beda sistem geser mandiri dan lipat berengsel, titik lemah partisi lipat, rekayasa Sorepa, dan anatomi lapisan panel kedap suara."
 kesimpulan: "Sorepa menang dalam pengendalian suara karena sistem geser mandiri menghilangkan engsel dan menekan karet perimeter secara mekanis ke lantai serta plafon. Nice tetap berguna sebagai pembatas visual murah, bukan penyekat akustik. Konsultasikan dimensi dan struktur dak gedung Anda ke tim Pireki untuk mendapatkan rekomendasi tipe yang tepat."
 ---
 

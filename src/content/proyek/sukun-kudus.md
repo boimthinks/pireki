@@ -5,8 +5,7 @@ slug: "sukun-kudus"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT4MYT1RjClIXO2e5vq_VHPYbg5x_eX_EMpHDW0qlIJ3zhNjc8reoZQhbu1t_YJbfjZgc6I9rqRsZbd2RPpyAwHpiCudnLx6JKxPUdSXZjqQf54lhSuguXpNyNCfgUD_K0n7c4OdgKXNajZbuarhbXn_DdlT1coym72a-_rgS6VFdIMz2KB0XFiqPr_IWB/s800/WhatsApp%20Image%202025-06-01%20at%204.13.31%20PM%20%281%29.jpeg"
 date: "2025-06-01"
 kategori: "Kantor"
-pengantar: |-
-  Perusahaan Rokok Sukun yang berlokasi di Jl. Raya PR Sukun 1, Gondosari, Gebog, Kudus 59354, kembali menunjukkan komitmennya dalam menciptakan ruang kerja yang fungsional dan modern melalui pemasangan sistem partisi geser Sorepa di salah satu area operasionalnya. Sebagai salah satu produsen rokok ternama di Indonesia, Sukun dikenal tidak hanya karena produk berkualitasnya, tetapi juga karena pengelolaan fasilitas yang efisien dan adaptif terhadap kebutuhan dinamis industri manufaktur.
+pengantar: "Partisi Sorepa Thorpas rel aluminium 1 roda di Perusahaan Rokok Sukun Kudus: tata ruang industri, keuntungan bagi perusahaan, dan kolaborasi tim Pireki."
 kesimpulan: |-
   Pemasangan partisi geser Sorepa thorpas di Perusahaan Rokok Sukun Kudus merupakan contoh nyata bagaimana tata ruang fleksibel dapat meningkatkan efektivitas dan kenyamanan kerja dalam industri manufaktur. Bagi perusahaan lain yang ingin menciptakan ruang adaptif tanpa harus melakukan renovasi besar, solusi partisi dari Pireki layak dipertimbangkan.
 

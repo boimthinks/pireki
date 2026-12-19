@@ -1,12 +1,11 @@
 ---
 title: "ITS PKU Surakarta"
-judul_seo: "Peningkatan Fleksibilitas Ruang di Biro Mahasiswa &amp; Alumni PKU Muhammadiyah Surakarta dengan Partisi Sorepa"
+judul_seo: "Partisi Sorepa Pireki di PKU Muhammadiyah Surakarta"
 slug: "its-pku-surakarta"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvBWdUCZ7-JX49PKO9SMUF4wTPNTiBok6cZJY8NsYduBjsO3DviZzkoFZoSi-YuPOY7sK8sfBO8hIpGhZrnWs1h6gfbWYNS2H-qnyxramOXyh3mINjB6eCKUqtzyvGloTVMukbhDl4zD3D0XJ9SfJG6OVDZcQjzjVe4V9OWUYpbWDsPhEH2nT2KYlTjMEH/s800/its-solo.jpg"
 date: "2025-07-25"
 kategori: "Universitas"
-pengantar: |-
-  Institut Teknologi Sains dan Kesehatan PKU Muhammadiyah Surakarta, yang berlokasi strategis di Jl. Tulang Bawang Tengah No.26, Kadipiro, Banjarsari, Surakarta, Jawa Tengah, 57136, terus berkomitmen untuk memberikan fasilitas terbaik bagi mahasiswanya. Sebagai pusat kegiatan non-akademik dan penghubung vital antara mahasiswa dan alumni, Biro Mahasiswa & Alumni memiliki peran krusial. Ruangan di biro ini harus mampu mengakomodasi beragam aktivitas, mulai dari konsultasi individu, rapat kecil, bimbingan kelompok, hingga acara-acara alumni yang bersifat informal. Kebutuhan akan ruang yang fleksibel dan efisien menjadi sangat mendesak.
+pengantar: "Partisi Sorepa di Institut Teknologi Sains dan Kesehatan PKU Muhammadiyah Surakarta: peran Biro Mahasiswa dan Alumni serta manfaatnya bagi kampus."
 kesimpulan: |-
   Proyek pemasangan Partisi Sorepa di Biro Mahasiswa & Alumni Institut Teknologi Sains dan Kesehatan PKU Muhammadiyah Surakarta adalah cerminan komitmen institusi terhadap inovasi dan penyediaan fasilitas terbaik. Dengan solusi partisi movable wall yang cerdas ini, biro tersebut kini lebih siap untuk melayani kebutuhan mahasiswa dan alumni, menciptakan lingkungan yang mendukung perkembangan menyeluruh dan kolaborasi tanpa batas.
 ---

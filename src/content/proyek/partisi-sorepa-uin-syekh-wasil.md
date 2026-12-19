@@ -1,12 +1,11 @@
 ---
 title: "UIN Syekh Wasil"
-judul_seo: "Transformasi Ruang UIN Syekh Wasil Kediri dengan Partisi Sorepa"
+judul_seo: "Transformasi Ruang UIN Syekh Wasil Kediri dengan Sorepa"
 slug: "partisi-sorepa-uin-syekh-wasil"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7IGxHQeYhHjNawSerNqOmdezeUqflU7JJeWYdK4pViz9MVBsCd0GOvf9rg-_ZdHc9nL-TvtXU2fAR4m3Y_mnKqHTlFq_FYz4-rbReD9q-LVwcW4yoEg7YddhkZbrN5dtsY11Yo5wFAhHJUzIOWnWt8Rrb-KciNQw-jjhIPMNogOadvCnimR3nIqULa9ym/s800/Universitas%20Islam%20Negeri%20Syekh%20Wasil%20atau%20UIN%20Syekh%20Wasil%20copy.webp"
 date: "2026-01-20"
 kategori: "Universitas"
-pengantar: |-
-  Partisi Sorepa Kediri menjadi kunci utama dalam menciptakan ruang pendidikan yang dinamis dan modern di lingkungan kampus Universitas Islam Negeri Syekh Wasil. Sebagai institusi yang terus berkembang di Jawa Timur, UIN Syekh Wasil membutuhkan fleksibilitas tinggi untuk mengakomodasi berbagai kegiatan akademik mulai dari seminar besar hingga kelas paralel yang lebih kecil. Transformasi ini bukan sekadar tentang membagi ruangan, melainkan upaya menghadirkan isolasi akustik atau peredam suara yang berkualitas tinggi. Dengan sistem geser yang praktis, pihak kampus kini dapat melakukan konfigurasi ulang denah lantai dalam waktu singkat tanpa memerlukan proses konstruksi permanen yang rumit. Implementasi teknologi penyekat ruangan dari Pireki ini memastikan bahwa setiap sudut gedung di Jl. Sunan Ampel No.7 dapat dimanfaatkan secara optimal untuk menunjang produktivitas civitas akademika.
+pengantar: "Partisi Sorepa di UIN Syekh Wasil Kediri: solusi akustik tinggi untuk kampus, proses transformasi ruang, spesifikasi teknis, dan manfaat jangka panjang."
 kesimpulan: |-
   Keberhasilan instalasi Partisi Sorepa Kediri di UIN Syekh Wasil membuktikan bahwa fleksibilitas ruang dan kualitas akustik dapat berjalan beriringan untuk menciptakan lingkungan edukasi yang unggul. Dengan teknologi penyekat ruangan yang mampu meredam suara secara signifikan, universitas kini memiliki infrastruktur yang adaptif terhadap berbagai skenario kegiatan akademik maupun acara formal. Transformasi ini menegaskan posisi UIN Syekh Wasil sebagai kampus modern yang memprioritaskan kenyamanan dan efisiensi dalam pengelolaan fasilitas gedungnya.
 

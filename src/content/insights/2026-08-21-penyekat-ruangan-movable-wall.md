@@ -1,11 +1,11 @@
 ---
 title: "Penyekat Ruangan Movable Wall"
-judul_seo: "Penyekat Ruangan Movable Wall Panduan Lengkap Tipe dan Spesifikasi"
+judul_seo: "Penyekat Ruangan Movable Wall: Panduan Tipe dan Spesifikasi"
 slug: "penyekat-ruangan-movable-wall"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgp5QDm3Jhg3L8sB0PFnCdNMWQfFWEsXBIZGBVtldtvV7CSd8tScNi_k0lCVtEMm369p2qb4TGzXBSzkJQJzUMeYV3VSMoP9BHOgHqPU6Ugk4aZAtpY08EY5M4oNCTW5klUeitoqmzTKi9pGD7Sp8rg3Mln7MsrxHsx9Wewgq0Ls7s338YiCGDOHfK2ThNl/s600/penyekat-ruangan-movable-wall.webp"
 date: "2026-08-21"
 kategori: "Produk"
-pengantar: "Penyekat ruangan movable wall menjadi solusi arsitektural modern untuk membagi bentang aula, kantor, dan ruang kelas secara fleksibel tanpa merusak struktur lantai."
+pengantar: "Penyekat ruangan movable wall: mekanisme geser persection vs lipat folding, klasifikasi tipe Pireki, penerapan di berbagai sektor, dan perawatan rutin."
 kesimpulan: "Penggunaan movable wall memberikan efisiensi ruang tanpa mengorbankan privasi akustik dan estetika interior. Hubungi tim teknis Pireki melalui WhatsApp di 0823-7673-7701 untuk survei lokasi dan konsultasi spesifikasi movable wall terbaik untuk gedung Anda."
 ---
 

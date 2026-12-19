@@ -5,11 +5,7 @@ slug: "gema-teknik-perkasa"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCtgObHrt1bqqPK2HJRm8DpHqlAvd-YucR9zhyphenhyphenvY7MvGpnseWleFNotZDaIHGW0HMdLD8o7HsMvx_new5KHWN_s5XdivJSxGVQMVqCxwrztDSeGsQWi0NPzyGMQIUrBo00pNHAICCN8IzANZqdc8zSJ3HKya_IkvH3b_VrmjSP262azgDq6tHC9pqfUdp6/s800/99.jpeg"
 date: "2025-05-20"
 kategori: "Kantor"
-pengantar: |-
-  Sebagai perusahaan yang bergerak di bidang industri pemasangan refractory dan penyedia material tahan api, PT. Gema Teknik Perkasa terus memperkuat efisiensi internal melalui inovasi dalam tata ruang kerja. Salah satu langkah strategis yang dilakukan adalah pemasangan partisi geser Sorepa dengan sistem rel aluminium satu roda di fasilitas mereka yang berlokasi di Jl. Nurushoba II No.13 Setia Mekar Tambun, Bekasi 17510, Indonesia.
-
-
-  Instalasi ini dilakukan untuk mewujudkan ruang multifungsi yang dapat diubah sesuai dengan kebutuhan operasional—baik untuk keperluan rapat teknis, pelatihan karyawan, hingga area pertemuan antar divisi. Dengan meningkatnya kompleksitas aktivitas internal perusahaan, solusi partisi geser menjadi pilihan tepat karena fleksibilitas dan efisiensi penggunaannya.
+pengantar: "Partisi Sorepa rel aluminium 1 roda di PT Gema Teknik Perkasa Bekasi: ringan dan andal, ruang multifungsi, dikerjakan tim ahli Pireki."
 kesimpulan: |-
   Pemasangan partisi Sorepa dengan sistem rel aluminium satu roda di PT. Gema Teknik Perkasa Bekasi membuktikan bahwa solusi tata ruang yang tepat dapat memberikan nilai tambah besar bagi perusahaan industri. Dengan ruang multifungsi yang efisien dan mudah dikonfigurasi, perusahaan kini memiliki kontrol lebih besar terhadap manajemen ruang dan kebutuhan internal yang terus berkembang. Ini adalah bukti nyata bahwa partisi geser bukan hanya untuk hotel atau perkantoran, tetapi juga sangat relevan untuk industri manufaktur modern.
 ---

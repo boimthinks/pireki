@@ -5,8 +5,7 @@ slug: "global-hotel-banjarmasin"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5s9Twx86EGt2o0RaAAg06VoC7fap3iV0wObgOrtCTNquGvAFUuFjSyiym_nIgBQjzMIXrqzNCJF_fG-Acup629HXbXFzhPUiZr1vFk6zxUHSI9ygtD8lJeYxoHehX9x-uqwZ3CaAtD4GXSiz_9mWKRdXCY-DaNdLpZ7ZXDFofpbR7nhSz15VxkBlgqVJw/s800/Global_Hotel_Banjarmasin.webp"
 date: "2015-05-15"
 kategori: "Hotel"
-pengantar: |-
-  Global Hotel Banjarmasin, yang berlokasi di Jl. Ahmad Yani Km. 4.5, merupakan salah satu hotel berbintang di Banjarmasin yang membutuhkan solusi partisi fleksibel untuk ballroom mereka. Ballroom hotel ini sering digunakan untuk berbagai acara mulai dari resepsi pernikahan, seminar, pameran, hingga jamuan makan malam — yang masing-masing membutuhkan konfigurasi ruangan berbeda.
+pengantar: "Partisi geser Sorepa di Global Hotel Banjarmasin: solusi ballroom fleksibel, detail pemasangan, dan spesifikasi teknis untuk ruang serbaguna hotel."
 kesimpulan: |-
   Proyek ini merupakan salah satu proyek awal Pireki di Pulau Kalimantan. Sejak saat itu, Pireki telah menyelesaikan puluhan proyek lain di Kalimantan termasuk Samarinda (FUGO Hotel, Unika Widya Karya, Kantor Camat Sungai Pinang), Pontianak (Universitas Tanjungpura), dan berbagai proyek BUMN di Ibu Kota Nusantara.
 

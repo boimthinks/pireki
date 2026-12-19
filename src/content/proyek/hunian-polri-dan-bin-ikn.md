@@ -5,11 +5,7 @@ slug: "hunian-polri-dan-bin-ikn"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMLh8iD89R3_McLyiH_sheuf1l2K0dJm8rO0vguke95rZfVFp3gTaCLbirhpgQjf9jXQVc-OtkktF4CUzksSlOPcZmmbspLDYYn6bhj_n18ypcFnSxWAQyXnmUmKxTSfknef8cEiAf0bIgYa7xDEBSMOxvHb96wVYRj0HbEs2E-83P1jIFsvOk6F74_NCt/s800/Hunian-POLRI-dan-BIN-IKN.jpg"
 date: "2025-06-28"
 kategori: "Kantor"
-pengantar: |-
-  Pembangunan Ibu Kota Nusantara (IKN) merupakan tonggak sejarah bagi masa depan Indonesia, dan di dalamnya, penyediaan fasilitas yang menunjang kenyamanan serta produktivitas para aparat negara menjadi prioritas utama. Di bagian timur Sumbu Kebangsaan Nusantara, berdekatan dengan Embung DAS Sanggai IKN, berdirilah proyek ambisius: Hunian POLRI dan BIN IKN, yang juga dikenal sebagai Rusun Polri dan BIN IKN. Kompleks ini dirancang dengan desain modern dan dilengkapi fasilitas lengkap, bertujuan menciptakan lingkungan tempat tinggal yang nyaman bagi personil POLRI (empat tower) dan BIN (tiga tower) yang bertugas di IKN. Lokasinya yang strategis, dekat dengan jalan nasional dan provinsi, turut memudahkan akses ke berbagai fasilitas umum dan menjadi penghubung vital antara Kalimantan Timur dan Kalimantan Selatan.
-
-
-  Dalam upaya mewujudkan visi hunian yang tidak hanya modern secara arsitektur tetapi juga fungsional dalam setiap aspeknya, pemilihan komponen interior menjadi sangat penting. Untuk itulah, kami dengan bangga mengumumkan pemasangan Penyekat Ruangan Hotel tipe Sorepa di seluruh unit hunian ini. Solusi partisi ini dipilih secara cermat untuk mengoptimalkan ruang, memastikan privasi, dan menghadirkan fleksibilitas yang esensial bagi kenyamanan jangka panjang para penghuni.
+pengantar: "Partisi Sorepa di hunian POLRI dan BIN di Ibu Kota Nusantara (IKN): alasan pemilihan tipe, detail proyek, dan manfaat bagi penghuni."
 kesimpulan: |-
   Pembangunan Hunian POLRI dan BIN IKN adalah representasi nyata dari komitmen pemerintah untuk menyediakan fasilitas terbaik bagi aparat negaranya di Ibu Kota Nusantara. Dalam mewujudkan visi hunian modern yang tidak hanya strategis tetapi juga sangat nyaman dan fungsional, pemilihan setiap elemen interior memegang peranan krusial. Seperti yang telah kita ulas, pemasangan Partisi Sorepa dari Pireki Asia menjadi keputusan strategis yang krusial dalam proyek ini.
 

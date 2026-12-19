@@ -5,8 +5,7 @@ slug: "smp-it-alamy-subang"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2YXWDXIrrOXdz5D0qBLt4fRAkV7_AwIIsCCVAXdAKiIdotQJaEiy_BApJ3Cjo-93lsvhviwVncYz4dUZ8_3rEN65Z3BfN718ryxOdBGhjxxXux99YuB6Txv_1utUa8Z932EYENoisDDmAmVdEozPKOqPeMA679dbxQLiYVQ83YbliE_ZsFfU3IZ5ca7dx/s1600/smp_subang_02.jpeg"
 date: "2025-04-16"
 kategori: "Sekolah"
-pengantar: |-
-  Partisi ruangan menjadi solusi penting dalam menciptakan fleksibilitas ruang belajar, khususnya di lingkungan pendidikan modern yang dinamis. SMP IT ALAMY Subang merupakan salah satu institusi yang menyadari pentingnya efisiensi ruang, dan pada 16 April 2025, CV. Pireki Asia dengan bangga menyelesaikan pemasangan Partisi Sorepa di sekolah tersebut. Proyek ini menjadi contoh nyata bagaimana teknologi partisi geser dapat mendukung kegiatan belajar yang lebih adaptif dan multifungsi.
+pengantar: "Partisi Sorepa di SMP IT ALAMY Subang: fleksibilitas ruang kelas, satu kelas besar yang bisa dipecah, proses pemasangan, dan solusi efisien."
 kesimpulan: |-
   Apakah Anda sedang merancang ruang kelas, ruang pelatihan, atau aula sekolah yang membutuhkan fleksibilitas tinggi? CV. Pireki Asia menyediakan berbagai solusi partisi ruangan berkualitas, termasuk tipe Sorepa yang terbukti tangguh dan elegan. Hubungi sales kami di 0823-7673-7701 untuk konsultasi dan survei lokasi, Tim kami siap membantu Anda mewujudkan ruang multifungsi yang efisien dan profesional.
 ---

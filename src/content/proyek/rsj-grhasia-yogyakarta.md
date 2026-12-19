@@ -1,12 +1,11 @@
 ---
 title: "RSJ Grhasia Yogyakarta"
-judul_seo: "Solusi Ruang Fleksibel RSJ Grhasia"
+judul_seo: "Solusi Ruang Fleksibel RSJ Grhasia Yogyakarta Pireki"
 slug: "rsj-grhasia-yogyakarta"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7RtDpDcm0GkXMTF8g2jZnap0KotLjrN0OYBEhFcT4aw2jxO4ZGGz84ZdsS0eTlUzyqJZEyafaI1ZlKUXwUI7-H2b761M8kMhccN3WhMeiMixR4JdvQPJMDCPiW8YENwo9yYpHv7TaUrtcewgZz_fqjL4qFVi6NCFrA5zjbi7jOWmT4MUVZu0B_LzNnEiS/s800/partisi%20Rumah%20Sakit%20Jiwa%20Grhasia.webp"
 date: "2025-12-06"
 kategori: "Rumah Sakit"
-pengantar: |-
-  Partisi Sorepa RSJ Grhasia menjadi pilihan krusial di fasilitas kesehatan mental. Kebutuhan akan privasi, keamanan, dan fleksibilitas tata ruang di Rumah Sakit Jiwa Grhasia Yogyakarta memerlukan solusi partisi yang tidak hanya fungsional tetapi juga memenuhi standar akustik tinggi. Artikel ini akan mengupas mengapa Partisi Sorepa Pireki adalah jawaban ideal untuk tantangan ruang di lingkungan medis yang sensitif.
+pengantar: "Partisi Sorepa Pireki di RSJ Grhasia Yogyakarta: tantangan tata ruang dan akustik fasilitas kesehatan jiwa, implementasi, dan manfaat jangka panjang."
 kesimpulan: |-
   tantangan kompleks dalam merancang lingkungan Rumah Sakit Jiwa yang aman, fleksibel, dan kedap suara telah dijawab secara efektif oleh Pireki. Penerapan Partisi Sorepa RSJ Grhasia di Sleman, Yogyakarta, menjadi bukti nyata bagaimana teknologi partisi geser modern dapat diintegrasikan ke dalam fasilitas kesehatan dengan kebutuhan akustik yang kritis. Partisi Sorepa tidak hanya memberikan fleksibilitas untuk mengubah ruang terapi, rapat, atau aula; yang lebih signifikan, ia menyediakan perlindungan akustik (STC/NRR tinggi) yang memastikan privasi dan ketenangan mutlak bagi pasien dan staf, sebuah komponen esensial dalam proses penyembuhan psikologis.
 

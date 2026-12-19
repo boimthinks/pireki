@@ -6,8 +6,7 @@ image_url: "/img/rockwool-60-vs-100-kg-m3-partisi-geser_poco.webp"
 date: "2026-12-04"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Hampir setiap penawaran partisi menyebut angka densitas rockwool, dan angka itu selalu terlihat meyakinkan. Sayangnya, tidak semua angka yang tertulis di brosur bisa dibuktikan saat barang datang. Bagian ini membahas apa yang sebenarnya dilakukan densitas pada suara, mengapa angka 100 kg/m3 sering muncul di dokumen penawaran, dan cara memeriksa isi panel tanpa harus merusaknya.
+pengantar: "Rockwool 60 atau 100 kg/m3 untuk partisi geser: apa yang diukur densitas, angka yang dipakai di lini produksi, dan faktor yang lebih menentukan."
 kesimpulan: |-
   Densitas rockwool berpengaruh, tetapi bukan satu-satunya penentu. Ketebalan panel, kerapatan pemasangan seal, dan penutupan jalur bocor di atas rel sering lebih menentukan hasil akhir daripada selisih angka densitas. Yang bisa diperiksa adalah kesesuaian antara yang tertulis di penawaran dan yang terlihat saat panel dibuka. Jika Anda ingin memastikan isi panel sebelum membeli, tim Pireki siap menjelaskan spesifikasi yang kami pakai lewat WhatsApp 0823-7673-7701.
 ---

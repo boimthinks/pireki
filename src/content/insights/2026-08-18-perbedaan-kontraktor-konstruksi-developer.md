@@ -1,11 +1,11 @@
 ---
 title: "Perbedaan Kontraktor dan Konstruksi"
-judul_seo: "Perbedaan Kontraktor, Konstruksi, dan Developer Proyek Bangunan"
+judul_seo: "Beda Kontraktor, Konstruksi, dan Developer Proyek Bangunan"
 slug: "perbedaan-kontraktor-konstruksi-developer"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcrHS3LdVw-9U3jk5QTtleVLHd-wB1rcf_HoNafuZ7wZiZZ-XR5WlnkasQpGOkcDSSTgtlq1b_SDWQw2IU1MXnJ4iNDsY-NWOFZ7_l9rGB_Cl1eu7BBJCQqlt46owMdWwsGBKNHpzcNb6EC1Faja4U2IqkmyqrawGDYB3_jmLdqSikoFxxqxQFMNQw_UDc/s600/perbedaan-kontraktor-konstruksi-developer.webp"
 date: "2026-08-18"
 kategori: Edukasi
-pengantar: "Kontraktor, konstruksi, dan developer sering dipakai bergantian, padahal ketiganya adalah pihak yang berbeda dengan peran berbeda di proyek bangunan. Artikel ini menjelaskan perbedaannya secara gamblang, berdasarkan pengalaman kami bekerja dengan ketiganya."
+pengantar: "Beda kontraktor, konstruksi, dan developer dalam proyek bangunan: konstruksi adalah proses, kontraktor pelaksana, developer pemilik proyek."
 kesimpulan: "Kontraktor melaksanakan pekerjaan fisik, konstruksi adalah proses pembangunannya, dan developer mengembangkan lahan menjadi properti. Pireki berpengalaman bekerja sama dengan kontraktor dan developer sebagai pemasok partisi. Hubungi kami untuk kebutuhan partisi proyek Anda."
 ---
 

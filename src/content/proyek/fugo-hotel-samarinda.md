@@ -1,12 +1,11 @@
 ---
 title: "FUGO Hotel Samarinda"
-judul_seo: "Pemasangan Partisi Sorepa di FUGO Hotel Samarinda"
+judul_seo: "Pemasangan Partisi Sorepa Pireki di FUGO Hotel Samarinda"
 slug: "fugo-hotel-samarinda"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb2CmpJQUo2DveOrCELIJenYiluGku19X9dfqxQxu52RFLaDjPU9qaPLSAD2ruXxou8DVatIAM0SR5IpjWo1PodzJaC6vYC-vwlGnuvMFftNpAe-4w7Gkr9QxlUqZunMy_x3LoMq7o1tLnONLmZAZR-ZvNXEmN4OaJiZEAjlPF8eg4biAdXmsBHJVwSG0j/s800/fugo_hotel_samarinda.png"
 date: "2025-05-20"
 kategori: "Hotel"
-pengantar: |-
-  FUGO Hotel Samarinda, yang berlokasi di Jl. Untung Suropati No.8, Karang Asam Ulu, Kec. Sungai Kunjang, Kota Samarinda, Kalimantan Timur 75243, kini semakin menegaskan posisinya sebagai hotel berkelas dengan fasilitas ballroom yang serbaguna dan modern. Salah satu pembaruan penting yang dilakukan pihak manajemen adalah pemasangan partisi Sorepa tipe Stacking 2 roda dengan tinggi 7,6 meter. Instalasi ini menjadi bagian dari strategi optimalisasi ruang ballroom agar dapat digunakan secara fleksibel untuk berbagai jenis acara, mulai dari konferensi bisnis hingga pesta pernikahan.
+pengantar: "Partisi Sorepa Stacking 2 roda di FUGO Hotel Samarinda: ballroom bertinggi ekstra, keseimbangan estetika dan fungsi, serta proses pemasangan."
 kesimpulan: |-
   Pemasangan partisi Sorepa Stacking 2 Roda di FUGO Hotel Samarinda menjadi contoh nyata bagaimana pemilihan sistem partisi yang tepat dapat memberikan dampak besar terhadap fungsi dan citra ruang. Dengan tinggi mencapai 7,6 meter, partisi ini bukan hanya elemen pembatas, melainkan bagian integral dari desain ballroom modern yang fleksibel, mewah, dan siap memenuhi berbagai kebutuhan acara. Bagi pengelola hotel lain yang ingin mengoptimalkan ruang acara mereka, proyek ini bisa menjadi inspirasi bahwa investasi pada sistem partisi berkualitas tinggi adalah langkah strategis jangka panjang.
 ---

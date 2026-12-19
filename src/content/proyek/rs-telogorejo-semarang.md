@@ -1,12 +1,11 @@
 ---
 title: "RS. Telogorejo Semarang"
-judul_seo: "Pemasangan Partisi Sorepa di SMC Rumah Sakit Telogorejo Semarang"
+judul_seo: "Pemasangan Partisi Sorepa di Rumah Sakit Telogorejo Semarang"
 slug: "rs-telogorejo-semarang"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh95t71tzfwKFLipF1pHT49RF6vVCnTF92s-ahGE22DRpQ0zvsZU37k3sMw3ASuLp0T_gfWveXXbEJvwH-joOMHQ92V1shDS2TUvqumpHBcsj_DWwR8kQwXWXuLqMtKwUQwnqTJXEHNCumKTcOEkfxedIq6Vc2VaLwF3edil3K5cwE6Qvr803euQcIvu_Jq/s600/WhatsApp%20Image%202025-03-12%20at%202.23.28%20PM.jpeg"
 date: "2025-03-12"
 kategori: "Rumah Sakit"
-pengantar: |-
-  Final 12 Maret 2025 pemasangan partisi geser **Sorepa** di Semarang Medical Center (SMC) Rumah Sakit Telogorejo, yang berlokasi di Jl. KH Ahmad Dahlan, Pekunden, Kec. Semarang Tengah, Kota Semarang, Jawa Tengah 50134. Proyek ini menjadi bukti komitmen Pireki dalam memberikan solusi ruang yang cepat, berkualitas, dan fungsional untuk kebutuhan fasilitas kesehatan modern.
+pengantar: "Partisi geser Sorepa di Semarang Medical Center RS Telogorejo: final 12 Maret 2025, dipasang 10 hari hingga plafon tinggi, dan fleksibilitas ruang."
 kesimpulan: |-
   Untuk kontraktor atau pengelola fasilitas yang menghadapi kebutuhan serupa, Pireki menawarkan solusi seperti Sorepa dengan harga kompetitif—Rp. 2.875.000 per meter persegi—dan layanan purna jual yang andal. Hubungi kami di 0823-7673-7701 atau kunjungi kantor perwakilan untuk konsultasi. Pemasangan di SMC Telogorejo adalah bukti nyata: dengan partisi geser Pireki, deadline ketat bukan lagi hambatan, melainkan peluang untuk sukses.
 ---

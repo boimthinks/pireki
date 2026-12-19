@@ -5,8 +5,7 @@ slug: "seulawah-resort-cafe"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQgNn0fM_6bhBYIvSMdaTbotj8b4UW08SoNn3KbY4RCz9VcwIBqzkoyr6Ees0jzIQLC-vsZZq1wd90TItMMl_h2cdzz9yne51vEC9X46_bRD-asgHNkJrP9q_-pFL7fe5ZTIjV0W0uV4oLObm1dg-0v3Ochvo2iQoD4NJv6wU7G0A9Z_nZESCanpuFS-1q/s800/Seulawah%20Resort%20Cafe.webp"
 date: "2015-05-20"
 kategori: "Hotel"
-pengantar: |-
-  Seulawah Resort & Cafe berlokasi di kawasan wisata Batu, Jawa Timur — salah satu destinasi wisata paling populer di Jawa Timur. Sebagai resort yang melayani tamu dari berbagai segmen (wisatawan keluarga, rombongan outing korporat, hingga acara pernikahan), manajemen resort membutuhkan ballroom yang bisa beradaptasi dengan cepat.
+pengantar: "Partisi geser Sorepa di Seulawah Resort & Cafe kawasan wisata Batu, Jawa Timur: ballroom fleksibel, detail pemasangan, dan spesifikasi teknisnya."
 kesimpulan: |-
   Proyek Seulawah Resort & Cafe ini dikerjakan bersamaan periode dengan proyek Global Hotel Banjarmasin (Mei 2015). Keduanya menjadi bukti bahwa Sorepa sudah menjadi pilihan utama untuk sektor perhotelan sejak awal perjalanan Pireki di industri partisi geser. Hingga saat ini, total proyek di sektor hotel dan resort yang pernah ditangani Pireki sudah mencapai puluhan properti di seluruh Indonesia.
 ---

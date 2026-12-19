@@ -6,8 +6,7 @@ image_url: "/img/audit-keausan-roda-nylon-heavy-duty-partisi-geser.webp"
 date: "2026-12-17"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Roda nylon pada partisi geser ballroom adalah komponen yang paling jarang diperiksa padahal paling sering menanggung beban. Ketika panel mulai terasa berat di satu sisi, penyebabnya sering sudah berumur berbulan-bulan.
+pengantar: "Audit keausan roda nylon heavy duty partisi geser: apa yang terjadi pada roda, tiga penyebab tersering, tanda awal, dan cara audit tanpa bongkar panel."
 kesimpulan: |-
   Keausan roda nylon berjalan bertahap dan hampir tidak terasa sampai gejalanya muncul di panel. Audit berkala setiap tiga sampai enam bulan, pencatatan area yang mulai berat, dan penggantian satu set per jalur jauh lebih murah daripada memperbaiki rel yang sudah terdampak. Layanan [maintenance service](/layanan/maintenance-service) Pireki mencakup pemeriksaan roda, rel, dan seal. Hubungi WhatsApp 0823-7673-7701 untuk menjadwalkan audit.
 ---

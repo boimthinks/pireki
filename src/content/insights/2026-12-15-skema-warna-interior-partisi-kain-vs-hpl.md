@@ -6,8 +6,7 @@ image_url: "/img/skema-warna-interior-partisi-kain-vs-hpl.webp"
 date: "2026-12-15"
 kategori: "Edukasi"
 draft: true
-pengantar: |-
-  Memilih warna partisi sering berhenti pada urusan selera. Padahal warna menempel pada material, dan material itulah yang menentukan bagaimana cahaya, suara, dan perawatan bekerja di ruangan.
+pengantar: "Skema warna interior partisi kain vs HPL: cara memantulkan cahaya, pengaruh finishing pada gema, ketahanan perawatan, dan warna untuk tiap ruang."
 kesimpulan: |-
   Finishing kain memberi karakter akustik dan tampilan yang tenang, sementara HPL memberi ketahanan dan pilihan motif yang luas. Yang paling sering berhasil adalah kombinasi: kain pada bidang yang menyerap gema, HPL pada bidang yang harus tahan benturan dan mudah dibersihkan. Untuk membahas skema warna yang sesuai ruangan Anda, tim Pireki bisa membantu lewat WhatsApp 0823-7673-7701.
 ---

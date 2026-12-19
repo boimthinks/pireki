@@ -1,13 +1,12 @@
 ---
 title: "Partisi di Gedung Operasional"
-judul_seo: "Pemasangan Partisi Geser Malam Hari di Gedung Tetap Beroperasi"
+judul_seo: "Pemasangan Partisi Geser Malam Hari di Gedung Beroperasi"
 slug: "instalasi-partisi-geser-malam-hari-gedung-operasional"
 image_url: "/img/instalasi-partisi-geser-malam-hari-gedung-operasional_poco.webp"
 date: "2026-12-07"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Beberapa gedung tidak pernah kosong. Rumah sakit, bank, kantor layanan publik, dan hotel tetap beroperasi saat pekerjaan partisi dilakukan. Pemasangan lalu dipindahkan ke malam hari, dan di situ muncul tantangan yang tidak ada di proyek biasa: suara, debu, listrik, dan waktu yang terbatas sampai pagi.
+pengantar: "Pemasangan partisi geser malam hari di gedung tetap beroperasi: survei yang lebih teliti, pembagian dua tahap, dan urutan malam penghindari bising."
 kesimpulan: |-
   Pekerjaan malam hari bukan sekadar memindahkan jam kerja, melainkan mengganti cara kerja. Skema shift yang jelas, area kerja yang terisolasi, dan urutan yang memisahkan pekerjaan berdebu dari pekerjaan berisik adalah kunci agar gedung tetap layak dipakai keesokan pagi. Jika proyek Anda harus berjalan tanpa menutup operasional, tim Pireki bisa menyusun skema malamnya lewat WhatsApp 0823-7673-7701.
 ---

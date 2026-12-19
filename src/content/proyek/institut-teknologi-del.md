@@ -1,12 +1,11 @@
 ---
 title: "Institut Teknologi Del Sumut"
-judul_seo: "Pemasangan Sorepa di Institut Teknologi Del, Toba, Sumatera Utara"
+judul_seo: "Pemasangan Sorepa di Institut Teknologi Del Toba Sumut"
 slug: "institut-teknologi-del"
 image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgn0fsodXcV_0AQDR1ALwuapAqNMoAxB2e1CEWjqcCMMNi4m91w6DCuFCdVbmOGnkmTJ8u6zmkwctq1lpxt0sTLXk6VqeVbkJugfHrDyn9-Jap4AnRYW6DAUDFWokYY5-UrA1kUDSL77XXPGHxeKaDLUi0njD_hODQC1LMKZkw3k4LNxzKYHXQbgCGWtzo/s600/Screenshot%20from%202025-03-11%2003-19-27.png"
 date: "2025-03-03"
 kategori: "Universitas"
-pengantar: |-
-  Bayangin kampus di tepi Danau Toba yang nggak cuma punya pemandangan cakep, tapi juga fasilitas modern yang bikin kegiatan belajar jadi lebih nyaman—nah, itulah yang baru aja kejadian di Institut Teknologi Del (IT Del) pada 3 Maret 2025. Hari itu, tim dari Pireki dateng langsung ke kampus di Desa Sitoluama, Kabupaten Toba, Sumatera Utara, buat pasang partisi peredam suara tipe Sorepa. Bukan cuma soal estetika, tapi juga tentang bikin ruang yang bener-bener kedap suara biar mahasiswa sama dosen bisa fokus tanpa gangguan bising. Momen ini jadi bukti nyata komitmen IT Del buat ningkatin kualitas fasilitas, dan buat kontraktor, ini contoh keren gimana partisi bisa jadi solusi praktis buat ruang multifungsi.
+pengantar: "Partisi Sorepa di Institut Teknologi Del Sumut: aula serbaguna dan ruang kelas besar, dipasang 3 Maret 2025, dan manfaat fleksibilitas kampus."
 kesimpulan: |-
   Pemasangan Sorepa di IT Del ini nggak cuma soal upgrade fasilitas—tapi juga bukti bahwa ruang multifungsi yang cerdas bisa bikin suasana belajar jauh lebih baik. Mahasiswa sekarang bisa nikmatin kelas tanpa gema atau gangguan suara, dan kampus punya nilai plus yang bikin mereka jadi pilihan buat acara besar. Buat kontraktor lain, proyek ini kayak contekan hidup—partisi peredam suara nggak cuma fungsional, tapi juga bikin proyek Anda naik kelas. IT Del udah ngejar langkah cerdas ini, dan senyum puas tim kampus jadi tanda keberhasilannya. Penasaran gimana Sorepa bisa ubah ruang Anda jadi lebih kece? Cek solusi lengkapnya di **partisi.pireki.id** sekarang—proyek Anda bisa jadi yang berikutnya!
 ---

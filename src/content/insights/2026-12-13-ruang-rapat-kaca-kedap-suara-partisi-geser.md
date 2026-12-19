@@ -6,8 +6,7 @@ image_url: "/img/ruang-rapat-kaca-kedap-suara-partisi-geser.webp"
 date: "2026-12-16"
 kategori: "Edukasi"
 draft: false
-pengantar: |-
-  Ruang rapat berdinding kaca terlihat modern dan terbuka, sampai pembicaraan di dalamnya terdengar jelas dari koridor. Kacanya bukan satu-satunya penyebab, dan menambah lapisan kaca belum tentu menyelesaikannya.
+pengantar: "Mengapa ruang rapat berdinding kaca bocor suara, tiga jalur suara yang luput, gema yang membuat ruangan terasa bising, dan peran partisi geser."
 kesimpulan: |-
   Kebocoran suara dari ruang rapat kaca hampir selalu berlapis. Kaca meneruskan getaran, rangka dan pintu membuka celah, plenum di atasnya meneruskan suara ke ruangan lain, dan permukaan keras di dalam ruangan memperpanjang gema. Menambah satu lapis kaca tanpa menutup tiga jalur lain hanya memperbaiki sebagian kecil masalah. Jika ruangan Anda butuh privasi suara yang serius, layanan [pemasangan baru](/layanan/pemasangan-baru) Pireki mencakup pengukuran bidang, penentuan titik gantung, sampai penutupan plenum. Hubungi tim kami di WhatsApp 0823-7673-7701 untuk membahas kondisi ruangan Anda.
 ---
