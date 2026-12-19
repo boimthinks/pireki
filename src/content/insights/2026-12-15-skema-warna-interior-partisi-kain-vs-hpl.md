@@ -45,6 +45,13 @@ Untuk ruangan dengan lalu lintas tinggi dan waktu jeda antar acara yang pendek, 
 
 Kombinasi yang sering berhasil: HPL pada sisi bawah panel yang sering tersentuh kursi dan tas, kain pada bidang atas. Pola ini menjaga panel tetap bersih di bagian bawah tanpa kehilangan efek akustik di bagian yang memantulkan suara.
 
+| Aspek | Kain fabric | HPL | Catatan pemakaian |
+|---|---|---|---|
+| Pantulan cahaya | Tekstur memecah cahaya ke banyak arah, warna terlihat lebih lembut dan tanpa pantulan tajam | Permukaan lebih halus, warna pekat dan seragam, cahaya dipantulkan lebih terarah | Warna gelap HPL membuat ruangan terasa lebih kecil terutama bila plafon rendah |
+| Pengaruh gema | Menyerap sebagian energi suara frekuensi menengah dan tinggi | Lebih reflektif sehingga suara memantul dan menumpuk | Kain membantu kenyamanan akustik di dalam ruangan; suara yang lewat ke ruangan sebelah ditentukan massa panel dan seal |
+| Ketahanan dan perawatan | Debu masuk ke serat dan noda cair menyerap cepat, perlu vacuum lembut dan cairan sesuai rekomendasi | Bisa dilap, tahan noda, tidak mudah tergores benda tumpul | HPL untuk area yang sering tersentuh, kain untuk ruangan bertenang |
+| Kombinasi | Kain pada bidang atas yang memantulkan suara | HPL pada sisi bawah yang sering tersentuh kursi dan tas | Menjaga panel tetap bersih tanpa kehilangan efek akustik |
+
 ## Warna untuk ruang rapat, ballroom, dan ruang ibadah
 
 Pemilihan warna sebaiknya mengikuti fungsi ruangan, bukan tren yang sedang populer.
@@ -96,3 +103,25 @@ Kalau jawabannya staf kebersihan dan peserta acara yang berganti setiap hari, ar
 Setelah itu, tentukan satu warna dasar untuk bidang terbesar, satu warna pendamping untuk aksen, dan satu material untuk tepi. Jangan menambah variasi lebih dari itu, karena setiap variasi menambah kompleksitas produksi dan menyulitkan penggantian panel di kemudian hari.
 
 Terakhir, siapkan sampel fisik dan simpan di lokasi proyek. Ketika suatu hari ada panel yang perlu diperbaiki, sampel ini menjadi rujukan yang jelas untuk warna dan tekstur yang harus disamakan.
+
+## Pertanyaan yang Sering Diajukan Seputar Skema Warna Partisi Kain dan HPL
+
+### Apakah kain lebih baik daripada HPL untuk akustik ruangan?
+
+Kain membantu menyerap sebagian energi suara frekuensi menengah dan tinggi sehingga ruangan terasa lebih nyaman untuk percakapan panjang. HPL lebih reflektif dan membuat suara memantul di dalam ruangan. Namun kemampuan meredam suara yang lewat ke ruangan sebelah ditentukan oleh massa panel dan kerapatan seal, bukan oleh finishing.
+
+### Kenapa ruangan yang seluruhnya HPL terasa menggema?
+
+Karena HPL memantulkan suara sehingga suara menumpuk di ruangan. Gejalanya percakapan terasa keras meski volume suara normal. Ruangan seperti ini bisa dibantu dengan karpet, gorden, atau panel akustik di plafon, atau dengan memakai kain pada minimal satu sisi partisi.
+
+### Apakah warna gelap pada kain dan HPL memberi efek yang sama?
+
+Tidak. Warna gelap pada HPL cenderung menyerap cahaya dan membuat ruangan terasa lebih kecil, terutama bila plafon rendah. Pada kain, efek itu tidak sekuat HPL karena tekstur kain membantu menyebarkan cahaya.
+
+### Warna apa yang cocok untuk tiap jenis ruangan?
+
+Ruang rapat direksi umumnya cocok dengan warna netral seperti abu tua, cokelat tua, atau biru kelabu agar tidak mencolok di kamera saat rapat daring. Ballroom lebih aman memakai warna netral hangat dengan motif yang tidak ramai. Ruang ibadah cocok dengan warna terang bertekstur halus pada kain. Ruang kelas dan aula sekolah sebaiknya memilih warna yang tahan kesan kotor dan tidak membuat ruangan terasa gelap.
+
+### Apa yang perlu diperiksa sebelum memesan finishing?
+
+Ketebalan panel setelah finishing, perlakuan pada tepi panel yang menerima gesekan saat ditumpuk, kebutuhan akustik ruangan, dan kesesuaian warna dengan pencahayaan aktual. Minta sampel fisik dan lihat langsung di lokasi karena warna di ruang pamer bisa berbeda dari ruangan Anda.

@@ -63,3 +63,25 @@ Di tahap pemasangan, pastikan pelat penggantung (*bracket*) ke balok WF atau str
 Lakukan inspeksi sederhana tiap enam bulan sekali bersama tim engineering gedung: periksa kekencangan baut *end-stopper* di ujung rel, cek apakah semua panel berdiri tegak dengan celah sambungan vertikal yang rata, dan bersihkan rel dari serpihan debu plafon.
 
 Jika gedung Anda mengalami panel partisi yang terasa berat, berbunyi di sambungan rel, atau butuh audit perawatan berkala agar terhindar dari insiden roda anjlok, hubungi tim teknisi Pireki di WhatsApp 0823-7673-7701 untuk penjadwalan pemeriksaan di lokasi.
+
+## Pertanyaan yang Sering Diajukan Seputar Roda Partisi Geser Anjlok
+
+### Apa yang harus dilakukan saat panel sudah terlanjur miring?
+
+Kosongkan area di bawah dan sekitar panel dari kursi, meja, dan lalu lintas tamu. Topang bagian bawah panel di sisi yang turun dengan ganjalan kayu atau papan tebal berlapis kain. Jangan memutar tuas jack mekanik secara paksa dan jangan menarik panel sendirian. Hubungi teknisi untuk membuka akses plafon, menaikkan roda dengan alat khusus, lalu memeriksa bibir rel dan mur pengunci.
+
+### Apa saja penyebab roda keluar jalur?
+
+Empat penyebab yang paling sering ditemui: pelat penghenti di ujung rel longgar atau terlepas, mur pengunci batang drat ketinggian kendur, sambungan antar batang rel tidak rata, dan panel didorong saat jack mekanik belum turun penuh.
+
+### Berapa berat satu panel partisi geser?
+
+Panel Sorepa Pro atau Sorepa Prima dengan inti rockwool 60 sampai 80 kg per meter kubik, rangka hollow 5 x 5 centimeter, dan dua lapis papan 12 milimeter memiliki berat sekitar 40 sampai 55 kilogram per meter persegi. Pada ballroom dengan tinggi 5 sampai 7 meter, bobot satu daun panel bisa melebihi 150 sampai 200 kilogram.
+
+### Seberapa sering inspeksi rel dan roda perlu dilakukan?
+
+Inspeksi sederhana setiap enam bulan sekali bersama tim engineering gedung. Periksa kekencangan baut penghenti ujung rel, pastikan semua panel berdiri tegak dengan celah sambungan vertikal yang rata, dan bersihkan rel dari serpihan debu plafon. Petugas juga perlu selalu membuka jack mekanik sepenuhnya sebelum menggeser panel.
+
+### Bagaimana membedakan roda anjlok dengan masalah mekanik lain?
+
+Panel yang miring mendadak dan turun di satu sisi biasanya menandakan roda keluar dari bibir rel atau batang drat lepas dari mur, dan berisiko tinggi. Panel yang tersentak di satu titik lalu lancar mengarah ke sambungan rel yang tidak sejajar. Panel terasa berat di seluruh jalur tetapi tetap tegak lurus biasanya karena seal belum naik penuh atau bearing roda kering. Getaran berupa ketukan pelan di persimpangan cabang mengarah ke roda dua arah yang berbelok kurang pas.

@@ -59,6 +59,13 @@ Keempat, periksa roda dan trolley. Goncangan bisa membuat roda keluar dari alur 
 
 Kelima, uji operasional secara perlahan. Geser panel pelan-pelan di seluruh bentang dan perhatikan apakah ada titik yang terasa berat atau mengeluarkan bunyi tidak biasa.
 
+| Tahap | Yang diperiksa atau direncanakan | Tanda bahaya | Tindakan |
+|---|---|---|---|
+| Desain dan pemasangan | Struktur penggantung baja seperti Unistrut atau balok WF diangkur ke struktur utama, bukan rangka plafon gypsum | Angkur hanya memperhitungkan beban vertikal | Hitung beban tumpukan panel di area parkir dan koordinasikan dengan kontraktor sipil |
+| Posisi parkir dan penguncian | Area parkir tidak berada di jalur evakuasi utama, pintu darurat tetap bebas, penguncian aktif saat tidak dipakai | Panel bisa bergeser bebas saat goncangan | Latih staf mengunci panel setiap selesai dipakai |
+| Pemeriksaan setelah gempa | Area bawah rel, sambungan angkur, rel, roda dan trolley, lalu uji geser perlahan | Baut longgar, plat angkur bergeser, retak beton, rel bergeser atau segmen terpisah | Jangan operasikan panel sebelum area dinyatakan aman |
+| Temuan serius | Retak beton di sekitar angkur, rel melengkung mendadak, baut patah, panel tidak sejajar | Beban melebihi kemampuan struktur atau roda keluar jalur | Hentikan penggunaan sampai teknisi memeriksa |
+
 ## Tanda bahaya yang tidak boleh diabaikan
 
 Ada beberapa temuan yang sebaiknya langsung menghentikan penggunaan partisi sampai diperiksa teknisi.
@@ -102,3 +109,25 @@ Latih staf operasional untuk mengenali tiga tanda utama: panel yang tidak sejaja
 Simpan dokumen serah terima dan gambar struktur penggantung di tempat yang mudah diakses. Saat terjadi insiden, dokumen ini menjadi titik awal pemeriksaan yang jauh lebih cepat daripada membongkar plafon untuk menebak susunan aslinya.
 
 Gempa tidak bisa diprediksi. Yang bisa disiapkan adalah respons setelahnya, dan itu dimulai dari cara partisi dipasang hari ini.
+
+## Pertanyaan yang Sering Diajukan Seputar Kesiapan Partisi Geser terhadap Goncangan Gempa
+
+### Apa yang terjadi pada partisi geser saat bangunan bergoyang?
+
+Lantai dan plafon bergerak dengan amplitudo yang tidak sama, sehingga jarak antara bagian bawah panel dan lantai berubah selama goncangan. Bila panel tertutup dan jack mekanik sedang menekan seal ke lantai, perubahan itu menimbulkan gaya tambahan pada mekanik jack. Bila panel terbuka dan ditumpuk di area parkir, beban terpusat di area itu menjadi sangat besar.
+
+### Apakah rel partisi boleh dipasang ke rangka plafon gypsum?
+
+Tidak. Rangka plafon gypsum dirancang untuk menahan plafon itu sendiri, bukan beban dinamis partisi. Rel perlu struktur sekunder dari baja, biasanya Unistrut atau balok WF, yang diangkur ke struktur utama bangunan agar bebannya disalurkan ke balok atau pelat lantai.
+
+### Bagaimana urutan pemeriksaan partisi setelah gempa?
+
+Pertama, periksa area di bawah rel dan pastikan tidak ada komponen jatuh atau baut lepas. Kedua, periksa sambungan angkur ke struktur utama, terutama baut longgar, plat angkur bergeser, atau retak beton. Ketiga, periksa rel apakah bergeser atau ada segmen yang terpisah. Keempat, periksa roda dan trolley. Kelima, uji operasional dengan menggeser panel perlahan di seluruh bentang.
+
+### Kapan partisi harus berhenti dipakai sampai diperiksa teknisi?
+
+Saat ditemukan retak pada beton di sekitar angkur, rel yang melengkung setelah gempa, baut yang patah, atau panel yang tidak lagi sejajar dengan panel lain. Temuan ini bisa menandakan beban sudah melebihi kemampuan struktur atau roda keluar jalur.
+
+### Bagaimana menyiapkan prosedur sederhana untuk pengelola gedung?
+
+Buat daftar periksa satu halaman berisi posisi panel saat tidak dipakai, lokasi penguncian, area yang harus diperiksa, dan nomor kontak teknisi. Latih staf mengenali tiga tanda utama: panel tidak sejajar, bunyi tidak biasa saat digeser, dan rel yang terlihat bergeser. Simpan dokumen serah terima serta gambar struktur penggantung di tempat yang mudah diakses.
