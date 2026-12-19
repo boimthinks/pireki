@@ -3,9 +3,9 @@ title: "Skema Warna Kain dan HPL"
 judul_seo: "Skema Warna Interior Partisi: Finishing Kain dan HPL"
 slug: "skema-warna-interior-partisi-kain-vs-hpl"
 image_url: "/img/skema-warna-interior-partisi-kain-vs-hpl.webp"
-date: "2026-12-15"
+date: "2026-12-20"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: "Skema warna interior partisi kain vs HPL: cara memantulkan cahaya, pengaruh finishing pada gema, ketahanan perawatan, dan warna untuk tiap ruang."
 kesimpulan: |-
   Finishing kain memberi karakter akustik dan tampilan yang tenang, sementara HPL memberi ketahanan dan pilihan motif yang luas. Yang paling sering berhasil adalah kombinasi: kain pada bidang yang menyerap gema, HPL pada bidang yang harus tahan benturan dan mudah dibersihkan. Untuk membahas skema warna yang sesuai ruangan Anda, tim Pireki bisa membantu lewat WhatsApp 0823-7673-7701.
