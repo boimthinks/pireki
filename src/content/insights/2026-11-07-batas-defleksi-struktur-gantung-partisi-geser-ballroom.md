@@ -76,7 +76,7 @@ Penyetelan toleransi kelurusan rel gantung. Gunakan waterpass digital atau laser
 
 Perlindungan korosi pada sambungan las. Seluruh pelat bracket, baut pengikat, dan titik sambungan las penuh pada struktur penggantung wajib dilapisi cat dasar anti-karat zinkromate guna mencegah pelapukan logam akibat kelembapan udara di balik plafon.
 
-## Tanya Jawab Seputar Struktur Gantung Partisi Ballroom
+## Pertanyaan yang Sering Diajukan Seputar Struktur Gantung Partisi Ballroom
 
 Berapa batas defleksi maksimal balok gantung partisi geser ballroom?
 Batas defleksi balok baja penggantung partisi geser ballroom adalah L/360 untuk ketinggian ruangan standar di bawah 4 meter, dan L/500 untuk ketinggian di atas 5 meter dengan panel berbobot sangat berat.

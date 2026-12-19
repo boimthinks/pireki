@@ -135,7 +135,7 @@ Perawatan berkala cukup dilakukan setiap enam bulan sampai satu tahun. Petugas m
 
 Sebelum meminta penawaran, siapkan lima data ini supaya prosesnya cepat. Denah aula dengan ukuran meter, tinggi plafon di beberapa titik, foto kondisi rangka plafon, rencana jumlah kelas, dan jadwal libur sekolah untuk pemasangan. Pemasangan di gedung yang sedang dipakai sebaiknya dijadwalkan pada libur semester atau jeda ujian.
 
-## Pertanyaan yang Sering Diajukan
+## Pertanyaan yang Sering Diajukan Seputar Partisi Aula Sekolah
 
 ### Apakah partisi bisa dipasang tanpa membongkar plafon aula?
 
