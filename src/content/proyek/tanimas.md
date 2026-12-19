@@ -39,6 +39,13 @@ Keputusan Tanimas untuk memilih partisi tanpa finishing bukan hanya sebuah pilih
 Kedua, pilihan ini juga menawarkan efisiensi anggaran yang signifikan. Dengan memisahkan proses produksi partisi dari proses finishing, biaya awal proyek dapat dikelola dengan lebih baik. Tanimas dapat membeli partisi dengan harga dasar dan kemudian mengalokasikan anggaran tambahan untuk material finishing yang mereka pilih sendiri. Ini memberikan kontrol penuh atas biaya dan memungkinkan mereka untuk mendapatkan kualitas terbaik tanpa harus mengorbankan desain yang mereka impikan. Sebetulnya, pendekatan ini merefleksikan sebuah pemahaman mendalam bahwa fungsionalitas dan estetika harus berjalan beriringan, namun tetap memberikan keleluasaan finansial yang berharga.
 
 
+| Aspek | Partisi tanpa finishing | Partisi dengan finishing pabrik |
+|---|---|---|
+| Waktu finishing | Ditentukan kemudian sesuai revisi desain | Selesai di workshop sebelum pengiriman |
+| Biaya awal | Lebih rendah, finishing menyusul anggaran | Termasuk dalam pembelian awal |
+| Fleksibilitas desain | Bebas memilih HPL, wallpaper, atau kain fabrik nanti | Terbatas pada spesifikasi awal |
+| Risiko jadwal | Perlu jadwal finishing terpisah | Langsung siap pakai setelah pemasangan |
+
 ## Pireki Asia, Solusi Partisi Geser Profesional dan Berpengalaman
 
 Memilih mitra yang tepat dalam sebuah proyek konstruksi merupakan langkah krusial yang menentukan keberhasilan dari awal hingga akhir. Faktanya, CV. Pireki Asia (Pireki) telah membuktikan diri sebagai penyedia solusi partisi geser profesional dan terpercaya. Kami tidak hanya menjual produk; kami menawarkan sebuah kemitraan strategis yang didasari oleh pemahaman mendalam tentang kebutuhan klien. Tim kami terdiri dari para ahli yang tidak hanya memiliki keahlian teknis, melainkan juga sebuah dedikasi untuk memberikan layanan prima.
@@ -51,3 +58,17 @@ Proses kerja kami dimulai dari tahapan yang paling fundamental: konsultasi. Tim 
 Setelah desain dan ukuran disetujui, proyek bergerak ke tahap produksi. Di workshop kami yang berlokasi di Jl. Raya Lidah Kulon Sepat No 221, Lakarsantri Surabaya, setiap panel partisi Sorepa Pro dibuat dengan standar kualitas tertinggi, mengandalkan material pilihan dan ketelitian dalam setiap prosesnya. Pemanfaatan material seperti Hollow Frame 5x5 dan Frame Aluminium 105 mm memastikan kekuatan struktural yang maksimal. Setelah produksi selesai, panel-panel partisi dikirim ke lokasi proyek.
 
 Puncaknya adalah tahap instalasi. Di sinilah keunggulan teknisi Pireki benar-benar terlihat. Pemasangan partisi geser bukanlah pekerjaan yang bisa dilakukan sembarangan; ia membutuhkan keahlian khusus dan pengalaman yang luas. Tim teknisi kami akan memastikan setiap panel, setiap rel, dan setiap komponen mekanis terpasang dengan akurat. Pengujian fungsional, seperti pergerakan stucking dua roda dan pengoperasian box penyimpanan, akan dilakukan untuk menjamin sistem berjalan lancar. Seluruh proses ini dirancang untuk memberikan hasil akhir yang optimal, di mana fungsionalitas dan estetika bekerja secara harmonis. Kami memahami bahwa setiap detail kecil memiliki dampak besar pada keseluruhan fungsionalitas dan kepuasan pelanggan. Karenanya, kami berkomitmen untuk tidak pernah berkompromi dengan kualitas.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Geser Tanpa Finishing di Tanimas
+
+### Apa spesifikasi partisi Sorepa Pro yang dipasang di Tanimas?
+
+Hollow frame 5x5 dan frame aluminium 105 mm, panel multiplek atau MDF 9/12 mm, rockwool 80 kg/m3, sistem stucking 2 roda dengan box penyimpanan.
+
+### Kenapa memilih partisi tanpa finishing?
+
+Memberi fleksibilitas desain bagi tim interior Tanimas untuk memilih HPL, wallpaper, atau kain fabrik kemudian, sekaligus memisahkan biaya produksi panel dari biaya finishing sehingga anggaran lebih terkendali.
+
+### Bagaimana panel digeser dan disimpan di Tanimas?
+
+Panel dapat digeser lalu disimpan rapi di dalam box khusus yang terintegrasi dengan dinding, sehingga tidak ada panel yang menghalangi pandangan atau sirkulasi saat ruang dibuka.

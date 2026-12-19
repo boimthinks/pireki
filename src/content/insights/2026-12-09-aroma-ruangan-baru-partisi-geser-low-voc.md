@@ -47,6 +47,13 @@ Lem yang dipakai juga memengaruhi. Lem berbasis air mengeluarkan aroma lebih rin
 
 Kalau spesifikasi proyek menyebutkan persyaratan kualitas udara dalam ruangan, sebaiknya sampaikan sejak tahap penawaran agar bahan yang dipakai sesuai.
 
+| Sumber aroma | Penyebab | Cara mengurangi |
+|---|---|---|
+| Lem perekat | Menguap selama masa pengerasan di dalam rongga panel | Pilih lem berbasis air dan beri waktu curing |
+| Cat dan pelapis permukaan | Menambah aroma selama penguapan | Pilih finishing dengan kandungan senyawa organik rendah |
+| Karet seal baru | Bau khas dalam jumlah kecil | Bersihkan permukaan dan seal dengan kain lembap |
+| Sirkulasi AC | Udara yang sama berputar berulang kali | Buka jendela atau atur AC mengambil udara segar lebih banyak |
+
 ## Masa curing yang perlu dijadwalkan
 
 Masa curing adalah waktu yang dibutuhkan material untuk stabil setelah dipasang.
@@ -138,3 +145,25 @@ Letakkan wadah penyerap aroma alami seperti arang atau soda kue di sudut ruangan
 Susun ulang jadwal rapat agar rapat panjang tidak dilakukan pada hari pertama ruangan dipakai. Beri waktu beberapa hari untuk ruangan beradaptasi.
 
 Untuk proyek yang membutuhkan kualitas udara baik sejak hari pertama, pilihan bahan rendah emisi dan jadwal curing yang cukup adalah dua hal yang sebaiknya masuk dalam perencanaan. Keduanya lebih murah daripada memindahkan kegiatan setelah serah terima.
+
+## Pertanyaan yang Sering Diajukan Seputar Aroma Ruangan Baru Partisi Geser
+
+### Dari mana asal aroma ruangan baru setelah partisi dipasang?
+
+Dari lem perekat, cat atau pelapis permukaan, dan karet seal baru yang menguap secara lambat di dalam rongga panel. Pada ruangan ber-AC dengan pergantian udara rendah, senyawa itu menumpuk dan terasa mengganggu.
+
+### Berapa lama masa curing partisi geser?
+
+Biasanya beberapa hari sampai dua minggu, tergantung kelembapan, suhu, dan jenis bahan. Pada ruangan dengan kelembapan tinggi, masa curing lebih panjang.
+
+### Bagaimana mengurangi aroma pada ruangan ber-AC?
+
+Buka jendela dan pintu setiap pagi selama beberapa hari pertama meskipun AC menyala. Untuk ruangan tanpa jendela, pastikan sistem ventilasi mengambil udara segar, atau pasang exhaust sementara.
+
+### Apakah aroma ruangan baru berbahaya?
+
+Senyawa yang mudah menguap dalam kadar kecil bukan racun berbahaya. Namun kalau muncul iritasi mata, sesak, atau pusing berat yang berulang, ruangan sebaiknya dihentikan pemakaiannya sementara dan diperiksa.
+
+### Apakah penyaring udara bisa menggantikan ventilasi?
+
+Tidak. Penyaring karbon aktif hanya menangkap sebagian senyawa dan yang jenuh justru tidak bekerja. Ventilasi tetap menjadi cara utama membuang senyawa dari ruangan.

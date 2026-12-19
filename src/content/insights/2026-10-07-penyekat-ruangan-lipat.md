@@ -85,3 +85,25 @@ Penyesuaian dengan fungsi ruang berjalan begini. Ruang kelas butuh redam ringan 
 - Konsultasi gratis tanpa komitmen sebelum pemesanan.
 
 Dari sekian banyak proyek yang sudah kami kerjakan di berbagai kota, sistem lipat kerap menjadi jawaban paling efisien untuk ruang publik dan pendidikan. Ia mengorbankan sedikit akustik demi harga dan keringanan yang sulit ditawar untuk bukaan menengah.
+
+## Pertanyaan yang Sering Diajukan Seputar Penyekat Ruangan Lipat Samowa Lipat vs Nice Partition
+
+### Apa beda Samowa Lipat dan Nice Partition?
+
+Samowa Lipat memakai glasswool 30 kg/m3 sehingga semi redam dan memakai rel serta roda di bagian atas, sedangkan Nice Partition tidak memakai peredam dan memakai rel serta roda atas sekaligus bawah untuk stabilitas ekstra.
+
+### Berapa estimasi biaya untuk bukaan 6 x 3 meter?
+
+Dengan luas panel 18 m2 dan harga referensi, Samowa Lipat sekitar Rp 36.000.000 dan Nice Partition sekitar Rp 29.700.000. Angka itu estimasi awal, belum termasuk pengiriman, pemasangan, dan penyesuaian seperti finishing HPL atau struktur tambahan untuk bukaan di atas 3 meter.
+
+### Apakah keduanya bisa meredam suara ruang rapat?
+
+Keduanya tidak diklaim dengan angka desibel. Samowa Lipat hanya semi redam dan Nice Partition tanpa peredam. Untuk privasi suara rapat yang penuh, pilih lini geser Sorepa dengan rockwool.
+
+### Kenapa Nice Partition butuh perhatian pada kerataan lantai?
+
+Karena Nice Partition memakai rel bawah. Lantai yang tidak rata membuat roda terseret saat dilipat, sehingga tim perlu melakukan survey leveling sebelum fabrikasi.
+
+### Apakah produk Pireki punya dokumen untuk pengadaan instansi?
+
+Ya. Produk Pireki memiliki NIB dengan KBLI 16621, TKDN dari Kementerian Perindustrian, dan merek terdaftar PIREKI dengan nomor IDM000746833.

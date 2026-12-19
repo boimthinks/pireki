@@ -90,3 +90,25 @@ Sebelum menandatangani berita acara, periksa empat hal berikut:
 Rekomendasinya sederhana. Ukur dimensi opening dengan presisi, hitung kekuatan struktur dak gedung, lalu tentukan seberapa tinggi privasi suara yang dibutuhkan ruangan. Sorepa untuk ruang yang menuntut kedap suara sunyi, Samowa untuk semi-redam, dan Nice untuk pembatas visual ekonomis.
 
 Sorepa menang dalam pengendalian suara karena sistem geser mandiri menghilangkan engsel dan menekan karet perimeter secara mekanis ke lantai serta plafon. Nice tetap berguna sebagai pembatas visual murah, bukan penyekat akustik. Konsultasikan dimensi dan struktur dak gedung Anda ke tim Pireki untuk mendapatkan rekomendasi tipe yang tepat.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Sorepa vs Nice Partition
+
+### Apa beda utama Sorepa dan Nice Partition?
+
+Sorepa memakai sistem geser mandiri (stacking) dengan retractable jack seal atas-bawah, rockwool 80 kg/m3, dan peredaman hingga 60 dB. Nice Partition memakai sistem lipat engsel dengan grendel tanam, tanpa peredam, dan berfungsi sebagai pembatas visual.
+
+### Kenapa Sorepa butuh struktur gantungan balok WF?
+
+Karena panelnya berat dan beban terpusat pada rel gantung atas tanpa rel lantai. Struktur balok gantung di atas plafon harus dihitung agar defleksi tidak melewati toleransi L/500, terutama pada bentang lebar seperti aula 12 meter.
+
+### Berapa estimasi biaya tiap tipe?
+
+Nice Partition sekitar Rp 1.650.000 per m2 dan Samowa Lipat sekitar Rp 2.000.000 per m2. Sorepa masuk kategori premium dan angka pastinya dihitung setelah survei karena bergantung finishing, struktur gantungan, dan kondisi elevasi dak beton ke plafon.
+
+### Apa yang dicek saat serah terima partisi geser?
+
+Presisi struktur (defleksi trek tidak melewati L/500), uji operasional roda bearing nylon dan jack seal, uji akustik dengan speaker pink-noise 85 dBA lalu ukur kebocoran di ruang sebelah, serta kelengkapan garansi dan suku cadang roda roller dan karet seal.
+
+### Kapan sebaiknya memilih Sorepa dan kapan Nice?
+
+Sorepa untuk ruang yang menuntut kedap suara sunyi, Samowa untuk semi-redam, dan Nice untuk pembatas visual ekonomis pada ruang yang tidak menuntut privasi akustik.

@@ -93,6 +93,14 @@ Di Gedung Petrokimia Gresik, kebutuhan ruang rapat yang tidak saling mengganggu 
 
 Sebaliknya, pada aula sekolah atau balai desa, kami justru sering menyarankan tipe lipat dengan peredam 30 kg/m3. Bukan karena lebih murah, tetapi karena kegiatan di dalamnya tidak menuntut pemisahan suara penuh. Memaksakan panel akustik tinggi di ruang seperti ini hanya menambah biaya tanpa manfaat yang dirasakan.
 
+| Produk | Densitas peredam | Ketebalan panel | Catatan |
+|---|---|---|---|
+| Sorepa Pro | Rockwool 80 kg/m3 | Panel lebih tebal | Peredaman tertinggi di lini produksi |
+| Sorepa Prima | Rockwool 60 kg/m3 | 12 mm | Tetap diklaim meredam hingga 60 dB pada pemasangan yang benar |
+| Samowa Persection | 30 kg/m3 | 9 mm | Kelas menengah, tidak menyebut angka dB |
+| Samowa Lipat | Glasswool 30 kg/m3 | 9 mm | Kelas menengah, tidak menyebut angka dB |
+| Nice Partition | Tanpa peredam | Inti kayu meranti berongga | Untuk kebutuhan yang tidak menuntut akustik |
+
 ## Yang sebaiknya ditanyakan sebelum memilih
 
 Supaya tidak terjebak pada angka di brosur, ada beberapa hal yang lebih berguna untuk ditanyakan.
@@ -102,3 +110,21 @@ Tanyakan berapa ketebalan panel dan berapa lapis pelat permukaannya. Tanyakan ba
 Setelah empat pertanyaan itu terjawab, barulah angka densitas punya tempat. Ia menjadi salah satu bagian dari sistem, bukan satu-satunya ukuran kualitas.
 
 Kami sendiri lebih nyaman menjelaskan kombinasi yang kami pakai daripada menjanjikan angka tertinggi. Kombinasi yang jujur bisa diperiksa, diuji, dan dipertanggungjawabkan saat panel sudah terpasang.
+
+## Pertanyaan yang Sering Diajukan Seputar Rockwool 60 vs 100 kg/m3
+
+### Apakah rockwool 100 kg/m3 lebih baik untuk partisi geser?
+
+Belum tentu. Penawaran yang menyebut 100 kg/m3 tetapi tetap memakai rel dan roda standar tidak konsisten, karena panel seberat itu menambah beban struktur. Angka tertinggi di lini produksi kami adalah 80 kg/m3 pada Sorepa Pro.
+
+### Berapa densitas peredam tiap tipe partisi Pireki?
+
+Sorepa Pro memakai rockwool 80 kg/m3, Sorepa Prima 60 kg/m3, Samowa Persection 30 kg/m3, Samowa Lipat memakai glasswool 30 kg/m3, dan Nice Partition tanpa peredam karena intinya kayu meranti berongga.
+
+### Faktor apa yang sering lebih menentukan daripada densitas?
+
+Kerapatan seal di keliling panel, penutupan jalur di atas rel, dan ketebalan atau massa pelat permukaan. Panel 60 kg/m3 dengan seal rapat bisa lebih kedap daripada panel 80 kg/m3 yang seal bawahnya tidak menekan penuh.
+
+### Bagaimana cara memeriksa isi panel tanpa merusak?
+
+Timbang satu panel dan bandingkan dengan perhitungan volume dikali densitas, periksa lewat lubang akses yang memang ada, buka satu panel contoh di workshop sebelum pengiriman, atau periksa saat panel dibongkar untuk perbaikan. Jangan melubangi panel sendiri.

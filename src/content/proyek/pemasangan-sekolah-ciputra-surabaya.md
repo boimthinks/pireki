@@ -37,6 +37,15 @@ Pemilihan rel atas dengan sistem geser satu persatu adalah langkah cerdas yang m
 Partisi geser tipe SOREPA telah membuktikan kegunaannya di berbagai lingkungan. Dengan spesifikasi yang dapat disesuaikan dan keunggulan teknis yang dimilikinya, partisi ini cocok digunakan di berbagai sektor, mulai dari ruang meeting hingga convention center. Keindahan partisi geser ini tidak hanya terletak pada rancangannya yang elegan, tetapi juga pada kemampuannya untuk beradaptasi dengan berbagai kebutuhan ruang. Mari kita lihat bagaimana partisi ini memancarkan keindahan di berbagai konteks penggunaan.
 
 https://www.youtube.com/watch?v=Rjv0CWrCeQM&ab_channel=hermanfelani
+| Komponen | Spesifikasi Sorepa | Fungsi |
+|---|---|---|
+| Rangka | Besi hollow 5x5 cm berlapis cat meni | Fondasi kokoh dan tahan lama |
+| Peredam suara | Rockwool di bagian terdalam | Menyerap kebisingan dan memberi privasi |
+| Mekanik | Jack contact device atas dan bawah | Mengunci panel saat menutup |
+| Panel | Multiplek, MDF, atau particle board 12 mm | Daya tahan terhadap penggunaan sehari-hari |
+| Rel | Rel aluminium, sistem geser satu per satu | Operasional panel lancar dan ringan |
+| Finishing | HPL, wallpaper, kain fabric (ateja) | Menyesuaikan desain interior ruangan |
+
 ## **Proyek Pemasangan di Sekolah Ciputra Surabaya**
 
 Dalam konteks pendidikan, aspek keamanan dan privasi di ruang kelas sangat penting. Partisi geser tipe SOREPA memberikan solusi elegan untuk menciptakan ruang yang aman dan pribadi di dalam kelas. Siswa dan guru dapat dengan nyaman fokus pada proses pembelajaran tanpa terganggu oleh gangguan dari ruangan sebelah. Dengan kemampuan untuk mengubah ukuran ruangan dengan mudah, guru dapat menyesuaikan tata letak kelas untuk mendukung metode pengajaran tertentu atau kegiatan kelompok. Keamanan dan privasi di ruang kelas menciptakan lingkungan yang mendukung pembelajaran yang efektif.
@@ -52,3 +61,17 @@ Secara keseluruhan, proyek pemasangan partisi geser tipe SOREPA di Sekolah Ciput
 
 
 Melalui penerapan partisi geser tipe SOREPA, Sekolah Ciputra Surabaya membuktikan bahwa inovasi dalam desain ruang dapat membawa perubahan positif yang signifikan dalam pengalaman belajar. Proyek ini membangun pondasi untuk ruang pembelajaran yang adaptif, kreatif, dan mendukung perkembangan integral siswa.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Geser di Sekolah Ciputra Surabaya
+
+### Apa saja komponen teknis partisi Sorepa yang dipasang?
+
+Besi hollow 5x5 cm berlapis cat meni sebagai rangka, rockwool sebagai peredam suara, jack contact device atas dan bawah, panel multiplek atau MDF 12 mm, rel aluminium dengan sistem geser satu per satu, serta pilihan finishing HPL, wallpaper, atau kain fabric.
+
+### Apa manfaat partisi geser bagi ruang kelas sekolah?
+
+Ruang kelas menjadi fleksibel dan bisa diatur ulang sesuai metode pengajaran, sekaligus memberi privasi dan peredaman suara agar siswa lebih fokus belajar.
+
+### Apakah partisi bisa dipakai untuk acara sekolah?
+
+Bisa. Partisi dapat digeser dengan cepat untuk membuat ruang seminar, pertunjukan, atau pertemuan orang tua dan guru, sehingga pemanfaatan ruang sekolah lebih optimal.

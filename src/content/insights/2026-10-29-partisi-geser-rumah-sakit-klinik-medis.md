@@ -88,3 +88,21 @@ Bagi konsultan perencana arsitektur rumah sakit, pejabat pembuat komitmen, dan t
 Pastikan spesifikasi teknis mencantumkan sistem gantung atas tanpa komponen rel tanam di lantai demi menjamin keselamatan brankar. Verifikasi keberadaan mekanisme kontak mekanik jack seal pada sisi atas dan bawah setiap daun pintu. Mintalah sertifikasi material resmi dan legalitas produsen, termasuk kepemilikan sertifikat Tingkat Komponen Dalam Negeri (TKDN). Pastikan pula jenis finishing permukaan adalah lembaran non-porous yang mudah disterilisasi cairan disinfektan harian.
 
 Berkaca dari pengalaman mendampingi proyek-proyek di berbagai sektor sejak 2008, Pireki siap memberikan layanan konsultasi teknis, survei pengukuran opening pintu di lokasi, hingga pengiriman dan supervisi pemasangan ke seluruh kota di Indonesia. Hubungi kami melalui WhatsApp di 0823-7673-7701 atau kunjungi situs resmi pireki.id untuk mewujudkan tata ruang fasilitas kesehatan yang aman, higienis, dan terpercaya.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Geser Rumah Sakit dan Klinik
+
+### Kenapa partisi geser di fasilitas medis tidak boleh memakai rel lantai?
+
+Tonjolan atau ceruk rel di lantai mengganggu lalu lintas brankar, kursi roda, ranjang rawat inap elektrik, dan tiang infus dorong. Selain itu ceruk rel menampung debu dan cairan yang sulit dibersihkan sehingga berpotensi menjadi sumber kontaminasi silang.
+
+### Bagaimana partisi Sorepa meredam suara percakapan medis?
+
+Panel berisi rockwool 60 kg/m3 hingga 80 kg/m3 dalam rongga berketebalan total 8 cm, ditutup sistem perapat ganda dan jack seal mekanis atas-bawah, sehingga mampu meredam kebisingan hingga 60 desibel.
+
+### Finishing apa yang cocok untuk ruang tindakan dan poli?
+
+HPL non-porous atau pelapis vinyl medis khusus yang tidak menyerap cairan, tahan goresan ringan, dan tidak pudar saat diseka disinfektan seperti alkohol 70 persen, hidrogen peroksida, klorin, atau amonium kuaterner. Finishing kain atau wallpaper tekstil tidak dianjurkan untuk ruang tindakan.
+
+### Bagaimana pemasangan di rumah sakit yang tetap beroperasi?
+
+Panel difabrikasi off-site di pabrik Surabaya dan workshop Gresik, lalu dikirim siap rakit. Instalasi struktur gantungan dan perakitan panel dijadwalkan pada jam operasional rendah atau malam hari untuk meminimalkan debu dan kebisingan.

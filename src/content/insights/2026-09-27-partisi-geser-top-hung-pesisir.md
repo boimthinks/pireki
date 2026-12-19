@@ -104,3 +104,25 @@ Baris ketiga punya alasan teknis. Jalur rambat suara yang paling sering kami tem
 Partisi geser di pesisir tidak rusak karena satu sebab besar. Ia rusak karena tiga hal kecil yang biasanya baru terlihat setelah dua atau tiga tahun: poros roda yang mulai berkarat, braket yang lapisan pelindungannya habis, dan panel multiplek yang mengembang lalu mengikis sisi rel.
 
 Ketiganya bisa diperiksa sebelum lantai dan plafon ditutup, dan lebih mudah dicek daripada diperbaiki. Kalau proyek Anda berada di wilayah pesisir, atau di gedung dengan kelembapan tinggi yang tidak stabil, kirimkan denah atau foto lokasi ke tim kami. Kami bantu menghitung kebutuhan struktur rel, memilih material sesuai kondisi iklim, dan menyusun daftar periksa khusus untuk proyek Anda. Hubungi WhatsApp 0823-7673-7701 atau buka pireki.id untuk konsultasi gratis.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Geser Top-Hung di Wilayah Pesisir
+
+### Mengapa partisi geser di pesisir cepat rusak?
+
+Karena tiga titik kecil yang jarang dilihat: poros roda di dalam trolley mulai berkarat, lapisan pelindung braket dan sambungan rel habis, dan panel multiplek mengembang lalu mengikis sisi rel.
+
+### Kenapa rel dipilih dari aluminium di lokasi pesisir?
+
+Karena aluminium menahan korosi di lingkungan lembap dekat pantai dan lebih ringan sehingga beban ke roda, braket, dan struktur gedung lebih kecil. Contohnya rel ekstrusi aluminium 2 roda yang dipakai di Ayola Signature Ocarina Batam dan MTsN 1 Kepulauan Mentawai.
+
+### Apakah rel top-hung boleh disambungkan ke plafon gypsum?
+
+Tidak. Rel membawa seluruh bobot panel termasuk beban dorong saat digeser, sedangkan plafon gypsum tidak dirancang untuk itu. Rel harus disambungkan ke struktur beton utama gedung memakai rangka baja khusus, seperti di Fakultas Pertanian UPN Veteran Jawa Timur.
+
+### Apa yang perlu diperiksa saat serah terima di lokasi pesisir?
+
+Poros roda (bunyi berpasir), braket dan sambungan rel (noda berkarat), celah cahaya antar panel saat terkunci, tekanan seal atas-bawah, gerakan ringan panel, dan kesejajaran level antar panel dari ujung ke ujung.
+
+### Apa material inti panel Sorepa dan berapa densitasnya?
+
+Sorepa Pro memakai rockwool 80 kg/m3 dengan multiplek atau MDF 12 mm plus sheet foam 3 mm, Sorepa Prima dan ST-100 rockwool 60 kg/m3, Sorepa rockwool 60 kg/m3, dan Samowa Persection rockwool 30 kg/m3; rockwool tidak menyerap air, sedangkan multiplek justru peka kelembapan.

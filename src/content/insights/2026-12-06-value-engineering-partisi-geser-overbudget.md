@@ -57,6 +57,12 @@ Struktur penggantung jangan dikurangi asal-asalan. Rel, braket, dan titik angkur
 
 Kerapatan pemasangan jangan dipangkas dengan mempercepat kerja. Penutupan rongga di atas rel dan penyetelan panel yang tepat waktu adalah pekerjaan yang sering dipercepat di akhir proyek, dan di situlah kebocoran suara biasanya muncul.
 
+| Skema | Susunan zona | Kisaran biaya | Catatan |
+|---|---|---|---|
+| Skema A | Sorepa Prima di seluruh bidang 48 m2 | Sekitar Rp127 juta, dari harga referensi Rp2.650.000 per m2 | Fungsi peredaman merata di semua bentang |
+| Skema B | Sorepa Prima di bentang utama 7 m, Samowa Lipat di bentang samping 5 m | Turun sekitar Rp20 juta dari Skema A | Fungsi bentang utama tetap terjaga |
+| Skema C | Sorepa Pro di bentang utama, Samowa Lipat di sisanya | Paling mahal dari ketiganya | Untuk ruang utama dengan acara berpengeras suara besar |
+
 ## Contoh perbandingan skema biaya
 
 Untuk menggambarkan cara berpikirnya, ambil ruang serbaguna dengan bentang dua belas meter dan tinggi empat meter, sehingga luas bidang sekitar empat puluh delapan meter persegi.
@@ -100,3 +106,21 @@ Pada proyek di lingkungan kampus yang kami tangani, misalnya, ruang seminar bias
 Sebaliknya, pada proyek bank dan kantor swasta, anggaran bukan hambatan utama. Yang sering menjadi masalah justru waktu. Di proyek seperti ini, value engineering lebih banyak diarahkan pada pilihan finishing yang cepat diproduksi, bukan pada penurunan tipe.
 
 Kedua pola menunjukkan satu hal. Value engineering adalah pekerjaan menyesuaikan kebutuhan dengan anggaran, dan kebutuhan tiap jenis gedung berbeda.
+
+## Pertanyaan yang Sering Diajukan Seputar Value Engineering Partisi Geser
+
+### Apa beda pemangkasan anggaran dan value engineering?
+
+Pemangkasan berfokus pada angka di baris terakhir, barang diganti lebih murah tanpa memeriksa akibatnya. Value engineering memulai dari fungsi yang benar-benar dibutuhkan ruangan, lalu mencari susunan biaya paling efisien untuk mencapainya.
+
+### Bagian apa yang tidak boleh dipotong saat menekan anggaran partisi?
+
+Mekanisme kunci, seal, struktur penggantung, dan kerapatan pemasangan. Menghapus jack membuat seal tidak bisa menekan penuh, seal murah tanpa pengujian tidak kembali ke bentuk awal, dan struktur gantung yang dikurangi berisiko gagal menahan beban panel.
+
+### Cara paling efektif menekan biaya tanpa menurunkan mutu?
+
+Membagi tipe partisi per zona, memperkecil cakupan tanpa mengubah mutu di bentang utama, dan menyederhanakan finishing misalnya dengan cat warna solid. Mencampur tipe dalam satu proyek sering lebih hemat daripada menurunkan semua ruang ke tipe terendah.
+
+### Kapan menurunkan tipe partisi justru jawaban yang benar?
+
+Kalau fungsinya memang tidak menuntut peredaman tinggi, misalnya ruangan dipakai bergantian untuk kegiatan yang tidak bersamaan, gedung dengan kegiatan dominan berisik, atau ruangan yang akan direnovasi total dalam waktu dekat.

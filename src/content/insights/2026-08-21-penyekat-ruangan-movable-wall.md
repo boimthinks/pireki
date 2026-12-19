@@ -54,3 +54,25 @@ Movable wall merupakan investasi jangka panjang bernilai tinggi. Agar performa r
 - **Pengecekan Karet Rubber Seal**: Periksa elastisitas karet peredam di sisi samping dan bawah panel. Karet yang bersih memastikan kerapatan udara tetap presisi saat jack mekanik diaktifkan.
 - **Pengoperasian Mekanik yang Benar**: Putar poros jack mekanik sesuai arah putaran standar tanpa memaksakan tekanan melebihi batas, guna menjaga keawetan roda gigi internal.
 - **Pembersihan Permukaan Finishing**: Lap panel berlapis HPL, kain (cotton sheet), atau wallpaper dengan kain mikrofiber lembap tanpa cairan pembersih berbahan kimia keras.
+
+## Pertanyaan yang Sering Diajukan Seputar Penyekat Ruangan Movable Wall
+
+### Apa beda sistem geser persection dan sistem lipat folding?
+
+Sistem persection menggerakkan setiap panel secara mandiri di rel atas tanpa saling terhubung engsel, lalu seluruh panel disimpan di ceruk samping. Sistem lipat menghubungkan antar-panel dengan engsel kupu-kupu sehingga bergerak akordeon dan praktis untuk bukaan sedang.
+
+### Apakah movable wall membutuhkan rel di lantai?
+
+Tidak. Kedua sistem memakai rel gantung atas (top hung) tanpa rel tanam di lantai, sehingga permukaan marmer atau karpet tetap rata dan bebas hambatan tersandung.
+
+### Tipe movable wall apa yang cocok untuk ruang kelas dan kantor?
+
+Samowa Persection dan Samowa Lipat dengan rangka hollow besi 4x4, panel 6 cm, dan glasswool 30 kg/m3 untuk kelas menengah semi redam, atau Nice Partition tanpa insulasi untuk kantor, toko, dan hunian.
+
+### Untuk ballroom dan studio, tipe mana yang dipakai?
+
+Sorepa Pro atau Sorepa ST-100 dengan rangka hollow besi 5x5, panel 8 cm multiplek 12 mm, rockwool 60 kg/m3, jack mekanik atas-bawah, dan redaman hingga 60 dB.
+
+### Bagaimana cara merawat rel dan karet peredam movable wall?
+
+Bersihkan kotoran di rel aluminium atas secara berkala tanpa oli atau gemuk kental berlebih agar putaran bearing roda tidak tersendat, lalu periksa elastisitas karet rubber seal di sisi samping dan bawah panel.

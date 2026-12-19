@@ -26,6 +26,14 @@ Setiap substitusi tersebut memang menurunkan harga beberapa persen. Dikumpulkan 
 
 Pengalaman menangani proyek perbaikan di berbagai kota menunjukkan pola yang berulang. Berikut bagian yang paling sering dikorbankan demi menurunkan harga.
 
+| Komponen | Spesifikasi layak | Yang diganti pada penawaran murah | Akibat |
+|---|---|---|---|
+| Roda dan bearing | Roda nylon heavy duty berbearing | Roda plastis polos tanpa bearing | Mengeras, retak, panel terseret dan membentuk rel |
+| Jack mekanik | Jack mekanik atas-bawah | Grendel biasa satu titik | Celah bawah terbuka, klaim kedap suara tidak nyata |
+| Insulasi inti | Rockwool densitas tinggi | Glasswool tipis atau rongga kosong | Suara diteruskan, brosur hanya menulis terisi isolasi |
+| Rangka | Hollow 5x5 | Hollow 4x4 lebih tipis | Struktur kurang kaku |
+| Rel dan braket | Rel aluminium dengan braket rapat | Rel tipis dan braket jarang | Rel melengkung di titik stacking, panel keluar jalur |
+
 ### Roda dan bearing
 
 Roda adalah komponen yang paling sering bekerja. Setiap kali panel digeser, roda menanggung beban panel seutuhnya. Roda nylon heavy duty dengan bearing berputar halus bertahun-tahun. Roda plastis tanpa bearing mengeras, retak, lalu berhenti berputar. Panel yang digeser dengan roda mati akan terseret, dan rel yang terseret cepat berubah bentuk.

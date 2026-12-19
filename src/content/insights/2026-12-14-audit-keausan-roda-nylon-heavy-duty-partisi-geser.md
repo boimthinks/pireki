@@ -25,6 +25,13 @@ Di bagian dalam, keausan terjadi pada bearing. Pelumas yang semula mengisi celah
 
 Roda nylon yang aus juga cenderung tidak lagi berputar penuh. Ia terseret di sepanjang rel. Gesekan inilah yang kemudian membuat bagian tepi rel tergores dan lama-lama mengurangi ketebalan profil aluminium.
 
+| Kondisi roda | Tanda yang terlihat | Tindakan yang disarankan |
+|---|---|---|
+| Bersih dan sehat | Berputar halus tanpa bunyi, panel ringan digeser | Cukup pembersihan rel berkala |
+| Mulai aus atau kotor | Bunyi berdesir atau decit, tenaga tarik bertambah | Bersihkan alur rel, periksa permukaan roda |
+| Aus cekung atau bearing kasar | Alur roda cekung saat diraba, putaran tidak bebas | Ganti satu set per trolley |
+| Retak atau terseret di rel | Roda tidak berputar, rel tergores | Ganti roda dan periksa kondisi rel |
+
 ## Tiga penyebab yang paling sering ditemui
 
 Penyebab pertama adalah beban tidak seimbang antara trolley depan dan belakang. Panel yang titik beratnya tidak simetris membuat trolley di sisi yang lebih berat menerima porsi beban lebih besar. Roda di sisi itu aus lebih cepat, sementara roda di sisi lain masih dalam kondisi baik.
@@ -104,3 +111,21 @@ Audit sebaiknya dijadwalkan pada bulan yang relatif sepi acara. Pada hotel, ini 
 Hasil audit sebaiknya disimpan bersama dokumen serah terima awal. Ketika terjadi klaim garansi atau perencanaan anggaran pemeliharaan tahun berikutnya, catatan ini menjadi dasar yang jelas.
 
 Kalau Anda mengelola ballroom atau gedung serbaguna dan belum pernah melakukan audit roda, mulailah dari pencatatan sederhana. Ukur tenaga tarik di tiga titik tiap jalur, foto kondisi roda, dan simpan bertanggal. Setelah dua kali pengukuran, polanya akan terlihat sendiri.
+
+## Pertanyaan yang Sering Diajukan Seputar Audit Roda Nylon Partisi Geser
+
+### Berapa sering audit roda nylon partisi geser perlu dilakukan?
+
+Untuk ballroom hotel dengan operasional harian, audit ringan setiap bulan dan audit menyeluruh setiap enam bulan sudah memadai. Untuk gedung serbaguna yang dipakai dua sampai tiga kali seminggu, audit menyeluruh setiap sembilan sampai dua belas bulan biasanya cukup.
+
+### Kenapa mengganti satu roda saja justru mempercepat kerusakan?
+
+Roda baru berdiameter sedikit lebih besar dari roda lama yang sudah aus, sehingga menanggung beban lebih dulu dan aus lebih cepat. Beban lalu berpindah bolak-balik. Ganti satu set per trolley, bukan satu roda saja.
+
+### Apakah bunyi berdesir pada partisi geser selalu berarti roda harus diganti?
+
+Tidak. Kalau penyebabnya debu di alur rel, pembersihan dan pelumasan ringan sudah cukup. Penggantian dilakukan bila alur roda sudah cekung, bearing berputar kasar atau berbunyi, roda retak, atau roda terseret di rel.
+
+### Bisakah kebocoran suara muncul padahal roda belum benar-benar rusak?
+
+Bisa. Roda yang tidak berputar halus membuat panel ditarik dengan tenaga lebih besar sehingga panel sedikit terangkat atau bergeser, seal tidak menekan merata, lalu muncul celah beberapa milimeter. Periksa roda, rel, dan jack sebelum menyimpulkan panel perlu diganti.

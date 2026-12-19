@@ -85,6 +85,13 @@ Karena itu penggantian dilakukan satu set per panel, mencakup seal vertikal di k
 
 Untuk partisi yang lebih dari delapan tahun, ada komponen pendamping yang perlu diperiksa bersamaan, yaitu bantalan roda dan karet peredam getaran di titik sangkut rel. Keduanya menua dengan ritme yang mirip. Mengganti seal lebih dulu lalu roda beberapa bulan kemudian berarti panel harus dibuka dua kali.
 
+| Jalur bocor | Letak | Jenis suara yang paling mudah lolos |
+|---|---|---|
+| Bawah panel | Celah sepanjang bentang di bawah panel | Frekuensi rendah seperti suara pria dewasa dan dentuman kursi |
+| Pertemuan vertikal antar panel | Profil aluminium dan seal kecil antar panel | Suara merambat lewat garis sambungan |
+| Tepi panel ke dinding atau pilar | Panel terakhir di setiap bentang | Jalur dengan tekanan jack terbesar |
+| Atas, tepat di bawah rel gantung | Seal atas yang getas dan rongga plafon terbuka | Jalur tersulit ditutup |
+
 ## Praktik lapangan dari proyek yang sudah berjalan lama
 
 Dari proyek-proyek awal yang kami kerjakan, pola perawatannya cukup jelas.
@@ -118,3 +125,25 @@ Pada kondisi ini, pemeriksaan perlu sampai ke inti panel. Panel yang bagian dala
 Sebaliknya, kalau panel masih utuh dan seal memang satu-satunya yang menua, penggantian set seal adalah perbaikan yang paling masuk akal. Panel dipertahankan, biaya jauh lebih kecil, dan performa bisa kembali mendekati kondisi awal.
 
 Perbedaan antara dua kondisi ini tidak bisa ditebak dari luar. Karena itu kami biasanya meminta foto close-up bagian bawah panel, tepi vertikal, dan bagian dalam bekas rembesan air sebelum memberi perkiraan.
+
+## Pertanyaan yang Sering Diajukan Seputar Karet Seal Partisi Geser Getas
+
+### Kenapa karet seal partisi geser cepat getas di gedung tropis?
+
+Paparan sinar matahari langsung, cairan pembersih yang menyemprot ke bagian bawah panel tanpa dikelap, dan debu yang mengeras di lipatan seal mempercepat hilangnya pemlastis. Siklus suhu antara AC yang menyala siang dan mati malam juga mempercepat penuaan.
+
+### Apa tanda karet seal sudah tidak bekerja?
+
+Karet terasa keras seperti plastik saat ditekan dan tidak cepat kembali, tepi retak halus, warna berubah keabu-abuan atau kecoklatan, ujung seal lepas dari alur aluminium, dan muncul bunyi berdecit saat panel ditutup.
+
+### Apakah seal getas langsung membuat suara bocor?
+
+Seal getas membuka beberapa jalur kecil sekaligus: bawah panel, pertemuan vertikal antar panel, tepi panel ke dinding atau pilar, dan bagian atas di bawah rel gantung. Satu jalur kecil saja sudah cukup membuat beda terdengar.
+
+### Kapan cukup mengganti seal dan kapan panel perlu dipikir ulang?
+
+Kalau panel masih utuh dan hanya seal yang menua, penggantian satu set seal per panel sudah cukup. Kalau panel berumur lebih dari sepuluh tahun dan intinya pernah basah sampai rockwool mengeras atau menggumpal, seal baru tetap meneruskan suara.
+
+### Bagaimana cara memperlambat penuaan karet?
+
+Hindari menyemprot cairan ke bagian bawah panel saat mengepel, lap lembut sampai kering, bersihkan debu di lipatan seal dengan kain kering setiap bulan, jangan simpan panel tumpukan di dekat sinar matahari langsung, dan jangan memakai pelumas berbasis minyak pada seal.

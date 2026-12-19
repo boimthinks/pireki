@@ -125,3 +125,25 @@ Beberapa hal yang perlu Anda pastikan sebelum memilih layout dan sistem partisi:
 Tim Pireki sudah terlibat dalam proyek dari Universitas Airlangga sejak 2015 sampai hunian POLRI dan BIN di IKN. Pengalaman belasan tahun itu membuat kami paham bahwa layout terbaik adalah yang mampu melayani perubahan kebutuhan tanpa harus merombak bangunan.
 
 Sudah siap merancang ruang rapat yang fleksibel dan fungsional? Tim Pireki siap membantu dari konsultasi layout, rekomendasi produk, hingga instalasi. Hubungi kami via WhatsApp di 0823-7673-7701 atau kunjungi pireki.id untuk informasi lebih lanjut.
+
+## Pertanyaan yang Sering Diajukan Seputar Layout U-Shape vs Hollow Square
+
+### Apa beda U-Shape dan Hollow Square?
+
+U-Shape menempatkan meja membentuk huruf U dengan satu sisi terbuka untuk pembicara atau layar, sehingga semua peserta menghadap satu arah. Hollow Square menutup keempat sisi meja dengan ruang kosong di tengah sehingga peserta saling berhadapan tanpa posisi kepala meja.
+
+### Layout mana yang lebih baik untuk presentasi?
+
+U-Shape, karena fokus presentasi tinggi dan semua peserta menghadap pembicara. Hollow Square lebih baik untuk curah pendapat karena kolaborasi peserta tinggi dan semua bisa saling melihat wajah.
+
+### Berapa kapasitas ideal masing-masing layout?
+
+U-Shape paling efektif untuk 8 sampai 20 orang; di atas jumlah itu peserta di ujung meja mulai sulit mengikuti. Hollow Square ideal untuk 8 sampai 16 orang.
+
+### Bagaimana kalau ruangan berbentuk tidak beraturan?
+
+Hollow Square lebih fleksibel terhadap bentuk ruangan karena simetris, dan bisa disesuaikan seperti trapesium Hollow Square di ruangan bersudut. U-Shape membutuhkan ruang memanjang dengan satu sisi bebas untuk pembicara.
+
+### Bagaimana cara menyediakan kedua layout di satu ruangan?
+
+Gabungkan meja modular yang bisa diatur ulang dengan partisi geser seperti Sorepa atau Samowa. Ruangan bisa dipakai U-Shape di pagi hari, dibuka untuk diskusi besar, lalu ditutup menjadi tiga ruang breakout; Sorepa Pro meredam suara hingga 60 dB agar dua rapat bersamaan tidak saling mengganggu.

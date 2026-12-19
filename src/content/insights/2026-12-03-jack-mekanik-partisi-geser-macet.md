@@ -35,6 +35,13 @@ Kelompok ketiga, tidak sejajar. Batang jack menekan lantai lewat sepatu kecil. K
 
 Ada penyebab keempat yang lebih jarang tetapi lebih serius, yaitu jack kehilangan tenaga karena ulirnya sudah aus. Pada kondisi ini, tuas berputar tetapi panel tidak naik penuh. Panel tetap bisa ditutup, hanya tidak rapat, dan suara mulai bocor dari bagian bawah.
 
+| Kelompok penyebab | Gejala | Penanganan |
+|---|---|---|
+| Kering | Putaran tuas makin berat, bunyi berdecit | Bersihkan dan beri pelumasan tipis pada ulir |
+| Kotor | Debu bercampur pelumas mengeras, ulir mengunci | Mekanisme dibuka, dibersihkan, dirakit ulang |
+| Tidak sejajar | Sepatu bawah menekan lantai dengan sudut, ulir cepat terluka | Periksa sepatu bawah dan kerataan lantai |
+| Ulir aus | Tuas berputar tetapi panel tidak naik penuh | Ganti komponen |
+
 ## Tanda sebelum benar-benar macet
 
 Rusak mendadak hampir tidak ada. Yang ada adalah penurunan bertahap yang diabaikan karena masih bisa dipakai.
@@ -100,3 +107,21 @@ Penggantian bagian jack layak dilakukan kalau ulir sudah terluka, batang bengkok
 Penggantian seluruh mekanisme layak kalau panel sudah lebih dari sepuluh tahun dan beberapa bagian aus sekaligus. Biaya penyesuaian satu per satu sering menyamai penggantian unit lengkap dengan umur pakai yang lebih panjang.
 
 Yang perlu dijelaskan kepada pengelola gedung, jack adalah komponen yang bekerja setiap hari dan punya umur pakai. Ia tidak dirancang untuk dipakai selamanya tanpa pemeriksaan. Menyediakan satu set suku cadang di gudang gedung untuk partisi yang jumlahnya banyak akan jauh lebih murah daripada menunggu pengiriman ketika panel mendadak tidak bisa dikunci.
+
+## Pertanyaan yang Sering Diajukan Seputar Jack Mekanik Partisi Geser Macet
+
+### Kenapa jack mekanik partisi geser bisa macet?
+
+Tiga penyebab tersering adalah pelumas kering, debu kotor yang bercampur sisa pelumas lalu mengeras, dan sepatu bawah yang menekan lantai secara miring. Ada juga penyebab lebih serius, yaitu ulir aus sehingga tuas berputar tanpa menaikkan panel.
+
+### Apa tanda awal jack mekanik akan macet?
+
+Jumlah putaran bertambah dari biasanya, bunyi berubah menjadi berdecit, panel tidak naik penuh saat dikunci, dan tuas terasa menendang balik.
+
+### Apa yang harus dilakukan pertama saat jack macet?
+
+Berhenti memaksa. Jangan memakai kunci pipa atau tang karena spindel bisa patah. Buka panel, kembalikan jack ke posisi awal bila memungkinkan, lalu periksa sepatu bawah, tuas, dan bagian bawah panel.
+
+### Bolehkah memakai pelumas semprot biasa?
+
+Sebaiknya tidak. Pelumas lengket menangkap debu lebih cepat, sedangkan pelumas cair bisa menetes ke seal karet dan membuatnya melunak. Pakai pelumas tipis tanpa residu lengket, sedikit saja di bagian ulir.

@@ -89,3 +89,25 @@ Pengelola pesantren atau panitia pembangunan yang ingin memasang partisi geser d
 Dari data itu, kami bisa menghitung jumlah modul, ketebalan panel, kebutuhan rel, serta titik gantung yang perlu diperkuat. Semakin lengkap datanya, semakin kecil kemungkinan perubahan di tengah proses produksi.
 
 Untuk proyek bertahap seperti banyak pembangunan pesantren, kami juga bisa membagi pemasangan per bentang. Aula bisa dipasang lebih dulu, lalu bentang ruang lain menyusul ketika anggaran tersedia. Panel dibuat dengan modul yang cukup seragam sehingga penambahan di kemudian hari tetap bisa disambung dengan rapi.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Sorepa di Pondok Pesantren Wali Barokah Kediri
+
+### Spesifikasi partisi yang dipasang di aula Wali Barokah?
+
+Partisi Sorepa setinggi penuh tujuh modul dengan rel gantung atas, rockwool 60 kg/m3, panel multiplek atau MDF 9 sampai 12 mm, rubber seal di keliling panel, dan pengunci mekanik atas-bawah yang dioperasikan lewat tuas di sisi panel.
+
+### Kenapa tidak memakai rel lantai?
+
+Lantai aula digunakan untuk sujud, duduk bersila saat kajian, dan digelar karpet untuk acara tertentu. Rel tanam di lantai akan menonjol di bawah karpet dan menjadi tempat debu mengendap.
+
+### Mengapa tipe Sorepa dipilih untuk aula?
+
+Karena kegiatan di dalamnya melibatkan suara berkelanjutan dari pengeras suara seperti pembacaan kitab, hafalan Al-Qur'an, dan latihan pidato. Sekat yang hanya semi-redam masih menyisakan suara samar yang mengganggu kegiatan di ruang sebelah.
+
+### Apa fungsi jack mekanik bagi petugas pesantren?
+
+Saat tuas diputar, karet penyekat terdorong ke atas dan bawah sehingga panel tertekan antara lantai dan rel. Panel yang terkunci tidak bergeser sendiri saat terkena dorongan jamaah atau angin dari pintu terbuka.
+
+### Data apa yang perlu disiapkan sebelum memesan?
+
+Ukuran bentang bukaan termasuk tinggi bersih lantai ke plafon, gambar potongan plafon atau foto kondisi di atas plafon, perkiraan jumlah ruang saat aula dibagi, posisi penumpukan panel, dan preferensi finishing.

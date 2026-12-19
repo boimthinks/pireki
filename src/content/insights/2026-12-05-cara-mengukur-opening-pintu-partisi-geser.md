@@ -89,6 +89,13 @@ Tambahkan foto. Foto opening dari depan pada jarak cukup jauh agar seluruh bidan
 
 Satu hal yang sering membantu, letakkan meteran pada bidang yang difoto. Angka di meteran menjadi pembanding saat gambar diperiksa di workshop.
 
+| Yang diukur | Cara | Arti hasil |
+|---|---|---|
+| Lebar bawah, tengah, atas | Ukur di tiga ketinggian: 10 cm dari lantai, tengah, 10 cm di bawah plafon | Selisih kurang dari 5 mm masih lurus; 1 cm bisa ditangani profil tepi; 2 cm atau lebih perlu keputusan desain |
+| Tinggi kiri, tengah, kanan | Ukur di tiga posisi lebar | Selisih tertinggi dan terendah menentukan posisi rel yang harus tetap datar |
+| Diagonal dua arah | Sudut kiri bawah ke kanan atas dan sebaliknya | Selisih lebih dari 1 cm menandakan opening tidak persegi |
+| Ruang tumpukan panel | Ukur ruang di sisi yang direncanakan | Delapan panel tebal 8 cm bisa memakan 60 sampai 70 cm ruang tumpukan |
+
 ## Pengalaman dari proyek yang sempat salah ukur
 
 Pada proyek pemasangan rel atas di Fakultas Pertanian UPN Veteran Jatim, pengukuran plafon menjadi bagian yang paling menentukan. Rel harus terpasang presisi di plafon, dan plafon di gedung kampus biasanya sudah dilengkapi instalasi listrik serta pipa. Posisi rel yang bergeser beberapa sentimeter bisa membuat braket bertabrakan dengan jalur pipa.
@@ -106,3 +113,21 @@ Mulai dari lebar bawah, tengah, atas. Lanjut ke tinggi kiri, tengah, kanan. Ukur
 Setelah semua angka terkumpul, baru tentukan jumlah panel dan lebarnya. Jangan menentukan jumlah panel lebih dulu lalu menyesuaikan ukuran di lapangan, karena itu cara paling cepat menghasilkan panel yang tidak pas.
 
 Kalau angka sudah lengkap, produksi bisa berjalan tanpa revisi. Kalau ada yang meragukan, lebih murah meminta survei ulang daripada memproduksi panel dengan asumsi.
+
+## Pertanyaan yang Sering Diajukan Seputar Pengukuran Opening Partisi Geser
+
+### Kenapa ukuran opening tidak cukup diukur sekali?
+
+Karena opening jarang berbentuk persegi sempurna. Dinding bisa tidak tegak, plafon bisa melendut, dan lantai bisa menurun. Panel menempel ke semua bidang itu, jadi penyimpangan harus diketahui sebelum produksi, bukan setelah panel dipotong.
+
+### Berapa selisih lebar yang masih bisa ditoleransi?
+
+Selisih kurang dari 5 mm masih tergolong lurus. Selisih 1 cm masih bisa ditangani penyesuaian profil tepi. Selisih 2 cm atau lebih perlu keputusan desain, misalnya menambah kolom semu atau membuat panel terakhir dengan lebar khusus.
+
+### Apa fungsi mengukur diagonal opening?
+
+Untuk memeriksa apakah opening benar-benar persegi. Selisih diagonal lebih dari 1 cm menandakan dinding miring, lantai tidak rata, atau plafon tidak sejajar.
+
+### Berapa ruang yang dibutuhkan untuk menumpuk panel?
+
+Untuk delapan panel dengan tebal 8 cm, tumpukan bisa memakan 60 sampai 70 cm tergantung profil dan jarak antar panel. Kalau ruang tidak tersedia di dalam ruangan, pilihannya kantong tumpukan di dinding atau sistem lipat yang tumpukannya lebih ringkas.

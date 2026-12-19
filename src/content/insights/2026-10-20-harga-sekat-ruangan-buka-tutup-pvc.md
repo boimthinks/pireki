@@ -80,3 +80,25 @@ Sebelum Anda menandatangani Surat Perintah Kerja (SPK) dengan penyedia partisi, 
 3. **Cek Layanan Garansi Mekanik**: Roda rel dan engsel adalah komponen yang bergerak setiap hari. Pastikan produsen memberikan jaminan purnajual dan ketersediaan suku cadang resmi.
 
 Tim CV Pireki Asia siap membantu Anda menghitung kebutuhan opening, memilih sistem bukaan yang paling efisien, dan memberikan penawaran harga terbaik langsung dari pabrik.
+
+## Pertanyaan yang Sering Diajukan Seputar Harga Sekat Ruangan Buka Tutup PVC
+
+### Berapa kisaran harga sekat ruangan buka tutup per meter persegi?
+
+Pintu lipat PVC standar di pasaran berkisar Rp 1.500.000 sampai Rp 1.900.000 per m2, Nice Partition sekitar Rp 1.650.000 per m2, dan Samowa Lipat sekitar Rp 2.000.000 per m2. Harga dihitung dari luas bukaan, yaitu tinggi ruangan dikali lebar bentang dinding yang disekat.
+
+### Apakah pintu lipat PVC bisa meredam suara?
+
+Tidak. Daun PVC hollow setebal 1 cm tidak punya massa padat, sehingga gelombang suara frekuensi bicara sekitar 500 Hz sampai 2.000 Hz mudah lolos. PVC hanya berfungsi sebagai pembatas visual.
+
+### Kapan pintu lipat PVC pilihan yang tepat?
+
+Untuk sekat area servis dan kamar mandi yang tahan basah, pembatas ruang keluarga di rumah mungil, dan penyekat sementara ruang sewa seperti fitting room ruko atau kios mall.
+
+### Apa kelemahan pintu lipat PVC dibanding partisi lipat pabrikan?
+
+Redaman suaranya nol, panelnya lebih rentan pecah atau lepas dari rel saat berbenturan dengan kursi roda atau troli, dan tinggi efektifnya umumnya terbatas 2,5 sampai 3 meter sehingga melengkung di ruangan berplafon tinggi.
+
+### Apa yang perlu dipastikan sebelum memesan sekat lipat?
+
+Pastikan plafon punya struktur penopang yang sanggup menahan beban gantung, tanyakan apakah harga sudah mencakup rel aluminium, engsel, grendel tanam, dan kunci tanam, serta cek layanan garansi mekanik dan ketersediaan suku cadang.

@@ -97,3 +97,25 @@ Pengujian ketiga adalah uji simulasi stacking. Panel yang memuat pass door diges
 Mengingat tingkat kerumitan perakitan dan kebutuhan akurasi mekanisnya, pembuatan modul pass door wajib diproduksi secara terintegrasi langsung di pabrik (in-house manufacturing), bukan hasil modifikasi dadakan oleh tukang di lokasi proyek. CV Pireki Asia memproduksi setiap unit partisi geser dan pass door secara custom di workshop Lakarsantri Surabaya dan Driyorejo Gresik menggunakan mesin presisi berstandar industri.
 
 Konsultasikan kebutuhan layout ruangan rapat, ballroom, atau aula serbaguna proyek Anda bersama tenaga ahli kami. Hubungi layanan teknis CV Pireki Asia melalui WhatsApp di nomor 0823-7673-7701 atau akses portofolio lengkap kami di [pireki.id](https://pireki.id/). Tim kami siap melayani survei teknis dan pengiriman ke seluruh kota di Indonesia.
+
+## Pertanyaan yang Sering Diajukan Seputar Pass Door Partisi Geser
+
+### Apa fungsi pass door pada partisi geser?
+
+Pass door adalah pintu ayun yang menyatu di dalam badan panel geser, sehingga orang bisa keluar masuk tanpa harus menggeser panel utama dan membuka jack seal penuh. Fitur ini juga berfungsi sebagai jalur evakuasi.
+
+### Bagaimana cara menutup celah suara di bawah daun pintu tanpa rel lantai?
+
+Memakai automatic mechanical drop seal. Pin mekanis di sisi engsel tertekan rangka kusen saat pintu menutup, lalu mendorong bilah karet perapat turun menempel lantai, dan pegas internal menariknya naik saat pintu dibuka.
+
+### Kenapa handel dan engsel pass door harus ditanam rata?
+
+Supaya tidak menonjol keluar saat panel digeser dan diparkir di saku parkir. Pegangan atau engsel yang timbul bisa membentur panel tetangga dan merusak finishing HPL atau kain.
+
+### Berapa perbedaan bobot dan redaman modul pass door dibanding panel standar?
+
+Modul pass door berbobot sekitar 95 sampai 120 kg per panel dibanding 75 sampai 90 kg pada panel standar, dengan redaman hingga 55 sampai 60 dB tergantung presisi perapatnya.
+
+### Berapa kali pengujian yang dilakukan sebelum serah terima?
+
+Tiga pengujian: uji ayunan pintu puluhan kali, uji kerapatan cahaya dengan ruangan sebelah gelap gulita, dan uji simulasi stacking untuk memastikan handel tanam tidak menyenggol panel lain.

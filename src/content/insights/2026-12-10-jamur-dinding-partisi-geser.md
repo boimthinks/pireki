@@ -28,6 +28,14 @@ Pada panel yang ditumpuk berbulan-bulan, bagian belakang tidak pernah terkena al
 
 Ada satu kasus yang sering salah didiagnosis. Bercak putih bertepung di permukaan beton atau plester dekat panel bukan jamur, melainkan efflorescence, garam yang naik ke permukaan bersama air. Keduanya sama-sama petunjuk adanya kelembapan, tetapi penanganannya berbeda. Jamur dibersihkan dari permukaan, sedangkan efflorescence menunjukkan air masih bergerak di dalam dinding.
 
+| Lokasi | Penyebab | Tindakan pencegahan |
+|---|---|---|
+| Tepi bawah panel sekitar 5 cm di atas lantai | Embun menempel berulang | Perbaiki sirkulasi dan jangan menutup celah bawah panel |
+| Sisi belakang panel menghadap dinding luar | Dinding luar adalah permukaan terdingin yang sering mengembun | Beri jarak minimal 10 cm dari dinding |
+| Panel yang ditumpuk rapat | Tidak ada aliran udara, debu menyerap uap air | Buka satu panel setiap beberapa minggu |
+| Sambungan antar modul yang sealnya tidak rapat | Uap air masuk ke sela panel | Periksa dan ganti seal yang sudah mengeras |
+| Rongga plafon di atas jalur rel | Kelembapan terkurung | Rencanakan sirkulasi dan pemeriksaan berkala |
+
 ## Mengapa ruangan ber-AC tetap lembap
 
 Ruangan dengan AC sering dianggap aman dari jamur. Anggapan ini keliru untuk gedung yang AC-nya dimatikan pada malam hari.
@@ -115,3 +123,21 @@ Masalah muncul pada ruangan yang dipakai musiman, ditutup rapat, dan jarang dipe
 Karena itu, saran kami untuk bangunan di wilayah lembap sederhana. Rencanakan sirkulasi sejak awal, pilih finishing yang mudah dikeringkan, dan jadwalkan pemeriksaan setelah musim hujan. Tiga hal ini lebih menentukan daripada merek panel yang dipasang.
 
 Untuk ruangan yang sudah terlanjur berjamur, jangan buru-buru memesan panel baru. Periksa dulu sumber air dan kondisi inti panel. Sering kali biaya perbaikan jauh lebih kecil daripada penggantian, asalkan sumber kelembapannya benar-benar diputus.
+
+## Pertanyaan yang Sering Diajukan Seputar Jamur pada Partisi Geser
+
+### Apakah jamur pada partisi geser berarti panelnya harus diganti?
+
+Tidak selalu. Panel yang bercak permukaannya masih bisa dibersihkan dan intinya masih padat cukup dirawat. Panel perlu diganti bila intinya sudah lunak, lapisan luarnya terlepas, atau jamur muncul berulang di titik yang sama setelah sumber air diperbaiki.
+
+### Kenapa ruangan ber-AC tetap bisa lembap?
+
+Saat AC dimatikan pada malam hari, uap air masuk dan mengembun di permukaan yang lebih dingin. Pada bangunan baru, plester dan beton juga melepaskan uap air selama beberapa bulan, sehingga uap itu terkurung bila ruangan langsung ditutup rapat.
+
+### Bagaimana cara memeriksa jamur tanpa membongkar panel?
+
+Sorotkan senter miring ke bagian bawah panel, usap tepi bawah dengan kain putih, gunakan moisture meter bila ada, lalu buka satu panel di area tumpukan dan cium udaranya. Catat lokasi dan tanggal temuan agar bisa dibandingkan pada pemeriksaan berikutnya.
+
+### Bahan apa yang dipakai untuk membersihkan jamur di permukaan panel?
+
+Larutan cuka dapur yang diencerkan air, lalu lap hingga kering. Hindari pembersih berbahan klorin pada profil aluminium karena bisa mempercepat korosi.

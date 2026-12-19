@@ -68,3 +68,25 @@ Pertama, lakukan pembersihan debu secara rutin menggunakan vacuum cleaner di are
 Kedua, hindari memaksakan putaran kunci engkol melebihi batas klik mekanis jack contact. Mekanisme internal Pireki telah dirancang presisi untuk menghentikan tekanan pada batas elastisitas karet dan serat karpet.
 
 Ketiga, jadwalkan pemeriksaan berkala setahun sekali terhadap kekencangan baut gantungan rel atas dan pelumasan bearing roda gantung. Teknisi Pireki siap mendampingi jadwal perawatan rutin agar sistem partisi selalu berfungsi lancar.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Geser di Ruang Rapat Berkarpet Tebal
+
+### Bagaimana jack seal menekan karpet tanpa merusaknya?
+
+Bantalan karet fleksibel digerakkan tuas engkol dan menekan susunan serat karpet dengan gaya tekan terkontrol, sehingga anyaman benang di bawahnya tetap utuh. Mekanisme ini bekerja di bagian bawah dan atas setiap daun Sorepa.
+
+### Apakah partisi butuh rel di lantai berkarpet?
+
+Tidak. Rel gantung atas dipakai tanpa rel lantai, sehingga karpet tebal tetap utuh dan tidak ada profil menonjol yang mengganggu. Panel memakai rangka hollow 5x5 cm, rockwool padat, dan multiplek 12 mm dengan redaman hingga 60 dB.
+
+### Bagaimana perawatan partisi di ruang berkarpet?
+
+Vakum area lantai tempat panel bertumpu sebelum jack dikunci agar debu tidak terjepit antara karet dan serat karpet, jangan memaksakan putaran engkol melebihi batas klik mekanis, dan periksa kekencangan baut rel serta pelumasan bearing roda setahun sekali.
+
+### Apa fungsi pass door di proyek Bank EKA Bandar Lampung?
+
+Pintu personel terintegrasi di salah satu panel memungkinkan staf berpindah antarruangan tanpa melipat seluruh bentangan partisi, sehingga suhu ruangan ber-AC terjaga dan privasi rapat perbankan tetap terlindungi.
+
+### Finishing apa yang dipakai di aula Bank EKA?
+
+Finishing kain fabrik bermotif dual tone, kuning cerah di satu sisi dan merah di sisi sebaliknya, agar tetap selaras dengan karpet merah bermotif klasik di lantai.

@@ -94,3 +94,25 @@ CV Pireki Asia memproduksi seluruh komponen partisi geser langsung dari bengkel 
 Setiap instalasi partisi Pireki dilindungi garansi resmi selama 2 tahun untuk perbaikan dan penggantian komponen mekanis. Layanan survei lokasi, gambar kerja arsitektur, dan konsultasi denah layout ruang komersial disediakan untuk membantu pengelola gedung mendapatkan solusi penyekat terbaik.
 
 Konsultasikan kebutuhan partisi geser ruang VIP restoran, ballroom hotel, atau gedung serbaguna Anda bersama tim spesialis CV Pireki Asia melalui sambungan WhatsApp 0823-7673-7701 atau email sales@pireki.id. Perencanaan tata ruang yang presisi adalah investasi jangka panjang untuk memaksimalkan potensi pendapatan setiap meter persegi bangunan Anda.
+
+## Pertanyaan yang Sering Diajukan Seputar Partisi Geser VIP Room Restoran
+
+### Kenapa restoran tidak boleh memakai rel partisi di lantai?
+
+Profil rel di lantai menjadi perangkap remah makanan dan tumpahan minuman yang sulit dibersihkan, menghambat roda troli hidangan sehingga berisiko tumpah, menghalangi kursi roda tamu, dan merusak keutuhan lantai marmer atau granit.
+
+### Bagaimana sistem top hung bekerja di plafon?
+
+Seluruh beban panel digantungkan pada rel aluminium anodized dan braket baja di atas plafon, seperti balok H-Beam atau unistrut, sehingga permukaan lantai restoran rata sempurna tanpa ceruk rel atau paku tanam.
+
+### Berapa daya redam suara partisi Sorepa?
+
+Hingga 60 dB melalui mekanisme jack seal mekanis atas-bawah, rockwool 80 kg/m3, multiplek 12 mm dengan sheet foam 3 mm, dan profil aluminium anodize. Sebagai pembanding, dinding bata permanen sekitar 40 sampai 45 dB dan partisi lipat PVC biasa kurang dari 25 dB.
+
+### Finishing apa yang cocok untuk ruang makan restoran?
+
+HPL, karena bersifat non-porous, tidak menyerap bau makanan, dan mudah dilap. Untuk ruang yang juga dipakai seminar atau karaoke, bagian tengah bisa memakai acoustic panel kain sedangkan bagian bawah memakai HPL tahan benturan.
+
+### Apa yang perlu disiapkan di atas plafon?
+
+Struktur gantungan yang dihitung menahan beban panel seperti unistrut atau balok H-Beam, penutup rongga plenum di atas plafon gipsum agar suara tidak melompati dinding, dan kompartemen stacking pocket untuk parkir panel saat ruangan dibuka penuh.

@@ -117,3 +117,25 @@ Panel yang macet berulang di titik yang sama adalah sinyal yang sulit diabaikan.
 Jangan menunda pemeriksaan hanya karena panel masih bisa dipakai. Rel yang terus melendut akan membuat roda bekerja miring, dan kerusakan menyebar ke komponen lain. Biaya perbaikan rel jauh lebih kecil daripada mengganti panel yang sealnya rusak akibat posisi miring.
 
 Sampaikan riwayat kerusakan saat meminta survei. Informasi tentang kapan gejala muncul, di titik mana, dan apa yang sudah dicoba sangat membantu teknisi menemukan penyebab sebenarnya. Tanpa riwayat, pemeriksaan dimulai dari nol dan memakan waktu lebih lama.
+
+## Pertanyaan yang Sering Diajukan Seputar Rel Partisi Geser Bengkok
+
+### Bagaimana membedakan gejala rel bengkok dan roda aus?
+
+Rel yang bermasalah membuat panel berat di titik yang sama setiap kali digeser, berbunyi berdebar atau menabrak, dan bekas gesekan terlihat di bibir profil rel. Roda aus biasanya berbunyi berdecit atau berderit mengikuti roda tertentu dan panel jarang miring ke satu sisi.
+
+### Apa penyebab paling umum rel partisi geser melengkung?
+
+Jarak titik gantungan yang terlalu jauh sehingga rel melendut di tengah bentang, rel hanya ditambatkan ke rangka plafon gypsum, beban panel yang lebih berat dari perhitungan seperti rockwool 80 kg/m3 dan multiplek 12 mm, sambungan antar segmen rel yang tidak sejajar, serta panel yang digeser tanpa melepas pengunci.
+
+### Bagaimana cara memeriksa rel tanpa membongkar plafon?
+
+Tandai dengan kapur di lantai setiap titik panel terasa berat, periksa jarak antar titik gantung dari bawah plafon, gunakan senter untuk melihat celah antara rel dan braket, lalu raba bibir rel dengan jari untuk merasakan tonjolan atau celah di sambungan.
+
+### Apakah rel bengkok boleh diluruskan dengan palu?
+
+Tidak. Memukul rel justru membuat profil aluminium tertekuk dan roda tidak berjalan mulus. Perbaikan dilakukan dengan melonggarkan braket dan menyetel ulang ketinggian rel, menambah titik gantung di tengah bentang yang ditambatkan ke struktur yang benar, atau mengganti segmen rel yang sudah tertekuk permanen.
+
+### Seberapa sering rel harus diperiksa dan dibersihkan?
+
+Setiap tiga bulan untuk ruangan biasa dan setiap bulan untuk ruangan yang dipakai sehari-hari. Bersihkan jalur rel dengan kain kering atau vakum tanpa air, periksa baut dan braket, lalu catat setiap bunyi baru pada titik tertentu.

@@ -29,6 +29,15 @@ Ketiga, furnitur dan interior, seperti meja, kursi, partisi furnitur, dan pencah
 
 Pada proyek kantor modern, pekerjaan partisi bisa mencapai 15 sampai 30 persen dari total anggaran renovasi. Karena itu memilih sistem partisi yang tepat punya pengaruh besar pada total biaya.
 
+| Komponen atau produk | Porsi atau kisaran | Catatan |
+|---|---|---|
+| Konstruksi dasar | Porsi terbesar | Pengecatan, plafon, lantai, tergantung kondisi bangunan |
+| Mekanikal elektrikal dan plumbing | 20 sampai 25 persen | AC, lampu, stopkontak, kabel data |
+| Pekerjaan partisi | 15 sampai 30 persen | Pada proyek kantor modern |
+| Nice Partition | Sekitar Rp1,65 juta per m2 | Partisi lipat ekonomis |
+| Samowa Lipat | Sekitar Rp2 juta per m2 | Lipat semi peredam, lebih tebal |
+| Sorepa Pro | Rp2,875 juta per m2 | Geser premium dengan peredaman serius |
+
 ## Perbedaan Biaya antara Membangun dan Memecah
 
 Ada dua jenis pekerjaan partisi yang sering tertukar saat membuat anggaran.
@@ -102,3 +111,21 @@ Kuncinya adalah membuat daftar kebutuhan per ruangan lebih dulu, baru menghitung
 Buat daftar fungsi tiap ruangan, target jumlah karyawan, kebutuhan akustik, dan batas anggaran. Data ini menjadi dasar yang solid untuk berdiskusi dengan kontraktor maupun produsen partisi.
 
 Kalau ruangan Anda saat ini dirasa tidak efisien, hubungi kami untuk survey lokasi gratis. Tim kami akan menganalisis kebutuhan, menghitung estimasi partisi yang akurat, dan merekomendasikan produk yang pas dengan anggaran. Konsultasi tidak mengikat, dan Anda bisa membandingkannya dengan penawaran pihak lain.
+
+## Pertanyaan yang Sering Diajukan Seputar Estimasi Biaya Renovasi Kantor
+
+### Berapa kisaran biaya renovasi kantor per m2?
+
+Angka per m2 yang sering beredar Rp2 juta sampai Rp5 juta, tetapi sangat bervariasi tergantung luas, material, dan kelengkapan interior. Karena itu rincian komponen lebih penting daripada angka tunggal.
+
+### Apa saja komponen biaya renovasi kantor?
+
+Konstruksi dasar seperti cat, plafon, dan lantai; mekanikal elektrikal dan plumbing yang bisa mencapai 20 sampai 25 persen; furnitur dan interior; serta pekerjaan partisi yang pada kantor modern mencapai 15 sampai 30 persen anggaran.
+
+### Lebih hemat membangun dinding permanen atau partisi geser?
+
+Dinding permanen lebih murah per m2 tetapi tidak fleksibel. Partisi geser lebih tinggi biaya awalnya, tetapi lebih hemat jangka panjang karena ruangan bisa berubah fungsi tanpa renovasi.
+
+### Berapa harga referensi partisi per m2?
+
+Nice Partition sekitar Rp1,65 juta per m2, Samowa Lipat sekitar Rp2 juta per m2, dan Sorepa Pro Rp2,875 juta per m2. Semua angka itu estimasi; biaya akhir dihitung dari luas bukaan, jumlah panel, aksesori, sistem rel, dan kondisi struktur gedung.
