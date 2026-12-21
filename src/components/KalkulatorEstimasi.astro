@@ -1,0 +1,252 @@
+---
+interface TipeOption {
+  slug: string;
+  title: string;
+  price: number;
+  sistem: string;
+}
+
+interface Props {
+  currentSlug: string;
+  tipeList: TipeOption[];
+}
+
+const { currentSlug, tipeList } = Astro.props;
+---
+
+<section id="kalkulator-estimasi" class="py-16 bg-[#050505] border-b border-white/5" data-tipe={JSON.stringify(tipeList)} data-current={currentSlug}>
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+      <span class="text-[#c9a84c] text-xs font-bold tracking-widest uppercase mb-3 block">Kalkulator Estimasi</span>
+      <h2 class="text-2xl md:text-4xl font-bold text-white mb-4">Hitung Perkiraan Biaya Partisi</h2>
+      <p class="text-white/60 text-sm md:text-base leading-relaxed">
+        Masukkan lebar dan tinggi bidang yang akan dipasang. Jika ada dua bidang atau lebih, tambahkan baris ukuran agar total luas terhitung akurat.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 bg-white/5 border border-white/10 rounded-3xl p-6 md:p-8">
+        <div class="mb-6">
+          <label for="kalkulator-tipe" class="block text-xs font-bold tracking-widest uppercase text-white/50 mb-3">Tipe Partisi</label>
+          <select id="kalkulator-tipe" class="w-full bg-black/60 border border-white/15 rounded-2xl px-4 py-3.5 text-white focus:outline-none focus:border-[#c9a84c] transition-colors">
+            {tipeList.map((tipe) => (
+              <option value={tipe.slug} selected={tipe.slug === currentSlug}>
+                {tipe.title} - Rp {tipe.price.toLocaleString('id-ID')}/m²
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div class="flex items-center justify-between gap-4 mb-3">
+          <span class="text-xs font-bold tracking-widest uppercase text-white/50">Ukuran Bidang</span>
+          <span class="text-xs text-white/40">Satuan meter</span>
+        </div>
+
+        <div id="kalkulator-rows" class="space-y-3">
+          <div class="rounded-2xl border border-white/10 bg-black/30 p-4" data-row>
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-widest text-[#c9a84c]" data-row-label>Bidang 1</span>
+              <button type="button" data-remove disabled class="text-xs font-medium text-white/50 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors">
+                Hapus
+              </button>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs text-white/50 mb-2">Lebar (m)</label>
+                <input type="text" inputmode="decimal" autocomplete="off" data-field="width" aria-label="Lebar bidang dalam meter" placeholder="Contoh: 3" class="w-full bg-black/60 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/25 focus:outline-none focus:border-[#c9a84c] transition-colors" />
+              </div>
+              <div>
+                <label class="block text-xs text-white/50 mb-2">Tinggi (m)</label>
+                <input type="text" inputmode="decimal" autocomplete="off" data-field="height" aria-label="Tinggi bidang dalam meter" placeholder="Contoh: 3" class="w-full bg-black/60 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/25 focus:outline-none focus:border-[#c9a84c] transition-colors" />
+              </div>
+            </div>
+            <p class="text-xs text-white/40 mt-3">Luas bidang: <span data-row-area class="text-white/70">0 m²</span></p>
+          </div>
+        </div>
+
+        <button type="button" id="kalkulator-tambah" class="mt-4 inline-flex items-center gap-2 px-5 py-3 rounded-2xl border border-[#c9a84c]/40 bg-[#c9a84c]/10 text-[#c9a84c] text-sm font-bold hover:bg-[#c9a84c]/20 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd" />
+          </svg>
+          Tambah Bidang
+        </button>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="bg-gradient-to-br from-[#c9a84c] to-[#a07830] p-1 rounded-3xl h-full">
+          <div class="bg-black rounded-[1.4rem] p-6 md:p-8 h-full flex flex-col">
+            <p class="text-xs font-bold tracking-widest uppercase text-white/40 mb-2">Estimasi Total</p>
+            <p class="text-3xl md:text-4xl font-bold text-[#c9a84c] mb-2" data-total aria-live="polite">Rp 0</p>
+            <p class="text-xs text-white/50 mb-6" data-summary>Masukkan lebar dan tinggi bidang untuk melihat estimasi.</p>
+
+            <dl class="space-y-3 text-sm border-t border-white/10 pt-5 mb-5">
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-white/50">Tipe terpilih</dt>
+                <dd class="text-white font-medium text-right" data-tipe-nama></dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-white/50">Harga per m²</dt>
+                <dd class="text-white font-medium text-right" data-harga-m2></dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-white/50">Total luas</dt>
+                <dd class="text-white font-medium text-right" data-total-luas>0 m²</dd>
+              </div>
+            </dl>
+
+            <div class="rounded-2xl border border-[#c9a84c]/25 bg-[#c9a84c]/10 p-4 mb-5">
+              <p class="text-xs leading-relaxed text-white/70">
+                <strong class="text-[#c9a84c]">Belum termasuk:</strong> Bahan Penunjang + Rel, Finishing Standar, Jasa Install, Ongkos Kirim, serta Tiket &amp; Akomodasi Teknisi.
+              </p>
+            </div>
+
+            <a data-cta href="https://wa.me/6282376737701" target="_blank" rel="noopener" class="mt-auto block w-full py-4 px-5 bg-[#c9a84c] text-black text-center font-bold rounded-2xl hover:bg-[#b8953d] transition-colors">
+              Tanya Estimasi via WhatsApp
+            </a>
+            <p class="text-[11px] leading-relaxed text-white/35 mt-4">
+              Estimasi dihitung dari harga referensi tipe partisi per m². Harga akhir dikonfirmasi setelah survei lokasi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <template id="kalkulator-row-template">
+    <div class="rounded-2xl border border-white/10 bg-black/30 p-4" data-row>
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-widest text-[#c9a84c]" data-row-label>Bidang</span>
+        <button type="button" data-remove class="text-xs font-medium text-white/50 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors">
+          Hapus
+        </button>
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="block text-xs text-white/50 mb-2">Lebar (m)</label>
+          <input type="text" inputmode="decimal" autocomplete="off" data-field="width" aria-label="Lebar bidang dalam meter" placeholder="Contoh: 3" class="w-full bg-black/60 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/25 focus:outline-none focus:border-[#c9a84c] transition-colors" />
+        </div>
+        <div>
+          <label class="block text-xs text-white/50 mb-2">Tinggi (m)</label>
+          <input type="text" inputmode="decimal" autocomplete="off" data-field="height" aria-label="Tinggi bidang dalam meter" placeholder="Contoh: 3" class="w-full bg-black/60 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/25 focus:outline-none focus:border-[#c9a84c] transition-colors" />
+        </div>
+      </div>
+      <p class="text-xs text-white/40 mt-3">Luas bidang: <span data-row-area class="text-white/70">0 m²</span></p>
+    </div>
+  </template>
+</section>
+
+<script>
+  function initKalkulator() {
+    const root = document.getElementById('kalkulator-estimasi');
+    if (!root || root.dataset.ready === '1') return;
+    root.dataset.ready = '1';
+
+    const tipeList = JSON.parse(root.dataset.tipe || '[]');
+    const select = root.querySelector('#kalkulator-tipe');
+    const rowsContainer = root.querySelector('#kalkulator-rows');
+    const template = root.querySelector('#kalkulator-row-template');
+    const addButton = root.querySelector('#kalkulator-tambah');
+    const totalEl = root.querySelector('[data-total]');
+    const summaryEl = root.querySelector('[data-summary]');
+    const tipeNamaEl = root.querySelector('[data-tipe-nama]');
+    const hargaM2El = root.querySelector('[data-harga-m2]');
+    const totalLuasEl = root.querySelector('[data-total-luas]');
+    const ctaEl = root.querySelector('[data-cta]');
+
+    if (!select || !rowsContainer || !template || !addButton) return;
+
+    function formatRupiah(value) {
+      return 'Rp ' + Math.round(value).toLocaleString('id-ID');
+    }
+
+    function formatAngka(value) {
+      if (!isFinite(value) || value <= 0) return '0';
+      return value.toLocaleString('id-ID', { maximumFractionDigits: 2 });
+    }
+
+    function parseUkuran(value) {
+      if (!value) return 0;
+      const normalized = String(value).replace(',', '.').replace(/[^0-9.]/g, '');
+      if (!normalized) return 0;
+      const angka = parseFloat(normalized);
+      return isFinite(angka) && angka > 0 ? angka : 0;
+    }
+
+    function getTipeTerpilih() {
+      return tipeList.find((tipe) => tipe.slug === select.value) || tipeList[0];
+    }
+
+    function refreshBaris() {
+      const rows = rowsContainer.querySelectorAll('[data-row]');
+      rows.forEach((row, index) => {
+        const label = row.querySelector('[data-row-label]');
+        const removeButton = row.querySelector('[data-remove]');
+        if (label) label.textContent = 'Bidang ' + (index + 1);
+        if (removeButton) removeButton.disabled = rows.length === 1;
+      });
+    }
+
+    function hitung() {
+      const tipe = getTipeTerpilih();
+      if (!tipe) return;
+
+      let totalLuas = 0;
+      rowsContainer.querySelectorAll('[data-row]').forEach((row) => {
+        const lebar = parseUkuran(row.querySelector('[data-field="width"]')?.value);
+        const tinggi = parseUkuran(row.querySelector('[data-field="height"]')?.value);
+        const luas = lebar * tinggi;
+        totalLuas += luas;
+        const rowAreaEl = row.querySelector('[data-row-area]');
+        if (rowAreaEl) rowAreaEl.textContent = formatAngka(luas) + ' m²';
+      });
+
+      const estimasi = totalLuas * tipe.price;
+      totalEl.textContent = totalLuas > 0 ? formatRupiah(estimasi) : 'Rp 0';
+      tipeNamaEl.textContent = tipe.title;
+      hargaM2El.textContent = formatRupiah(tipe.price) + ' /m²';
+      totalLuasEl.textContent = formatAngka(totalLuas) + ' m²';
+      summaryEl.textContent = totalLuas > 0
+        ? formatAngka(totalLuas) + ' m² x ' + formatRupiah(tipe.price) + '/m²'
+        : 'Masukkan lebar dan tinggi bidang untuk melihat estimasi.';
+
+      let pesan = 'Halo Pireki, saya ingin konsultasi estimasi partisi ' + tipe.title + '.';
+      if (totalLuas > 0) {
+        pesan += ' Total luas ' + formatAngka(totalLuas) + ' m2.';
+      }
+      if (ctaEl) {
+        ctaEl.href = 'https://wa.me/6282376737701?text=' + encodeURIComponent(pesan);
+      }
+    }
+
+    function tambahBaris() {
+      const fragment = template.content.cloneNode(true);
+      rowsContainer.appendChild(fragment);
+      refreshBaris();
+      const rows = rowsContainer.querySelectorAll('[data-row]');
+      const lastRow = rows[rows.length - 1];
+      lastRow.querySelector('[data-field="width"]')?.focus();
+      hitung();
+    }
+
+    rowsContainer.addEventListener('input', hitung);
+    rowsContainer.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const removeButton = target.closest('[data-remove]');
+      if (!removeButton) return;
+      const row = removeButton.closest('[data-row]');
+      if (!row || rowsContainer.querySelectorAll('[data-row]').length <= 1) return;
+      row.remove();
+      refreshBaris();
+      hitung();
+    });
+    addButton.addEventListener('click', tambahBaris);
+    select.addEventListener('change', hitung);
+
+    refreshBaris();
+    hitung();
+  }
+
+  document.addEventListener('astro:page-load', initKalkulator);
+  if (document.readyState === 'complete') initKalkulator();
+</script>

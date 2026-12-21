@@ -1,6 +1,16 @@
 # Mengarahkan error 404 ke halaman 404.html kustom
 ErrorDocument 404 /404.html
 
+# Manifest ARD dan data harga JSON untuk agen
+<IfModule mod_mime.c>
+  AddType application/json .json
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.json$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+</IfModule>
+
 # Blokir crawler AI dan content harvester (403 Forbidden)
 RewriteEngine On
 RewriteCond %{HTTP_USER_AGENT} (CCBot|Bytespider|DataForSeoBot|Diffbot|Omgilibot|AwarioSmartBot|Magpie-Crawler|DotBot|SeekrBot|AI2Bot|PiplBot|Imagesift|Amazonbot|meta-externalagent|FacebookBot) [NC]

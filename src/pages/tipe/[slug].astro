@@ -4,6 +4,7 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import CTA from '../../components/CTA.astro';
 import Schema from '../../components/Schema.astro';
+import KalkulatorEstimasi from '../../components/KalkulatorEstimasi.astro';
 
 export async function getStaticPaths() {
   const tipeEntries = await getCollection('tipe');
@@ -14,6 +15,13 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const tipeEntries = await getCollection('tipe');
+const tipeList = tipeEntries.map(item => ({
+  slug: item.data.slug,
+  title: item.data.title,
+  price: parseInt(item.data.price, 10),
+  sistem: item.data.sistem,
+}));
 
 // Format H1 based on system type
 const systemName = entry.data.sistem === 'lipat' ? 'Partisi Lipat' : 'Partisi Geser';
@@ -79,6 +87,8 @@ const seoH1 = `${systemName} Tipe ${entry.data.title}`;
         </div>
       </div>
     </section>
+
+    <KalkulatorEstimasi currentSlug={entry.data.slug} tipeList={tipeList} />
 
     {/* Content Section */}
     <section class="py-24 max-w-7xl mx-auto px-6">

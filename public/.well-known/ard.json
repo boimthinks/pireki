@@ -1,0 +1,45 @@
+{
+  "specVersion": "1.0",
+  "host": "pireki.id",
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:pireki.id:katalog-partisi",
+      "displayName": "Katalog Partisi dan Harga Pireki",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://pireki.id/llms.txt",
+      "description": "Ringkasan resmi CV. Pireki Asia sebagai produsen partisi geser dan lipat di Surabaya: enam tipe produk, spesifikasi material, harga referensi per m2, layanan, kontak, dan direktori halaman utama.",
+      "capabilities": [
+        "ProductCatalog",
+        "PriceInquiry",
+        "PartitionSpecification",
+        "ContactInformation"
+      ],
+      "representativeQueries": [
+        "harga partisi geser per meter persegi",
+        "perbedaan Sorepa Pro dan Sorepa Prima",
+        "partisi lipat Samowa untuk ruang rapat",
+        "spesifikasi rockwool partisi kedap suara"
+      ]
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:pireki.id:harga-partisi",
+      "displayName": "Daftar Harga Tipe Partisi Pireki",
+      "type": "application/json",
+      "url": "https://pireki.id/data/harga-partisi.json",
+      "description": "Data JSON harga referensi per m2 enam tipe partisi Pireki (Sorepa Pro, Sorepa Prima, Sorepa, Samowa Persection, Samowa Lipat, Nice Partition) beserta sistem, spesifikasi, tautan halaman produk, dan daftar komponen yang belum termasuk dalam harga.",
+      "capabilities": [
+        "PriceList",
+        "ProductCatalog",
+        "PartitionSpecification"
+      ],
+      "representativeQueries": [
+        "daftar harga tipe partisi Pireki",
+        "harga partisi Sorepa Pro per m2",
+        "harga Samowa Lipat dan Nice Partition",
+        "berapa harga partisi geser kedap suara per meter"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,11 @@
 
 > [pireki.id](https://pireki.id) — Produsen partisi geser, partisi lipat, movable wall, dan penyekat ruangan di Indonesia sejak 2008. Berbasis di Surabaya, melayani 34 kota di seluruh Indonesia dengan lebih dari 1.200 proyek terpasang. Dokumentasi teknis lengkap tersedia di [https://pireki.id/llms-full.txt](https://pireki.id/llms-full.txt).
 
+## Akses Data untuk Agen
+
+- **Daftar harga partisi (JSON):** [https://pireki.id/data/harga-partisi.json](https://pireki.id/data/harga-partisi.json)
+- **Manifest ARD:** [https://pireki.id/.well-known/ard.json](https://pireki.id/.well-known/ard.json)
+
 ## Tentang Perusahaan
 
 - **Nama:** CV. Pireki Asia
