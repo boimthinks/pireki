@@ -3,9 +3,9 @@ title: "Goncangan Gempa dan Partisi Geser"
 judul_seo: "Kesiapan Partisi Geser terhadap Goncangan Gempa: Panduan"
 slug: "kesiapan-partisi-geser-goncangan-gempa"
 image_url: "/img/kesiapan-partisi-geser-goncangan-gempa.webp"
-date: "2026-12-16"
+date: "2026-12-23"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: "Kesiapan partisi geser saat gempa: yang terjadi ketika bangunan bergoyang, peran struktur penggantung, posisi parkir panel, dan pemeriksaan setelah gempa."
 kesimpulan: |-
   Keamanan partisi saat gempa ditentukan oleh tiga hal: kekuatan struktur penggantung, kebebasan panel untuk bergerak tanpa menghantam pengguna, dan pemeriksaan pasca-gempa yang benar. Ketiganya bisa direncanakan sejak awal dan diperiksa secara berkala. Untuk konsultasi struktur gantung pada proyek Anda, hubungi tim Pireki di WhatsApp 0823-7673-7701.
