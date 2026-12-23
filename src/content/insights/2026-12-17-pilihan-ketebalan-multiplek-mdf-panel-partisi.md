@@ -3,9 +3,9 @@ title: "Multiplek dan MDF Partisi Geser"
 judul_seo: "Pilihan Ketebalan Multiplek dan MDF pada Panel Partisi Geser"
 slug: "pilihan-ketebalan-multiplek-mdf-panel-partisi"
 image_url: "/img/pilihan-ketebalan-multiplek-mdf-panel-partisi.webp"
-date: "2026-12-17"
+date: "2026-12-24"
 kategori: "Edukasi"
-draft: true
+draft: false
 pengantar: "Pilihan ketebalan multiplek dan MDF panel partisi: perbedaan dasar, ketebalan tiap tipe, pengaruh pada kekakuan panel, dan perilaku terhadap kelembapan."
 kesimpulan: |-
   Multiplek lebih tahan terhadap kelembapan dan benturan, MDF lebih halus dan stabil untuk finishing rata. Ketebalan yang tepat bergantung pada tinggi panel, frekuensi operasional, dan tipe sistem. Memilih lebih tipis dari kebutuhan selalu berakhir pada masalah mekanik. Untuk membahas spesifikasi yang sesuai ruangan Anda, hubungi tim Pireki di WhatsApp 0823-7673-7701.
